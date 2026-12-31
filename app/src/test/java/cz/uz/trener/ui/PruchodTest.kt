@@ -40,6 +40,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Prostredi
 import cz.uz.trener.data.BarvaSovy
+import cz.uz.trener.data.Denik
 import cz.uz.trener.data.DruhUceni
 import cz.uz.trener.data.Predvolby
 import cz.uz.trener.data.Vzhled
@@ -233,6 +234,7 @@ class PruchodTest {
         zpet()
         cekejNa("Připravit ostrý test")
         klepni("Připravit ostrý test")
+        cekejNa("Než začneš")
         klepni("Spustit test")
         cekejNa("Otázka 1 z 30")
         snimek("skutecna-test")
@@ -326,6 +328,42 @@ class PruchodTest {
         val export = runBlocking { exportNavrhu(sada, p.repozitar.navrhy.first(), p.ted) }
         assertTrue(a.id in export && b.id in export && c.id !in export)
         p.zavri()
+    }
+
+    @Test
+    fun `po padu nabidne hlaseni`() {
+        val p = Prostredi()
+        val slozka = File(ApplicationProvider.getApplicationContext<Context>().filesDir, "denik-test")
+        val denik = Denik(slozka) { p.ted }.apply { pad("main", IllegalStateException("rozbité")) }
+        compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky, denik = denik) } }
+        cekejNa("Aplikace minule spadla")
+        compose.onNodeWithText("Nahlásit").performScrollTo()
+        snimek("pad-domu")
+        klepni("Nahlásit")
+        cekejNa("Co se stalo?")
+        compose.onNode(hasSetTextAction()).performTextInput("Klepla jsem na Testy.")
+        snimek("pad-hlaseni")
+        compose.onNodeWithText("Ukázat, co se pošle").performScrollTo().performClick()
+        cekejNa("rozbité")
+        zpet()
+        cekejNa("Aplikace minule spadla")
+        compose.onNodeWithText("Zahodit").performScrollTo().performClick()
+        compose.waitForIdle()
+        compose.onAllNodesWithText("Aplikace minule spadla").assertCountEquals(0)
+        assertFalse(denik.novyPad.value)
+        assertTrue("Obrazovka CilHlaseni" in denik.vypisUdalosti())
+        assertTrue(hlaseniSPopisem(" popis ", "údaje").startsWith("== Co se stalo ==\npopis\n\n"))
+        p.zavri()
+    }
+
+    @Test
+    fun `nouzova obrazovka jde i bez databaze`() {
+        var znovu = false
+        compose.setContent { TemaTrener(false) { HlaseniObrazovka({ "údaje" }, {}, onZnovu = { znovu = true }) } }
+        cekejNa("Něco se rozbilo")
+        snimek("nouze")
+        klepni("Zkusit spustit znovu")
+        assertTrue(znovu)
     }
 
     @Test
@@ -449,6 +487,7 @@ class PruchodTest {
         zalozka("Testy")
         cekejNa("Připravit ostrý test")
         klepni("Připravit ostrý test")
+        cekejNa("Než začneš")
         klepni("Spustit test")
         cekejNa("Otázka 1 z 30")
         p.ted += LIMIT_TESTU_MS

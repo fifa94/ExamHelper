@@ -35,9 +35,11 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import cz.uz.trener.R
+import cz.uz.trener.data.Denik
 import cz.uz.trener.data.Predvolby
 import cz.uz.trener.data.Repozitar
 import cz.uz.trener.data.StavBanky
+import cz.uz.trener.data.sestavHlaseni
 import cz.uz.trener.domain.Hlasky
 import cz.uz.trener.domain.Zvuk
 import cz.uz.trener.domain.den
@@ -86,6 +88,9 @@ internal object Licence
 @Serializable
 internal object KontrolaOdpovedi
 
+@Serializable
+internal object CilHlaseni
+
 private class Zalozka(val cil: Any, val trida: KClass<*>, val nazev: String, @DrawableRes val ikona: Int)
 
 private val ZALOZKY = listOf(
@@ -126,6 +131,7 @@ fun Navigace(
     onUprav: ((Predvolby) -> Predvolby) -> Unit = {},
     hlasky: Hlasky = Hlasky(),
     zvuk: (Zvuk, Float) -> Unit = { _, _ -> },
+    denik: Denik? = null,
 ) {
     val prehraj: (Zvuk, Float) -> Unit = if (predvolby.zvuky) zvuk else ({ _, _ -> })
     val context = LocalContext.current
@@ -140,7 +146,7 @@ fun Navigace(
         LokalniBarvaSovy provides predvolby.barvaSovy,
     ) {
         val dnes = den(repozitar.hodiny(), ZoneId.systemDefault())
-        if (predvolby.uvitana) Cile(repozitar, predvolby, dnes, onUprav) else UvitaniObrazovka(dnes, onUprav)
+        if (predvolby.uvitana) Cile(repozitar, predvolby, dnes, onUprav, denik) else UvitaniObrazovka(dnes, onUprav)
     }
 }
 
@@ -150,12 +156,16 @@ private fun Cile(
     predvolby: Predvolby,
     dnes: Long,
     onUprav: ((Predvolby) -> Predvolby) -> Unit,
+    denik: Denik?,
 ) {
     val nav = rememberNavController()
     val zpet: () -> Unit = { nav.popBackStack() }
     val naUceni: (Long) -> Unit = { nav.otevri(Uceni(it)) }
     val naTest: (Long) -> Unit = { nav.otevri(OstryTest(it)) }
     val zaznamNyni by nav.currentBackStackEntryAsState()
+    LaunchedEffect(zaznamNyni?.id) {
+        zaznamNyni?.destination?.route?.let { denik?.zapis("Obrazovka ${it.substringAfterLast(".")}") }
+    }
 
     Column(Modifier.fillMaxSize().background(barvy.bg)) {
         Box(Modifier.weight(1f)) {
@@ -175,6 +185,7 @@ private fun Cile(
                 },
             ) {
                 composable<Domu> {
+                    val spadla = denik?.novyPad?.collectAsStateWithLifecycle()?.value == true
                     val vm = model { UvodViewModel(repozitar) }
                     val stav by vm.stav.collectAsStateWithLifecycle()
                     DomuObrazovka(
@@ -189,7 +200,10 @@ private fun Cile(
                             pokracujTest = naTest,
                             odznaky = { nav.otevri(Odznaky) },
                             kancelar = { nav.otevri(CilKancelar) },
+                            nahlasit = { nav.otevri(CilHlaseni) },
+                            zahoditPad = { denik?.vyrizeno() },
                         ),
+                        spadla,
                     )
                 }
                 composable<Testy> {
@@ -214,6 +228,7 @@ private fun Cile(
                         (banka as? StavBanky.Pripravena)?.sada,
                         dnes,
                         onUprav,
+                        onHlaseni = { nav.otevri(CilHlaseni) },
                         onKontrola = { nav.otevri(KontrolaOdpovedi) },
                         onLicence = { nav.otevri(Licence) },
                     )
@@ -303,6 +318,17 @@ private fun Cile(
                             sdilej = { vm.exportuj(context::sdilejNavrhy) },
                         ),
                         zpet,
+                    )
+                }
+                composable<CilHlaseni> {
+                    val context = LocalContext.current
+                    HlaseniObrazovka(
+                        sestav = { denik?.let { sestavHlaseni(context, it, repozitar, predvolby) }.orEmpty() },
+                        onPoslat = {
+                            context.sdilejHlaseni(it)
+                            denik?.vyrizeno()
+                        },
+                        onZpet = zpet,
                     )
                 }
                 composable<Licence> { LicenceObrazovka(zpet) }

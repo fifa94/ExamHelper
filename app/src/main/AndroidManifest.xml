@@ -25,7 +25,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Jen pro odeslání návrhů oprav systémovým sdílením. -->
+        <!-- Jen pro odeslání návrhů oprav a hlášení systémovým sdílením. -->
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.soubory"

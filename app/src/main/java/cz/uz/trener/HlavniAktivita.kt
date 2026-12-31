@@ -9,11 +9,17 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import cz.uz.trener.data.Vzhled
+import cz.uz.trener.data.sestavHlaseni
+import cz.uz.trener.ui.HlaseniObrazovka
 import cz.uz.trener.ui.Navigace
 import cz.uz.trener.ui.TemaTrener
+import cz.uz.trener.ui.sdilejHlaseni
 import kotlinx.coroutines.launch
 
 class HlavniAktivita : ComponentActivity() {
@@ -22,8 +28,26 @@ class HlavniAktivita : ComponentActivity() {
         nastavListy(tmavy = false)
         val aplikace = application as Aplikace
         setContent {
+            var sluzbyNeboNic by remember { mutableStateOf(aplikace.sluzby) }
+            val sluzby = sluzbyNeboNic
+            if (sluzby == null) {
+                TemaTrener(isSystemInDarkTheme()) {
+                    HlaseniObrazovka(
+                        sestav = { sestavHlaseni(this, aplikace.denik, repozitar = null, nastaveni = null) },
+                        onPoslat = {
+                            sdilejHlaseni(it)
+                            aplikace.denik.vyrizeno()
+                        },
+                        onZnovu = {
+                            aplikace.zkusitZnovu()
+                            sluzbyNeboNic = aplikace.sluzby
+                        },
+                    )
+                }
+                return@setContent
+            }
             // null = nastavení se ještě čte. Nic se neukáže, aby neproblikla uvítací obrazovka.
-            val nactene by aplikace.nastaveni.predvolby.collectAsStateWithLifecycle(initialValue = null)
+            val nactene by sluzby.nastaveni.predvolby.collectAsStateWithLifecycle(initialValue = null)
             val predvolby = nactene ?: return@setContent
             val tmavy = when (predvolby.vzhled) {
                 Vzhled.SYSTEM -> isSystemInDarkTheme()
@@ -33,11 +57,12 @@ class HlavniAktivita : ComponentActivity() {
             LaunchedEffect(tmavy) { nastavListy(tmavy) }
             TemaTrener(tmavy) {
                 Navigace(
-                    repozitar = aplikace.repozitar,
+                    repozitar = sluzby.repozitar,
                     predvolby = predvolby,
-                    onUprav = { zmena -> lifecycleScope.launch { aplikace.nastaveni.uprav(zmena) } },
-                    hlasky = aplikace.hlasky,
-                    zvuk = aplikace.zvuky::prehraj,
+                    onUprav = { zmena -> lifecycleScope.launch { sluzby.nastaveni.uprav(zmena) } },
+                    hlasky = sluzby.hlasky,
+                    zvuk = sluzby.zvuky::prehraj,
+                    denik = aplikace.denik,
                 )
             }
         }

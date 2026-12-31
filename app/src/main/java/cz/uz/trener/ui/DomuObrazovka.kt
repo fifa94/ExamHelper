@@ -45,10 +45,12 @@ class AkceDomu(
     val pokracujTest: (Long) -> Unit = {},
     val odznaky: () -> Unit = {},
     val kancelar: () -> Unit = {},
+    val nahlasit: () -> Unit = {},
+    val zahoditPad: () -> Unit = {},
 )
 
 @Composable
-fun DomuObrazovka(stav: StavUvodu, predvolby: Predvolby, dnes: Long, akce: AkceDomu) {
+fun DomuObrazovka(stav: StavUvodu, predvolby: Predvolby, dnes: Long, akce: AkceDomu, spadla: Boolean = false) {
     val pripraveno = stav as? StavUvodu.Pripraveno
     Column(Modifier.fillMaxSize().background(barvy.bg).verticalScroll(rememberScrollState())) {
         Column(
@@ -95,6 +97,7 @@ fun DomuObrazovka(stav: StavUvodu, predvolby: Predvolby, dnes: Long, akce: AkceD
             )
         }
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            if (spadla) KartaPadu(akce.nahlasit, akce.zahoditPad)
             when (stav) {
                 StavUvodu.Nacita -> Unit
                 is StavUvodu.Chyba -> Karta(barva = barvy.soft) {

@@ -24,8 +24,8 @@ android {
         applicationId = "cz.uz.trener"
         minSdk = 26
         targetSdk = 37
-        versionCode = 2
-        versionName = "0.2"
+        versionCode = 3
+        versionName = "0.3"
         if (zkusebniSada) applicationIdSuffix = ".zkouska"
         manifestPlaceholders["nazevAplikace"] = if (zkusebniSada) "Trenér (zkušební)" else "Trenér"
         buildConfigField("boolean", "ZKUSEBNI_SADA", zkusebniSada.toString())
@@ -52,7 +52,7 @@ android {
             signingConfig = podpis
             isMinifyEnabled = true
             isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
 
@@ -130,4 +130,18 @@ dependencies {
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.compose.ui.test.junit4)
+}
+
+// Podepsané APK do složky vydani. Mapování k němu dohledá i řádky, které optimalizace sloučila.
+tasks.register<Copy>("vydani") {
+    val verze = android.defaultConfig.versionName
+    dependsOn("assembleRelease")
+    from(layout.buildDirectory.dir("outputs/apk/release")) {
+        include("*.apk")
+        rename { "Trener-$verze.apk" }
+    }
+    from(layout.buildDirectory.file("outputs/mapping/release/mapping.txt")) {
+        rename { "Trener-$verze-mapping.txt" }
+    }
+    into(rootProject.file("vydani"))
 }

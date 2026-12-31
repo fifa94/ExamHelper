@@ -1,10 +1,5 @@
 package cz.uz.trener.ui
 
-import android.content.ActivityNotFoundException
-import android.content.ClipData
-import android.content.ClipboardManager
-import android.content.Context
-import android.content.Intent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -28,16 +23,10 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.core.content.FileProvider
-import androidx.core.net.toUri
-import cz.uz.trener.BuildConfig
 import cz.uz.trener.R
 import cz.uz.trener.domain.Navrh
 import cz.uz.trener.domain.Otazka
 import cz.uz.trener.domain.pismeno
-import java.io.File
-
-private const val ADRESA_CHATU = "https://chatgpt.com/"
 
 /** Zkopíruje zadání pro ChatGPT a zapamatuje si, kterých otázek se týkalo. */
 val LokalniKopirovani = staticCompositionLocalOf<(List<Otazka>) -> Unit> { {} }
@@ -184,40 +173,6 @@ private fun KartaNavrhu(polozka: PolozkaNavrhu, akce: AkceNavrhu) {
 @Composable
 private fun Volba(kdo: String, otazka: Otazka, moznost: Int) =
     Text("$kdo: ${pismeno(moznost)}) ${otazka.odpovedi[moznost]}", style = Pisma.telo, color = barvy.ink)
-
-fun Context.zkopiruj(text: String) =
-    getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("Otázky pro ChatGPT", text))
-
-fun Context.zeSchranky(): String =
-    getSystemService(ClipboardManager::class.java).primaryClip
-        ?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(this)?.toString().orEmpty()
-
-/** Otevře prohlížeč nebo aplikaci. Trenér sám k internetu přístup nemá. */
-fun Context.otevriAdresu(adresa: String) = spust(Intent(Intent.ACTION_VIEW, adresa.toUri()))
-
-fun Context.otevriChat() = otevriAdresu(ADRESA_CHATU)
-
-fun Context.sdilejNavrhy(json: String) {
-    val soubor = File(cacheDir, "navrhy/navrhy-oprav.json").apply { parentFile?.mkdirs() }
-    soubor.writeText(json)
-    val adresa = FileProvider.getUriForFile(this, "${BuildConfig.APPLICATION_ID}.soubory", soubor)
-    val poslat = Intent(Intent.ACTION_SEND).apply {
-        type = "application/json"
-        putExtra(Intent.EXTRA_STREAM, adresa)
-        putExtra(Intent.EXTRA_SUBJECT, "Návrhy oprav k otázkám")
-        clipData = ClipData.newRawUri(null, adresa)
-        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-    }
-    spust(Intent.createChooser(poslat, "Poslat návrhy"))
-}
-
-private fun Context.spust(zamer: Intent) {
-    try {
-        startActivity(zamer)
-    } catch (_: ActivityNotFoundException) {
-        android.widget.Toast.makeText(this, "V telefonu na to není aplikace.", android.widget.Toast.LENGTH_LONG).show()
-    }
-}
 
 @Preview(heightDp = 1200)
 @Composable

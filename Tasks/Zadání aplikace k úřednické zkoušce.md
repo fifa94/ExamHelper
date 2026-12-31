@@ -185,6 +185,13 @@ KONEC
 - Import odmítne starší verzi, duplicitní ID, jiný počet možností než tři a neplatný klíč.
 - Neplatný soubor nezmění nic. Před importem se současná sada uloží, aby šla vrátit.
 
+## Hlášení chyb
+
+- Pády a události si aplikace zapisuje do souborů v telefonu, nezávisle na databázi. Deník má omezenou velikost.
+- Po pádu nabídne Domů kartu **Nahlásit**. Hlášení jde poslat i z Nastavení a nikdy se neposílá samo.
+- Před odesláním jde zobrazit, co v něm je. Oslovení ani jméno sovy neobsahuje.
+- Po pádu do 10 sekund od startu běží příště jen nouzová obrazovka, bez databáze a otázek.
+
 ## Zvláštní část: Zahraniční vztahy a služba
 
 Zvláštní část je řízený rozhovor před komisí, ne test. Aplikace proto místo A/B/C používá kartičky a zkoušení nanečisto.

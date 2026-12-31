@@ -25,6 +25,19 @@ Pro ostrý test jich musí mít klíč aspoň 30.
 
 Texty jsou v `app/src/main/assets/hlasky.json` a dají se tam volně dopisovat. Skupiny: `uvod`, `posta`, `resty`, `radost`, `povzbuzeni`.
 
+## Když něco spadne
+
+Aplikace nemá internet, takže nic neposílá sama. Pád zapíše do telefonu a při dalším spuštění nabídne odeslání hlášení.
+Totéž jde kdykoli v **Nastavení, Nahlásit problém**. Když spadne do 10 sekund od startu, spustí se příště jen obrazovka s hlášením.
+
+V souboru `hlaseni.txt` je popis od uživatelky, verze a telefon, stav otázek a pokroku, výpisy pádů, důvody ukončení ze systému
+a poslední události. Oslovení ani jméno sovy v něm nejsou. Přesná čísla řádků dohledá `retrace` se souborem `mapping.txt` téže verze.
+
+## Nové vydání
+
+1. V `app/build.gradle.kts` zvyš `versionCode` i `versionName`.
+2. Spusť `./gradlew vydani`. APK a jeho `mapping.txt` budou ve složce `vydani`, která není v gitu. Mapování si nech ke každé verzi.
+
 ## Podpisový klíč
 
 **Vyřeš před první instalací do telefonu ségry.** Aktualizace musí mít stejný podpis jako nainstalovaná verze,
