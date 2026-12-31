@@ -43,7 +43,7 @@ class DatabazeTest {
         assertEquals(listOf(odpoved.copy(id = odpovedId)), p.db.odpovedi().zeSezeni(id))
 
         val navrh = NavrhRadek(
-            otazkaId = "a", stara = null, nova = 1, zdroj = "z", duvod = "d", jistotaVysoka = true, datum = 7,
+            otazkaId = "a", stara = null, nova = 1, zdroj = "z", duvod = "d", jistotaVysoka = true, datum = 7, odkaz = "https://example.com",
         )
         val navrhId = p.db.navrhy().vloz(navrh)
         assertEquals(listOf(navrh.copy(id = navrhId)), p.db.navrhy().vsechny().first())
@@ -68,6 +68,7 @@ class DatabazeTest {
             schema.getValue("setupQueries").jsonArray.forEach { db.execSQL(it.jsonPrimitive.content) }
             db.execSQL("INSERT INTO sezeni (id, rezim, zacatek, konec, otazky, pozice, oznacene) VALUES (7, 'UCENI', 1, 2, '[\"a\"]', 0, '[]')")
             db.execSQL("INSERT INTO odpoved (otazkaId, zvolena, cas, trvaniMs, jistota, rezim, sezeniId) VALUES ('a', 1, 2, 3, 'VIM', 'UCENI', 7)")
+            db.execSQL("INSERT INTO navrh (otazkaId, nova, stav, datum) VALUES ('a', 1, 'NESCHVALENY', 3)")
             db.version = 1
         }
         val nova = Databaze.otevri(context, "migrace.db")
@@ -75,6 +76,7 @@ class DatabazeTest {
         assertEquals(listOf("a"), sezeni.otazky)
         assertEquals(DruhUceni.BEZNE, sezeni.druh)
         assertEquals(1, nova.odpovedi().historie().first().single().zvolena)
+        assertEquals(null, nova.navrhy().vsechny().first().single().odkaz)
         nova.close()
     }
 

@@ -2,6 +2,7 @@ package cz.uz.trener.data
 
 import androidx.room.withTransaction
 import cz.uz.trener.domain.LIMIT_TESTU_MS
+import cz.uz.trener.domain.Navrh
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Rezim
 import cz.uz.trener.domain.StavUceni
@@ -38,6 +39,8 @@ class Repozitar(
     val posty: Flow<List<Sezeni>> = db.sezeni().posty()
     val hotoveTesty: Flow<List<Sezeni>> = db.sezeni().hotoveTesty()
     val historie: Flow<List<Odpoved>> = db.odpovedi().historie().map { r -> r.map { it.doDomeny() } }
+
+    val navrhy: Flow<List<Navrh>> = db.navrhy().vsechny().map { r -> r.map { it.doDomeny() } }
 
     val stavUceni: Flow<StavUceni> =
         combine(banka.stav.filterIsInstance<StavBanky.Pripravena>(), historie) { stav, historie ->
@@ -90,6 +93,31 @@ class Repozitar(
         db.odpovedi().vloz(odpoved.doRadku())
         db.sezeni().zmenFrontu(odpoved.sezeniId, fronta)
     }
+
+    /** Novější odpověď k téže otázce nahradí starší. */
+    suspend fun ulozNavrhy(navrhy: List<Navrh>) {
+        val klic = banka.sada().klic
+        db.withTransaction {
+            navrhy.forEach {
+                db.navrhy().smaz(it.otazkaId)
+                db.navrhy().vloz(
+                    NavrhRadek(
+                        otazkaId = it.otazkaId,
+                        stara = klic[it.otazkaId],
+                        nova = it.nova,
+                        zdroj = it.zdroj,
+                        duvod = it.duvod,
+                        poznamka = it.poznamka,
+                        jistotaVysoka = it.jistotaVysoka,
+                        datum = hodiny(),
+                        odkaz = it.odkaz,
+                    ),
+                )
+            }
+        }
+    }
+
+    suspend fun smazNavrh(otazkaId: String) = db.navrhy().smaz(otazkaId)
 
     suspend fun dokonciUceni(id: Long) = db.sezeni().ukonci(id, hodiny())
 

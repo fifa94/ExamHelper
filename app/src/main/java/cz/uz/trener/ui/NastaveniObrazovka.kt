@@ -36,6 +36,7 @@ fun NastaveniObrazovka(
     sada: Sada?,
     dnes: Long,
     onUprav: ((Predvolby) -> Predvolby) -> Unit,
+    onKontrola: () -> Unit,
     onLicence: () -> Unit,
 ) {
     var dialog by rememberSaveable { mutableStateOf<Dialog?>(null) }
@@ -82,6 +83,9 @@ fun NastaveniObrazovka(
                 Prepinac("Zvuky", "Při ztlumeném telefonu mlčí vždy", predvolby.zvuky) { nove ->
                     onUprav { it.copy(zvuky = nove) }
                 }
+            }
+            Skupina("Otázky") {
+                Radek("Kontrola odpovědí", "Ověření klíče přes ChatGPT", onClick = onKontrola)
             }
             Skupina("O aplikaci") {
                 if (sada != null) {
@@ -147,5 +151,5 @@ fun LicenceObrazovka(onZpet: () -> Unit) {
 @Preview(heightDp = 1300)
 @Composable
 private fun UkazkaNastaveni() = TemaTrener(tmavy = false) {
-    NastaveniObrazovka(Predvolby(osloveni = "Jano", denZkousky = 20_900), null, 20_800, {}, {})
+    NastaveniObrazovka(Predvolby(osloveni = "Jano", denZkousky = 20_900), null, 20_800, {}, {}, {})
 }

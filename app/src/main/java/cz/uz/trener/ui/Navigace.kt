@@ -20,6 +20,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -40,6 +41,7 @@ import cz.uz.trener.data.StavBanky
 import cz.uz.trener.domain.Hlasky
 import cz.uz.trener.domain.Zvuk
 import cz.uz.trener.domain.den
+import cz.uz.trener.domain.textProChat
 import java.time.ZoneId
 import kotlin.reflect.KClass
 import kotlinx.serialization.Serializable
@@ -80,6 +82,9 @@ internal object CilKancelar
 
 @Serializable
 internal object Licence
+
+@Serializable
+internal object KontrolaOdpovedi
 
 private class Zalozka(val cil: Any, val trida: KClass<*>, val nazev: String, @DrawableRes val ikona: Int)
 
@@ -123,7 +128,12 @@ fun Navigace(
     zvuk: (Zvuk, Float) -> Unit = { _, _ -> },
 ) {
     val prehraj: (Zvuk, Float) -> Unit = if (predvolby.zvuky) zvuk else ({ _, _ -> })
+    val context = LocalContext.current
     CompositionLocalProvider(
+        LokalniKopirovani provides { otazky ->
+            context.zkopiruj(textProChat(otazky))
+            onUprav { p -> p.copy(kopirovane = otazky.map { it.id }.toSet()) }
+        },
         LokalniEfekty provides predvolby.efekty,
         LokalniZvuk provides prehraj,
         LokalniHlasky provides hlasky,
@@ -204,6 +214,7 @@ private fun Cile(
                         (banka as? StavBanky.Pripravena)?.sada,
                         dnes,
                         onUprav,
+                        onKontrola = { nav.otevri(KontrolaOdpovedi) },
                         onLicence = { nav.otevri(Licence) },
                     )
                 }
@@ -274,6 +285,24 @@ private fun Cile(
                         jmeno = predvolby.jmenoSovy,
                         onJmeno = { nove -> onUprav { it.copy(jmenoSovy = nove) } },
                         onZpet = zpet,
+                    )
+                }
+                composable<KontrolaOdpovedi> {
+                    val vm = model { NavrhyViewModel(repozitar) }
+                    val stav by vm.stav.collectAsStateWithLifecycle()
+                    val zprava by vm.zprava.collectAsStateWithLifecycle()
+                    val context = LocalContext.current
+                    NavrhyObrazovka(
+                        stav,
+                        zprava,
+                        AkceNavrhu(
+                            vloz = { vm.vloz(context.zeSchranky(), predvolby.kopirovane) },
+                            otevriChat = context::otevriChat,
+                            odkaz = context::otevriAdresu,
+                            smaz = vm::smaz,
+                            sdilej = { vm.exportuj(context::sdilejNavrhy) },
+                        ),
+                        zpet,
                     )
                 }
                 composable<Licence> { LicenceObrazovka(zpet) }

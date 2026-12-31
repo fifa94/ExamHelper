@@ -155,38 +155,33 @@ Mají ségru motivovat, aby si pouštěla ostré testy a viděla, že se zlepšu
 
 ChatGPT opravu navrhne, Filip ji ověří a schválí. Nepotřebuje to server ani připojení aplikace k internetu.
 
-1. Ségra u otázky klepne na **Kopírovat pro chat**, nebo označí až 10 otázek najednou.
-2. Text vloží do ChatGPT a jeho odpověď zkopíruje zpět přes **Vložit návrh**.
-3. Aplikace návrh uloží jako neschválený. Klíč se tím nemění.
-4. Přes **Exportovat návrhy** pošle soubor Filipovi libovolnou aplikací.
+1. Ségra u vyhodnocené otázky klepne na **Ověřit v ChatGPT**, nebo v **Nastavení, Kontrola odpovědí** zkopíruje dalších 10 otázek.
+2. Text vloží do ChatGPT, jeho odpověď zkopíruje a v Kontrole odpovědí klepne na **Vložit odpověď**.
+3. Aplikace odpověď porovná s klíčem a uloží. Klíč se tím nemění.
+4. Přes **Poslat Filipovi** odešle soubor `navrhy-oprav.json` libovolnou aplikací.
 5. Filip návrhy ověří v předpisu, upraví `questions.json` a zvýší číslo verze.
-6. Ségra soubor načte přes **Importovat otázky**. Uvidí souhrn změn a potvrdí ho.
+6. Ségra soubor načte přes **Importovat otázky**. Uvidí souhrn změn a potvrdí ho. Do úkolu 2.4 místo toho dostane nové APK.
 
-Text do schránky:
+Celé zadání pro ChatGPT je ve funkci `textProChat`. Ke každé otázce vyžaduje těchto 8 řádků:
 
 ```
-Ověř odpověď na otázku k české úřednické zkoušce.
-Vyhledej aktuální znění předpisu. Pokud si nejsi jistý, napiš to.
-
 ID: ob-001
-Otázka: …
-A) …
-B) …
-C) …
-Současný klíč: B
-
-Odpověz přesně takto:
-ID:
-SPRÁVNĚ: A/B/C
-ZDROJ: zákon, paragraf, odstavec
-DŮVOD: max. 2 věty
-JISTOTA: vysoká/nízká
+SPRÁVNĚ: A, B, C nebo NELZE
+ZNĚNÍ: doslova opsaná vybraná možnost
+ZDROJ: předpis, paragraf, odstavec, písmeno
+ODKAZ: adresa stránky s předpisem
+DŮVOD: nejvýš 2 věty
+JISTOTA: vysoká nebo nízká
+KONEC
 ```
 
 **Kontroly**
 
 - Do schránky jde vždy původní pořadí možností, i když je aplikace na obrazovce míchá.
-- Návrh s neznámým ID aplikace odmítne. Odpověď v jiném formátu uloží jako poznámku k otázce, ze které se kopírovalo.
+- Současný klíč v zadání není, aby ho ChatGPT jen neodkýval. Shodu porovná až aplikace.
+- Písmeno musí sedět k opsanému znění. Odhalí to přehozené možnosti i odpověď pod cizím ID.
+- Návrh s neznámým ID nebo chybějícím řádkem aplikace odmítne a řekne proč. Ostatní z téže dávky uloží.
+- Odpověď v jiném formátu uloží jako poznámku, pokud se kopírovala jediná otázka.
 - Import odmítne starší verzi, duplicitní ID, jiný počet možností než tři a neplatný klíč.
 - Neplatný soubor nezmění nic. Před importem se současná sada uloží, aby šla vrátit.
 
@@ -450,7 +445,7 @@ fun losujTest(otazky: List<Otazka>, pocet: Int = 30, random: Random): List<Otazk
 fun vyhodnotTest(odpovedi: List<Odpoved>, klic: Map<String, Int>): VysledekTestu
 fun zkontrolujSadu(json: String, soucasnaVerze: Int): VysledekKontroly
 fun textProChat(otazky: List<Otazka>): String
-fun prectiNavrhy(text: String, kopirovana: Set<String>): VysledekCteni
+fun prectiNavrhy(text: String, otazky: List<Otazka>, kopirovane: Set<String>): VysledekCteni
 fun vyberOtazky(stav: StavUceni, pocet: Int, ted: Long, random: Random): List<Otazka>
 fun sanceNaSlozeni(uspesnost: List<Double>, pokusu: Int = 10_000, random: Random): Double
 ```

@@ -8,6 +8,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
@@ -37,6 +38,8 @@ data class Predvolby(
     /** Ohňostroj, jiskry a vibrace. */
     val efekty: Boolean = true,
     val zvuky: Boolean = true,
+    /** Otázky, které šly naposledy do schránky. Aplikaci může systém mezitím ukončit. */
+    val kopirovane: Set<String> = emptySet(),
 )
 
 class Nastaveni(context: Context) {
@@ -60,6 +63,7 @@ class Nastaveni(context: Context) {
             vzhled = Vzhled.entries.find { it.name == p[VZHLED] } ?: vychozi.vzhled,
             efekty = p[EFEKTY] ?: vychozi.efekty,
             zvuky = p[ZVUKY] ?: vychozi.zvuky,
+            kopirovane = p[KOPIROVANE] ?: vychozi.kopirovane,
         )
     }
 
@@ -72,6 +76,7 @@ class Nastaveni(context: Context) {
         p[VZHLED] = nove.vzhled.name
         p[EFEKTY] = nove.efekty
         p[ZVUKY] = nove.zvuky
+        p[KOPIROVANE] = nove.kopirovane
     }
 
     private companion object {
@@ -83,5 +88,6 @@ class Nastaveni(context: Context) {
         val VZHLED = stringPreferencesKey("vzhled")
         val EFEKTY = booleanPreferencesKey("efekty")
         val ZVUKY = booleanPreferencesKey("zvuky")
+        val KOPIROVANE = stringSetPreferencesKey("kopirovane")
     }
 }

@@ -61,18 +61,19 @@ sealed interface VysledekKontroly {
     data class Neuspech(val chyby: List<String>) : VysledekKontroly
 }
 
+/** Odpověď z ChatGPT k jedné otázce. Klíč sama nikdy nemění. */
 data class Navrh(
     val otazkaId: String,
-    val nova: Int,
-    val zdroj: String,
-    val duvod: String,
-    val jistotaVysoka: Boolean,
+    /** null = chat odpověď nenašel, nebo přišla v jiném formátu a je v [poznamka]. */
+    val nova: Int?,
+    val zdroj: String? = null,
+    val duvod: String? = null,
+    val odkaz: String? = null,
+    val jistotaVysoka: Boolean = false,
+    val poznamka: String? = null,
 )
 
-sealed interface VysledekCteni {
-    data class Uspech(val navrhy: List<Navrh>) : VysledekCteni
-    data class Neuspech(val chyby: List<String>) : VysledekCteni
-}
+data class VysledekCteni(val navrhy: List<Navrh> = emptyList(), val chyby: List<String> = emptyList())
 
 /** Všechno, z čeho se vybírají otázky k učení. */
 data class StavUceni(val otazky: List<Otazka>, val historie: List<Odpoved>)

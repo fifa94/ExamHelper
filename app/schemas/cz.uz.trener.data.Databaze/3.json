@@ -1,0 +1,253 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "6f0afdcba92cc11b7655c8e9eb9c5d52",
+    "entities": [
+      {
+        "tableName": "odpoved",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `otazkaId` TEXT NOT NULL, `zvolena` INTEGER, `cas` INTEGER NOT NULL, `trvaniMs` INTEGER NOT NULL, `jistota` TEXT, `rezim` TEXT NOT NULL, `sezeniId` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "otazkaId",
+            "columnName": "otazkaId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "zvolena",
+            "columnName": "zvolena",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "cas",
+            "columnName": "cas",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "trvaniMs",
+            "columnName": "trvaniMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "jistota",
+            "columnName": "jistota",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "rezim",
+            "columnName": "rezim",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sezeniId",
+            "columnName": "sezeniId",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_odpoved_sezeniId",
+            "unique": false,
+            "columnNames": [
+              "sezeniId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_odpoved_sezeniId` ON `${TABLE_NAME}` (`sezeniId`)"
+          },
+          {
+            "name": "index_odpoved_otazkaId",
+            "unique": false,
+            "columnNames": [
+              "otazkaId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_odpoved_otazkaId` ON `${TABLE_NAME}` (`otazkaId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "sezeni",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `rezim` TEXT NOT NULL, `zacatek` INTEGER NOT NULL, `konec` INTEGER, `limitDo` INTEGER, `otazky` TEXT NOT NULL, `pozice` INTEGER NOT NULL, `oznacene` TEXT NOT NULL, `spravne` INTEGER, `celkem` INTEGER, `slozeno` INTEGER, `druh` TEXT NOT NULL DEFAULT 'BEZNE')",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rezim",
+            "columnName": "rezim",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "zacatek",
+            "columnName": "zacatek",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "konec",
+            "columnName": "konec",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "limitDo",
+            "columnName": "limitDo",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "otazky",
+            "columnName": "otazky",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pozice",
+            "columnName": "pozice",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "oznacene",
+            "columnName": "oznacene",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "spravne",
+            "columnName": "spravne",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "celkem",
+            "columnName": "celkem",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "slozeno",
+            "columnName": "slozeno",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "druh",
+            "columnName": "druh",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "'BEZNE'"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "navrh",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `otazkaId` TEXT NOT NULL, `stara` INTEGER, `nova` INTEGER, `zdroj` TEXT, `duvod` TEXT, `poznamka` TEXT, `jistotaVysoka` INTEGER, `stav` TEXT NOT NULL, `datum` INTEGER NOT NULL, `odkaz` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "otazkaId",
+            "columnName": "otazkaId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "stara",
+            "columnName": "stara",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nova",
+            "columnName": "nova",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "zdroj",
+            "columnName": "zdroj",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "duvod",
+            "columnName": "duvod",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "poznamka",
+            "columnName": "poznamka",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "jistotaVysoka",
+            "columnName": "jistotaVysoka",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "stav",
+            "columnName": "stav",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "datum",
+            "columnName": "datum",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "odkaz",
+            "columnName": "odkaz",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_navrh_otazkaId",
+            "unique": false,
+            "columnNames": [
+              "otazkaId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_navrh_otazkaId` ON `${TABLE_NAME}` (`otazkaId`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '6f0afdcba92cc11b7655c8e9eb9c5d52')"
+    ]
+  }
+}

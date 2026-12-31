@@ -1,5 +1,6 @@
 package cz.uz.trener.ui
 
+import android.content.Context
 import android.graphics.Bitmap
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -35,6 +36,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.hasScrollAction
+import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Prostredi
 import cz.uz.trener.data.BarvaSovy
@@ -46,7 +48,11 @@ import cz.uz.trener.domain.Hlasky
 import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.LIMIT_TESTU_MS
 import cz.uz.trener.domain.Odmena
+import cz.uz.trener.domain.Otazka
 import cz.uz.trener.domain.Predmet
+import cz.uz.trener.domain.exportNavrhu
+import cz.uz.trener.domain.pismeno
+import cz.uz.trener.domain.textProChat
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Rezim
 import java.io.File
@@ -130,6 +136,8 @@ class PruchodTest {
         klepni("Vím")
         cekejNa("Tentokrát ne")
         snimek("$predpona-uceni-chyba")
+        compose.onNodeWithText("Ověřit v ChatGPT").performScrollTo()
+        snimek("$predpona-uceni-chat")
 
         compose.onNodeWithText("Učení, 1 z", substring = true).assertExists()
         zpet()
@@ -152,7 +160,7 @@ class PruchodTest {
         compose.onNodeWithText("Označit k pozdější kontrole").performScrollTo().performClick()
         compose.waitForIdle()
         // Před odevzdáním nesmí být nikde vidět, co je správně.
-        listOf("Správn", "Zdroj", "Tentokrát").forEach {
+        listOf("Správn", "Zdroj", "Tentokrát", "ChatGPT").forEach {
             compose.onAllNodesWithText(it, substring = true).assertCountEquals(0)
         }
         snimek("$predpona-test")
@@ -276,6 +284,47 @@ class PruchodTest {
         cekejNa("SIL OPEN FONT LICENSE")
         zpet()
         cekejNa("O tobě")
+        p.zavri()
+    }
+
+    @Test
+    fun `kontrola pres ChatGPT nezmeni klic a jde poslat dal`() {
+        val p = Prostredi()
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val sada = runBlocking { p.repozitar.banka.sada() }
+        var predvolby by mutableStateOf(Predvolby(uvitana = true))
+        compose.setContent {
+            TemaTrener(false) { Navigace(p.repozitar, predvolby, onUprav = { predvolby = it(predvolby) }, hlasky = hlasky) }
+        }
+        cekejNa("Tvoje hodnost")
+        zalozka("Nastavení")
+        cekejNa("O tobě")
+        compose.onNodeWithText("Kontrola odpovědí").performScrollTo().performClick()
+        cekejNa("Zkontrolováno 0 z 40")
+        klepni("1. Zkopírovat 10 otázek")
+        cekejNa("Zkopírováno")
+        val davka = sada.otazky.take(10)
+        assertEquals(textProChat(davka), context.zeSchranky())
+        assertEquals(davka.map { it.id }.toSet(), predvolby.kopirovane)
+
+        // První odpověď jinak než klíč, druhá souhlasí, třetí je vadná.
+        fun odpoved(o: Otazka, moznost: Int) = "ID: ${o.id}\nSPRÁVNĚ: ${pismeno(moznost)}\nZNĚNÍ: ${o.odpovedi[moznost]}\n" +
+            "ZDROJ: smyšlený předpis, § 1\nODKAZ: https://example.com/\nDŮVOD: Plyne to z § 1.\nJISTOTA: nízká\nKONEC\n"
+        val (a, b, c) = davka
+        context.zkopiruj(odpoved(a, (a.spravna!! + 1) % 3) + odpoved(b, b.spravna!!) + odpoved(c, 0).replace("JISTOTA", "JINAK"))
+        klepni("3. Vložit odpověď")
+        cekejNa("Uloženo: 2 odpovědi")
+        compose.onNodeWithText("Otázka ${c.id}: chybí řádek JISTOTA.").assertExists()
+        cekejNa("Zkontrolováno 2 z 40")
+        snimek("kontrola")
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText(a.text))
+        snimek("kontrola-navrh")
+        assertEquals(sada.klic, runBlocking { p.repozitar.banka.sada().klic })
+
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Poslat Filipovi"))
+        // Klepnout tu nejde: FileProvider na Windows neumí cesty se zpětným lomítkem.
+        val export = runBlocking { exportNavrhu(sada, p.repozitar.navrhy.first(), p.ted) }
+        assertTrue(a.id in export && b.id in export && c.id !in export)
         p.zavri()
     }
 

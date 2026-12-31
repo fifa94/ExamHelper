@@ -103,7 +103,10 @@ private fun Dotaz(
                         }
                     }
                 }
-                if (stav.vyhodnoceno) Vysvetleni(stav.otazka)
+                if (stav.vyhodnoceno) {
+                    Vysvetleni(stav.otazka)
+                    KopirovatProChat(stav.otazka)
+                }
             }
         }
         SpodniLista {
@@ -230,6 +233,7 @@ fun SpravnaOdpoved(otazka: Otazka, zvolena: Int? = null, bezOdpovedi: Boolean = 
         if (bezOdpovedi) Text("Bez odpovědi", style = Pisma.male, color = barvy.red)
         otazka.spravna?.let { Moznost(otazka.odpovedi[it], StavMoznosti.SPRAVNA) }
         Vysvetleni(otazka)
+        KopirovatProChat(otazka)
     }
 }
 

@@ -15,6 +15,7 @@ import androidx.room.RoomDatabase
 import androidx.room.TypeConverter
 import androidx.room.TypeConverters
 import cz.uz.trener.domain.Jistota
+import cz.uz.trener.domain.Navrh
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Rezim
 import kotlinx.coroutines.flow.Flow
@@ -69,9 +70,9 @@ data class Sezeni(
     @ColumnInfo(defaultValue = "BEZNE") val druh: DruhUceni = DruhUceni.BEZNE,
 )
 
-enum class StavNavrhu { NESCHVALENY, EXPORTOVANY }
+enum class StavNavrhuVDb { NESCHVALENY, EXPORTOVANY }
 
-/** Návrh opravy klíče. Plní se až od úkolu 2.2. */
+/** Odpověď z ChatGPT, ke každé otázce nejvýš jedna. */
 @Entity(tableName = "navrh", indices = [Index("otazkaId")])
 data class NavrhRadek(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -83,9 +84,12 @@ data class NavrhRadek(
     val duvod: String?,
     val poznamka: String? = null,
     val jistotaVysoka: Boolean?,
-    val stav: StavNavrhu = StavNavrhu.NESCHVALENY,
+    val stav: StavNavrhuVDb = StavNavrhuVDb.NESCHVALENY,
     val datum: Long,
-)
+    val odkaz: String? = null,
+) {
+    fun doDomeny() = Navrh(otazkaId, nova, zdroj, duvod, odkaz, jistotaVysoka == true, poznamka)
+}
 
 class Prevodniky {
     @TypeConverter
@@ -162,15 +166,18 @@ interface NavrhDao {
     @Insert
     suspend fun vloz(navrh: NavrhRadek): Long
 
+    @Query("DELETE FROM navrh WHERE otazkaId = :otazkaId")
+    suspend fun smaz(otazkaId: String)
+
     @Query("SELECT * FROM navrh ORDER BY datum DESC, id DESC")
     fun vsechny(): Flow<List<NavrhRadek>>
 }
 
 @Database(
     entities = [OdpovedRadek::class, Sezeni::class, NavrhRadek::class],
-    version = 2,
-    // 2: sezeni.druh
-    autoMigrations = [AutoMigration(from = 1, to = 2)],
+    version = 3,
+    // 2: sezeni.druh, 3: navrh.odkaz
+    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3)],
 )
 @TypeConverters(Prevodniky::class)
 abstract class Databaze : RoomDatabase() {

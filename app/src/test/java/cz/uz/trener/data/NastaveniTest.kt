@@ -14,7 +14,7 @@ class NastaveniTest {
     fun `ulozi se vsechno a datum jde smazat`() = runBlocking {
         val nastaveni = Nastaveni(ApplicationProvider.getApplicationContext())
         assertEquals(Predvolby(), nastaveni.predvolby.first())
-        val nove = Predvolby(true, "Jano", 20_900, "Berta", BarvaSovy.SEDA, Vzhled.TMAVY, efekty = false, zvuky = false)
+        val nove = Predvolby(true, "Jano", 20_900, "Berta", BarvaSovy.SEDA, Vzhled.TMAVY, efekty = false, zvuky = false, setOf("ob-001"))
         nastaveni.uprav { nove }
         assertEquals(nove, nastaveni.predvolby.first())
         nastaveni.uprav { it.copy(denZkousky = null) }
