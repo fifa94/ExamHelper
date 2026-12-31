@@ -1,0 +1,5282 @@
+{
+  "verze": 1,
+  "cast": "zvlastni",
+  "obor": "08 Zahraniční vztahy a služba",
+  "zdroj": "Studijní text MZV, prosinec 2024 (UT_08, 20250217)",
+  "aktualizace_overeny_k": "2026-12-31",
+  "okruhy": [
+    {
+      "id": 1,
+      "nazev": "Zahraniční politika České republiky",
+      "zneni": "Hlavní cíle, nástroje a východiska zahraniční politiky České republiky.",
+      "strany": [
+        5,
+        8
+      ],
+      "kostra": [
+        "Úvod: z čeho zahraniční politika ČR vychází (Koncepce, programové prohlášení vlády)",
+        "Východiska: EU, NATO a OSN jako rámce, sousedé, hodnoty",
+        "Pět cílů: tři globální a dva národní",
+        "Nástroje: ke každému cíli aspoň dva příklady",
+        "Závěr: cíle jsou provázané; dodat, co změnila Koncepce z roku 2025"
+      ],
+      "karticky": [
+        {
+          "id": "zv-01-k01",
+          "otazka": "Z jakých dokumentů vychází zahraniční politika ČR?",
+          "strana": 5,
+          "doklad": "tím nejdůležitějším je Koncepce zahraniční politiky",
+          "aktualne": "Text uvádí Koncepci z roku 2015 a prohlášení vlády z roku 2022. Platí nová Koncepce zahraniční politiky schválená vládou 28. května 2025 a programové prohlášení vlády z ledna 2026.",
+          "overit": true,
+          "body": [
+            "Koncepce zahraniční politiky ČR jako nejdůležitější dokument",
+            "programové prohlášení vlády",
+            "tematické a teritoriální koncepce, např. Bezpečnostní strategie",
+            "Strategie zahraniční rozvojové spolupráce 2018–2030",
+            "Koncepce politiky ČR v EU"
+          ]
+        },
+        {
+          "id": "zv-01-k02",
+          "otazka": "Jaké cíle stanoví Koncepce podle učebního textu?",
+          "strana": 5,
+          "doklad": "tři globální (bezpečnost, prosperita",
+          "aktualne": "V Koncepci z roku 2025 je hlavním cílem bezpečnost státu a občanů. Další cíle: spojenectví a partnerství, ochrana a prosazování hodnot, ekonomická prosperita. Trvalé cíle: moderní služby občanům a dobré jméno Česka.",
+          "overit": true,
+          "body": [
+            "globální: bezpečnost",
+            "globální: prosperita a udržitelný rozvoj",
+            "globální: lidská důstojnost včetně lidských práv",
+            "národní: služba občanům",
+            "národní: dobré jméno ČR"
+          ]
+        },
+        {
+          "id": "zv-01-k03",
+          "otazka": "Jaké jsou hlavní rámce působení ČR v zahraničí?",
+          "strana": 5,
+          "doklad": "Základní rámec pro uskutečňování ZP představuje EU",
+          "body": [
+            "EU: základní rámec pro uskutečňování zahraniční politiky",
+            "NATO: bezpečnostně-politické ukotvení",
+            "OSN: univerzální rámec pro multilaterální působení",
+            "ČR působí i v OBSE a dalších strukturách"
+          ]
+        },
+        {
+          "id": "zv-01-k04",
+          "otazka": "Na jakých hodnotách a tradicích stojí česká zahraniční politika?",
+          "strana": 5,
+          "doklad": "ZP specificky vychází z odkazu českého humanistického myšlení",
+          "body": [
+            "demokracie a právní stát",
+            "univerzálnost a nedělitelnost lidských práv",
+            "zásady Charty OSN a mezinárodního práva",
+            "český humanismus, zejména T. G. Masaryk",
+            "odkaz Charty 77"
+          ]
+        },
+        {
+          "id": "zv-01-k05",
+          "otazka": "Jaké jsou cíle v oblasti bezpečnosti?",
+          "strana": 6,
+          "doklad": "zajistit bezpečnost obyvatel a ochranu jejich života",
+          "body": [
+            "bezpečnost obyvatel, jejich života, zdraví a majetku",
+            "bezpečnost a funkčnost státních institucí",
+            "obrana životních zájmů: suverenita, územní celistvost, politická nezávislost",
+            "prosazování strategických a dalších významných zájmů"
+          ]
+        },
+        {
+          "id": "zv-01-k06",
+          "otazka": "Jakými nástroji ČR zajišťuje bezpečnost?",
+          "strana": 6,
+          "doklad": "systém kolektivní obrany NATO založený na závazku vzájemné obrany",
+          "body": [
+            "nástroje EU a NATO, členství v OSN a OBSE",
+            "kolektivní obrana NATO",
+            "účast v misích k udržení míru a zvládání krizí",
+            "kontrolní režimy a nešíření zbraní hromadného ničení",
+            "diverzifikace dodávek strategických surovin",
+            "boj proti terorismu a organizovanému zločinu"
+          ]
+        },
+        {
+          "id": "zv-01-k07",
+          "otazka": "Jakými nástroji ČR podporuje prosperitu a udržitelný rozvoj?",
+          "strana": 7,
+          "doklad": "vytváření podmínek pro rozvoj ekonomických kontaktů nejen v oblasti",
+          "body": [
+            "členství v EU a na jejím vnitřním trhu",
+            "společná obchodní politika a posilování WTO",
+            "ekonomická diplomacie",
+            "zahraniční rozvojová spolupráce",
+            "aktivní působení v OSN, cíle udržitelného rozvoje"
+          ]
+        },
+        {
+          "id": "zv-01-k08",
+          "otazka": "Jakými nástroji ČR podporuje lidskou důstojnost a lidská práva?",
+          "strana": 7,
+          "doklad": "podpora mezinárodního trestního soudnictví",
+          "body": [
+            "podpora lidských práv a demokracie v OSN, Radě Evropy, OBSE a ILO",
+            "rozvojová spolupráce zaměřená na demokracii a transformaci",
+            "humanitární pomoc",
+            "podpora mezinárodního trestního soudnictví"
+          ]
+        },
+        {
+          "id": "zv-01-k09",
+          "otazka": "Co patří ke službě občanům v zahraniční politice?",
+          "strana": 8,
+          "doklad": "konzulární služba – zajišťování potřebné pomoci občanům",
+          "body": [
+            "cíl: využít příležitosti mezinárodní mobility a omezit její rizika",
+            "konzulární služba: pomoc občanům ČR i dalších států EU",
+            "vízová služba: regulace vstupu a pobytu cizinců"
+          ]
+        },
+        {
+          "id": "zv-01-k10",
+          "otazka": "Jak ČR buduje dobré jméno v zahraničí?",
+          "strana": 8,
+          "doklad": "síť Českých center v zahraničí",
+          "body": [
+            "práce se značkou (brandingem) ČR",
+            "aktivní kulturní politika",
+            "Česká centra a CzechTourism",
+            "spolupráce s krajany",
+            "zapojení cizinců, kteří šíří dobré jméno ČR v zemi původu"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-01-q01",
+          "otazka": "Který z těchto cílů označuje Koncepce v učebním textu za národní?",
+          "strana": 5,
+          "doklad": "dva národní cíle (služba občanům",
+          "odpovedi": [
+            "Prosperita a udržitelný rozvoj",
+            "Dobré jméno ČR",
+            "Lidská důstojnost"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-01-q02",
+          "otazka": "Kolik hlavních cílů definuje Koncepce v učebním textu?",
+          "strana": 6,
+          "doklad": "Koncepce definuje pět hlavních cílů",
+          "odpovedi": [
+            "Pět: tři globální a dva národní",
+            "Čtyři: dva globální a dva národní",
+            "Šest: tři globální a tři národní"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-01-q03",
+          "otazka": "Jak text charakterizuje velikost ČR?",
+          "strana": 5,
+          "doklad": "v globálním kontextu malou, v evropském měřítku středně velkou",
+          "odpovedi": [
+            "Globálně i v evropském měřítku malá země",
+            "Globálně malá, v evropském měřítku středně velká země",
+            "Globálně středně velká, v evropském měřítku malá země"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-01-q04",
+          "otazka": "Co je podle textu základním rámcem bezpečnostně-politického ukotvení ČR?",
+          "strana": 5,
+          "doklad": "základním rámcem pro bezpečnostně-politické ukotvení",
+          "odpovedi": [
+            "Evropská unie",
+            "Severoatlantická aliance",
+            "OBSE"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-01-q05",
+          "otazka": "Která instituce patří k nástrojům dobrého jména ČR?",
+          "strana": 8,
+          "doklad": "činnost agentury CzechTourism",
+          "odpovedi": [
+            "Česká centra",
+            "Česká exportní banka",
+            "Bezpečnostní rada státu"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-01-d01",
+          "otazka": "Proč text mluví o Koncepci z roku 2015 jako o částečně překonané?",
+          "strana": 5,
+          "doklad": "je dnes Koncepce v jistých aspektech překonaným dokumentem",
+          "aktualne": "V květnu 2025 ji nahradila nová Koncepce. Reaguje mimo jiné na ruskou agresi proti Ukrajině a staví bezpečnost jako hlavní cíl.",
+          "overit": true,
+          "body": [
+            "od roku 2015 se svět zásadně proměnil",
+            "mění se mocenské poměry a svět směřuje k multipolaritě",
+            "roste vliv nestátních aktérů",
+            "přesto stále dobře vystihovala dlouhodobé trendy"
+          ]
+        },
+        {
+          "id": "zv-01-d02",
+          "otazka": "Jak spolu jednotlivé cíle zahraniční politiky souvisejí?",
+          "strana": 6,
+          "doklad": "provázané a vzájemně se podmiňující",
+          "body": [
+            "cíle nejsou oddělené, vzájemně se podmiňují",
+            "lidská práva omezují vznik bezpečnostních hrozeb",
+            "globální prosperita zlepšuje bezpečnostní situaci",
+            "uveďte vlastní příklad, např. rozvojová spolupráce"
+          ]
+        },
+        {
+          "id": "zv-01-d03",
+          "otazka": "Proč je pro ČR důležitý předvídatelný mezinárodní řád?",
+          "strana": 5,
+          "doklad": "usiluje o otevřený a předvídatelný mezinárodní ekonomický řád",
+          "body": [
+            "ČR má otevřenou ekonomiku",
+            "jako menší země těží z jasných a spravedlivých pravidel",
+            "omezené zdroje ji nutí stanovit si priority"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nazev": "Principy a priority politiky ČR v EU, vztah k eurozóně",
+      "zneni": "Hlavní principy a priority politiky ČR v EU a její vztah k eurozóně.",
+      "strany": [
+        9,
+        13
+      ],
+      "kostra": [
+        "Úvod: členství v EU je strategickou volbou ČR",
+        "Principy: jednota EU, subsidiarita a proporcionalita, aktivní člen",
+        "Cíle a priority: čtyři cíle a pět priorit z učebního textu",
+        "Eurozóna: závazek přijmout euro, maastrichtská kritéria, termín není stanoven",
+        "Závěr: postoj současné vlády k euru a k pravomocem EU"
+      ],
+      "karticky": [
+        {
+          "id": "zv-02-k01",
+          "otazka": "Jak text popisuje význam členství ČR v EU?",
+          "strana": 9,
+          "doklad": "Vláda chápe členství ČR v EU především jako politický projekt",
+          "aktualne": "Popisuje postoj minulých vlád. Programové prohlášení z ledna 2026 označuje ČR za svrchovaný členský stát EU, odmítá přesun dalších pravomocí na EU a hájí princip jednomyslnosti.",
+          "overit": true,
+          "body": [
+            "politický projekt a strategická volba",
+            "ekonomický, sociální, kulturní a bezpečnostní rámec rozvoje",
+            "strategickým zájmem je být plnohodnotným, aktivním a respektovaným členem",
+            "strategickým zájmem je i jednota EU"
+          ]
+        },
+        {
+          "id": "zv-02-k02",
+          "otazka": "Které dokumenty určují politiku ČR v EU?",
+          "strana": 9,
+          "doklad": "jsou obsaženy v Koncepci politiky ČR v EU",
+          "aktualne": "Aktuální programové prohlášení vlády je z ledna 2026.",
+          "overit": true,
+          "body": [
+            "Koncepce politiky ČR v EU z roku 2015",
+            "programové prohlášení vlády"
+          ]
+        },
+        {
+          "id": "zv-02-k03",
+          "otazka": "Jaké čtyři cíle evropské integrace text uvádí?",
+          "strana": 12,
+          "doklad": "prostřednictvím čtyř konkrétních cílů evropské integrace",
+          "body": [
+            "mír a bezpečnost",
+            "hospodářský rozvoj",
+            "spravedlnost a solidarita",
+            "pevné evropské ukotvení ČR"
+          ]
+        },
+        {
+          "id": "zv-02-k04",
+          "otazka": "Jakých pět priorit ČR v EU text uvádí?",
+          "strana": 12,
+          "doklad": "Priorita: Akceschopná Společná bezpečnostní a obranná politika EU",
+          "aktualne": "Příprava na vstup do eurozóny už prioritou není. Současná vláda se zavázala nepodnikat kroky k přijetí eura.",
+          "overit": true,
+          "body": [
+            "akceschopná společná bezpečnostní a obranná politika",
+            "prohlubování vnitřního trhu",
+            "efektivní čerpání evropských fondů",
+            "společný postup proti daňovým únikům",
+            "příprava na vstup do eurozóny"
+          ]
+        },
+        {
+          "id": "zv-02-k05",
+          "otazka": "Jaký je postoj k migraci podle učebního textu?",
+          "strana": 10,
+          "doklad": "Rozhodování o přijímání uprchlíků i migrantů",
+          "aktualne": "Od června 2026 se v EU použije Pakt o migraci a azylu. Současný postoj vlády si ověřte.",
+          "overit": true,
+          "body": [
+            "o přijímání uprchlíků a migrantů mají rozhodovat státy",
+            "změna pravidel společného azylového systému proti zneužívání",
+            "ochrana schengenské hranice",
+            "pomoc v zemích původu a prvního útočiště"
+          ]
+        },
+        {
+          "id": "zv-02-k06",
+          "otazka": "Co je eurozóna a jaký k ní má ČR vztah?",
+          "strana": 10,
+          "doklad": "ČR je s eurozónou velmi úzce spjata",
+          "aktualne": "Text uvádí 19 států. Od roku 2023 je členem Chorvatsko a od 1. ledna 2026 Bulharsko, takže eurozóna má 21 členů.",
+          "overit": true,
+          "body": [
+            "státy EU, které přijaly euro jako zákonnou měnu",
+            "ČR do eurozóny vyváží podstatnou část exportu",
+            "proto má zájem na stabilní eurozóně",
+            "měnovou politiku řídí Evropská centrální banka"
+          ]
+        },
+        {
+          "id": "zv-02-k07",
+          "otazka": "Jaká jsou maastrichtská konvergenční kritéria?",
+          "strana": 10,
+          "doklad": "splnění Maastrichtských konvergenčních kritérií",
+          "body": [
+            "schodek veřejných rozpočtů do 3 % HDP",
+            "veřejný dluh do 60 % HDP",
+            "inflace nejvýš o 1,5 procentního bodu nad třemi nejlepšími zeměmi",
+            "dlouhodobé úrokové sazby nejvýš o 2 procentní body nad nimi",
+            "účast v systému směnných kurzů ERM aspoň dva roky"
+          ]
+        },
+        {
+          "id": "zv-02-k08",
+          "otazka": "Jaké závazky má ČR k přijetí eura?",
+          "strana": 11,
+          "doklad": "V přístupové smlouvě se ČR zavázala k přijetí",
+          "body": [
+            "závazek přijmout euro je v přístupové smlouvě",
+            "termín určuje vláda",
+            "podmínkou je splnění maastrichtských kritérií",
+            "základním dokumentem je Národní plán zavedení eura z roku 2007",
+            "termín není stanoven"
+          ]
+        },
+        {
+          "id": "zv-02-k09",
+          "otazka": "Co mluví pro připravenost ČR na euro a co proti?",
+          "strana": 11,
+          "doklad": "Nedokončený proces reálné ekonomické konvergence",
+          "body": [
+            "pro: otevřená ekonomika provázaná s eurozónou",
+            "pro: odolný bankovní sektor a sladěné finanční trhy",
+            "proti: nedokončená cenová a mzdová konvergence",
+            "proti: dlouhodobá udržitelnost veřejných rozpočtů",
+            "proti: růst cen nemovitostí a hypoték"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-02-q01",
+          "otazka": "Který stát získal výjimku z povinnosti přijmout euro?",
+          "strana": 10,
+          "doklad": "Dánsko získalo výjimku z povinnosti přijetí euro",
+          "odpovedi": [
+            "Polsko",
+            "Dánsko",
+            "Maďarsko"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-02-q02",
+          "otazka": "Jaká je hranice veřejného dluhu podle maastrichtských kritérií?",
+          "strana": 10,
+          "doklad": "Celkové veřejné zadlužení nesmí překročit 60 % HDP",
+          "odpovedi": [
+            "50 % HDP",
+            "80 % HDP",
+            "60 % HDP"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-02-q03",
+          "otazka": "Kdo určuje termín, ke kterému bude ČR usilovat o přijetí eura?",
+          "strana": 11,
+          "doklad": "Termín, ke kterému bude ČR usilovat o přijetí eura, určí vláda",
+          "odpovedi": [
+            "Česká národní banka",
+            "Vláda",
+            "Evropská centrální banka"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-02-q04",
+          "otazka": "Od kdy jsou euromince a eurobankovky oficiálním platidlem?",
+          "strana": 11,
+          "doklad": "2002 - 1. ledna se bankovky a mince eura stávají",
+          "odpovedi": [
+            "Od 1. ledna 1999",
+            "Od 1. ledna 2002",
+            "Od 1. ledna 2004"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-02-q05",
+          "otazka": "Kolik států má eurozóna od 1. ledna 2026?",
+          "strana": 10,
+          "doklad": "Eurozóna je tvořena 19 státy",
+          "aktualne": "Učební text uvádí 19 států, což už neplatí. Přibylo Chorvatsko (2023) a Bulharsko (2026).",
+          "overit": true,
+          "odpovedi": [
+            "19",
+            "20",
+            "21"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-02-q06",
+          "otazka": "Jak dlouhá účast v systému ERM se vyžaduje před přijetím eura?",
+          "strana": 10,
+          "doklad": "po dobu nejméně dvou let bez závažného napětí",
+          "odpovedi": [
+            "Jeden rok",
+            "Pět let",
+            "Dva roky"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-02-d01",
+          "otazka": "Proč ČR dosud nestanovila datum přijetí eura?",
+          "strana": 11,
+          "doklad": "doporučily prozatím nestanovit cílové datum",
+          "aktualne": "Vláda od prosince 2025 euro přijmout nechce a zavázala se nepodnikat k tomu žádné kroky. Závazek z přístupové smlouvy trvá.",
+          "overit": true,
+          "body": [
+            "doporučilo to ministerstvo financí s ČNB podle vyhodnocení kritérií",
+            "chybí dokončení ekonomické konvergence",
+            "jde také o politické rozhodnutí",
+            "závazek přijmout euro přitom nadále platí"
+          ]
+        },
+        {
+          "id": "zv-02-d02",
+          "otazka": "Co znamená důraz na subsidiaritu a proporcionalitu v politice ČR?",
+          "strana": 9,
+          "doklad": "posílení principů subsidiarity a proporcionality",
+          "body": [
+            "EU má dělat jen to, co státy samy nezvládnou lépe",
+            "opatření nemá jít nad nezbytný rámec",
+            "posiluje se role členských států a Evropské rady",
+            "důležitější je kvalita než množství aktivit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nazev": "Instituce EU",
+      "zneni": "Institucionální architektura EU a vztahy mezi hlavními institucemi.",
+      "strany": [
+        14,
+        18
+      ],
+      "kostra": [
+        "Úvod: rámec dala Lisabonská smlouva (2009)",
+        "Kdo je kdo: Evropská rada, Rada, Parlament, Komise",
+        "Zákonodárství: Komise navrhuje, Rada a Parlament schvalují",
+        "Hlasování v Radě a předsednictví",
+        "Závěr: rovnováha zájmů států, občanů a EU"
+      ],
+      "karticky": [
+        {
+          "id": "zv-03-k01",
+          "otazka": "Co změnila Lisabonská smlouva v institucích EU?",
+          "strana": 14,
+          "doklad": "LS mezi orgány EU poprvé výslovně zařadila též Evropskou radu",
+          "body": [
+            "Evropská rada je výslovně orgánem EU",
+            "zůstal trojúhelník Parlament, Rada a Komise",
+            "výrazně posílil Evropský parlament",
+            "rozšířilo se hlasování kvalifikovanou většinou"
+          ]
+        },
+        {
+          "id": "zv-03-k02",
+          "otazka": "Co je Evropská rada a kdo v ní zasedá?",
+          "strana": 14,
+          "doklad": "ER tvoří spolu s jejím předsedou hlavy států",
+          "body": [
+            "vrcholný politický orgán EU",
+            "hlavy států nebo předsedové vlád",
+            "předseda Evropské rady a předseda Komise",
+            "účastní se i vysoký představitel",
+            "za ČR obvykle předseda vlády"
+          ]
+        },
+        {
+          "id": "zv-03-k03",
+          "otazka": "Jaké má Evropská rada úkoly a pravomoci?",
+          "strana": 14,
+          "doklad": "Hlavním posláním ER je přispívat k nalezení shody",
+          "body": [
+            "určuje politické směřování a priority EU",
+            "volí svého předsedu",
+            "nominuje předsedu Komise a jmenuje Komisi",
+            "rozhoduje o předsednictví a formacích Rady",
+            "nemá legislativní pravomoc"
+          ]
+        },
+        {
+          "id": "zv-03-k04",
+          "otazka": "Jak Evropská rada rozhoduje a jak volí předsedu?",
+          "strana": 14,
+          "doklad": "ER volí svého předsedu kvalifikovanou většinou na období 2,5 roku",
+          "aktualne": "Předsedou je od 1. prosince 2024 António Costa.",
+          "overit": true,
+          "body": [
+            "rozhoduje konsensem, bez hlasování",
+            "výstupem jsou závěry",
+            "předsedu volí kvalifikovanou většinou na 2,5 roku",
+            "mandát lze obnovit jednou"
+          ]
+        },
+        {
+          "id": "zv-03-k05",
+          "otazka": "Co je Rada EU a jaké má funkce?",
+          "strana": 15,
+          "doklad": "Rada je tak „hlasem členských států“",
+          "body": [
+            "zastupuje členské státy na úrovni ministrů",
+            "zasedá v resortních formacích",
+            "legislativní a rozpočtová funkce spolu s Parlamentem",
+            "uzavírání mezinárodních závazků",
+            "přijímá nezávazné závěry"
+          ]
+        },
+        {
+          "id": "zv-03-k06",
+          "otazka": "Co je COREPER a jak se dělí?",
+          "strana": 15,
+          "doklad": "Přípravným orgánem pro jednání Rady je Výbor stálých zástupců",
+          "body": [
+            "výbor stálých zástupců, připravuje jednání Rady",
+            "COREPER II: stálí představitelé (velvyslanci)",
+            "COREPER II: zahraničí, finance, spravedlnost a vnitro, příprava Evropské rady",
+            "COREPER I: jejich zástupci",
+            "COREPER I: ostatní témata, např. doprava, energetika, zemědělství"
+          ]
+        },
+        {
+          "id": "zv-03-k07",
+          "otazka": "Jak funguje předsednictví v Radě?",
+          "strana": 15,
+          "doklad": "vždy skupinou tří států po dobu osmnácti měsíců",
+          "body": [
+            "rotace, trojice států na 18 měsíců se společným programem",
+            "každý stát předsedá šest měsíců",
+            "výjimka: Radě pro zahraniční věci předsedá vysoký představitel",
+            "ČR předsedala v 1. pololetí 2009 a ve 2. pololetí 2022"
+          ]
+        },
+        {
+          "id": "zv-03-k08",
+          "otazka": "Jak Rada hlasuje?",
+          "strana": 16,
+          "doklad": "kladného stanoviska 55 % členských států",
+          "body": [
+            "prostou většinou, kvalifikovanou většinou nebo jednomyslně",
+            "kvalifikovaná většina: 55 % států a 65 % obyvatel EU",
+            "používá se asi v 80 % rozhodnutí",
+            "jednomyslnost např. u daní",
+            "proti návrhu lze vytvořit blokační menšinu"
+          ]
+        },
+        {
+          "id": "zv-03-k09",
+          "otazka": "Co je Evropský parlament a jaké má funkce?",
+          "strana": 16,
+          "doklad": "EP je orgánem zastupujícím občany EU",
+          "aktualne": "Text uvádí 705 poslanců a období 2019–2024. V období 2024–2029 má Parlament 720 poslanců, za ČR jich je dál 21.",
+          "overit": true,
+          "body": [
+            "přímo volený orgán zastupující občany, období pět let",
+            "spolu s Radou legislativní a rozpočtová funkce",
+            "kontrolní funkce, může vyslovit nedůvěru Komisi",
+            "poslanci se sdružují do politických skupin"
+          ]
+        },
+        {
+          "id": "zv-03-k10",
+          "otazka": "Co je Evropská komise a jaké má pravomoci?",
+          "strana": 17,
+          "doklad": "EK je vrcholný exekutivní orgán",
+          "body": [
+            "výkonný orgán, strážkyně Smluv",
+            "hájí zájem EU, ne států",
+            "má výhradní právo navrhovat legislativu (s výjimkami)",
+            "jeden komisař z každého státu, období pět let",
+            "odpovídá Evropskému parlamentu"
+          ]
+        },
+        {
+          "id": "zv-03-k11",
+          "otazka": "Kde sídlí Evropský parlament a co se kde děje?",
+          "strana": 17,
+          "doklad": "EP má sídlo ve francouzském Štrasburku",
+          "body": [
+            "Štrasburk: plenární zasedání",
+            "Brusel: výbory a další plenární zasedání",
+            "Lucemburk: administrativa, např. generální sekretariát"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-03-q01",
+          "otazka": "Jakou část obyvatel EU musí zastupovat státy při kvalifikované většině?",
+          "strana": 16,
+          "doklad": "alespoň 65 % obyvatelstva EU",
+          "odpovedi": [
+            "Alespoň 55 %",
+            "Alespoň 60 %",
+            "Alespoň 65 %"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-03-q02",
+          "otazka": "Kdo předsedá Radě pro zahraniční věci?",
+          "strana": 15,
+          "doklad": "Výjimkou je Rada pro zahraniční věci, jíž předsedá HR/VP",
+          "odpovedi": [
+            "Ministr státu, který má předsednictví",
+            "Vysoký představitel EU",
+            "Předseda Evropské rady"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-03-q03",
+          "otazka": "Který orgán EU nemá legislativní pravomoc?",
+          "strana": 14,
+          "doklad": "ER sama nemá legislativní pravomoc",
+          "odpovedi": [
+            "Evropská rada",
+            "Rada EU",
+            "Evropský parlament"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-03-q04",
+          "otazka": "Kdo se účastní COREPER II?",
+          "strana": 15,
+          "doklad": "na úrovni stálého představitele při EU (COREPER II)",
+          "odpovedi": [
+            "Zástupci stálých představitelů",
+            "Náměstci ministrů zahraničí",
+            "Stálí představitelé států při EU"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-03-q05",
+          "otazka": "Kolik českých poslanců je v Evropském parlamentu?",
+          "strana": 17,
+          "doklad": "kterých je celkem 21",
+          "odpovedi": [
+            "22",
+            "21",
+            "24"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-03-q06",
+          "otazka": "Ve kterých měsících zasedá Rada v Lucemburku?",
+          "strana": 16,
+          "doklad": "s výjimkou měsíců duben, červen a říjen",
+          "odpovedi": [
+            "V dubnu, červnu a říjnu",
+            "V lednu, květnu a září",
+            "V březnu, červenci a prosinci"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-03-d01",
+          "otazka": "Jaký je rozdíl mezi Evropskou radou a Radou EU?",
+          "strana": 15,
+          "doklad": "Rada Evropské unie je orgánem, který se zásadní měrou podílí",
+          "body": [
+            "Evropská rada: hlavy států a vlád, politické směřování",
+            "Rada EU: ministři, přijímá legislativu",
+            "Evropská rada rozhoduje konsensem, Rada většinou kvalifikovanou většinou",
+            "Rada Evropy je úplně jiná organizace, nepatří k EU"
+          ]
+        },
+        {
+          "id": "zv-03-d02",
+          "otazka": "Jak vzniká legislativní akt EU?",
+          "strana": 16,
+          "doklad": "K přijetí legislativního aktu je zapotřebí schválení obou institucí",
+          "body": [
+            "návrh předkládá Komise",
+            "projednávají a schvalují ho Rada a Parlament",
+            "při neshodě v prvních dvou čteních dohodovací výbor a trialog",
+            "u citlivých oblastí zvláštní postup"
+          ]
+        },
+        {
+          "id": "zv-03-d03",
+          "otazka": "Jak může ČR prosadit zájem v Radě, když se hlasuje kvalifikovanou většinou?",
+          "strana": 16,
+          "doklad": "tzv. like-minded group",
+          "body": [
+            "včas najít podobně smýšlející státy",
+            "pro odmítnutí vytvořit blokační menšinu",
+            "pracovat už na úrovni pracovních skupin a COREPER",
+            "udržovat kontakty s českými europoslanci a Komisí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nazev": "Koordinace evropských politik",
+      "zneni": "Koordinace evropských politik se zaměřením na roli Úřadu vlády, jednotlivých ministerstev a Parlamentu ČR.",
+      "strany": [
+        19,
+        22
+      ],
+      "kostra": [
+        "Úvod: proč musí ČR evropské politiky koordinovat",
+        "Gesce: předseda vlády a útvar Úřadu vlády, role MZV a Stálého zastoupení",
+        "Struktura: VV-EU, PV-EU, resortní koordinační skupiny, DAP",
+        "Parlament: pravomoci podle Lisabonské smlouvy a podle českého práva",
+        "Závěr: od přípravy instrukce po jednání v Bruselu"
+      ],
+      "karticky": [
+        {
+          "id": "zv-04-k01",
+          "otazka": "Proč je potřeba koordinovat evropské politiky?",
+          "strana": 19,
+          "doklad": "Základem úspěchu je rozpoznat klíčové návrhy",
+          "body": [
+            "téměř každá národní politika má protějšek v EU",
+            "je třeba včas rozpoznat klíčové návrhy",
+            "formulovat srozumitelnou národní pozici",
+            "vystupovat jednotně na všech úrovních",
+            "umět hledat kompromis a spojence"
+          ]
+        },
+        {
+          "id": "zv-04-k02",
+          "otazka": "Kdo odpovídá za koordinaci evropských politik v ČR?",
+          "strana": 19,
+          "doklad": "Gesce za koordinaci evropských politik na národní úrovni přísluší předsedovi vlády",
+          "aktualne": "Text zmiňuje i ministra pro evropské záležitosti. Vláda v programovém prohlášení z ledna 2026 uvedla, že tento post zruší a agendu povede útvar podřízený předsedovi vlády.",
+          "overit": true,
+          "body": [
+            "předseda vlády",
+            "jemu podřízený útvar při Úřadu vlády",
+            "praktická koordinace probíhá ve Výboru pro EU"
+          ]
+        },
+        {
+          "id": "zv-04-k03",
+          "otazka": "Jakou roli má MZV a Stálé zastoupení ČR při EU?",
+          "strana": 19,
+          "doklad": "Důležitým aktérem při prosazování zájmů ČR v rámci evropských institucí je Stálé zastoupení",
+          "body": [
+            "MZV a velvyslanectví zjišťují pozice jiných států",
+            "pomáhají sbližovat pozice a hledat kompromis",
+            "Stálé zastoupení vysílá experty do pracovních skupin",
+            "udržuje přímý kontakt s institucemi EU"
+          ]
+        },
+        {
+          "id": "zv-04-k04",
+          "otazka": "Co je vládní Výbor pro EU (VV-EU)?",
+          "strana": 19,
+          "doklad": "VV-EU představuje nejvyšší orgán na národní úrovni",
+          "body": [
+            "nejvyšší národní orgán věnovaný výlučně EU",
+            "předsedá předseda vlády",
+            "místopředsedou je ministr zahraničních věcí",
+            "řeší klíčové a politicky citlivé pozice",
+            "schvaluje mandát pro Evropskou radu"
+          ]
+        },
+        {
+          "id": "zv-04-k05",
+          "otazka": "Co je pracovní Výbor pro EU (PV-EU)?",
+          "strana": 19,
+          "doklad": "zasedá na úrovni náměstků ministrů",
+          "body": [
+            "pracovní orgán VV-EU na úrovni náměstků",
+            "předsedá státní tajemník pro evropské záležitosti",
+            "průběžná koordinace evropské agendy",
+            "schvaluje instrukce pro COREPER a mandáty pro Radu",
+            "předjednává agendu VV-EU"
+          ]
+        },
+        {
+          "id": "zv-04-k06",
+          "otazka": "Co jsou resortní koordinační skupiny (RKS)?",
+          "strana": 20,
+          "doklad": "připravující zejména instrukce pro jednání pracovních skupin",
+          "body": [
+            "nejnižší stupeň koordinace",
+            "připravují instrukce pro pracovní skupiny",
+            "členy jsou zástupci věcně příslušných resortů",
+            "vždy zástupce Úřadu vlády a MZV"
+          ]
+        },
+        {
+          "id": "zv-04-k07",
+          "otazka": "K čemu slouží databáze DAP?",
+          "strana": 20,
+          "doklad": "slouží jako komunikační nástroj Výboru pro EU",
+          "body": [
+            "elektronická meziresortní Databáze politik EU",
+            "distribuce materiálů pro VV-EU a PV-EU",
+            "schvalování per rollam, hlavně instrukcí pro COREPER",
+            "sledování návrhů, pozic, instrukcí a mandátů",
+            "je propojena se systémem ISAP"
+          ]
+        },
+        {
+          "id": "zv-04-k08",
+          "otazka": "Jak národní parlamenty kontrolují subsidiaritu?",
+          "strana": 20,
+          "doklad": "stanovila lhůtu osmi týdnů pro přezkum",
+          "body": [
+            "lhůta osmi týdnů na přezkum návrhu",
+            "každá země má dva hlasy, u dvoukomorového parlamentu jeden na komoru",
+            "žlutá karta: aspoň třetina hlasů, Komise návrh přezkoumá",
+            "oranžová karta: nadpoloviční většina, posoudí i Rada a Parlament",
+            "možnost žaloby k Soudnímu dvoru EU"
+          ]
+        },
+        {
+          "id": "zv-04-k09",
+          "otazka": "Co je vázaný mandát vlády?",
+          "strana": 21,
+          "doklad": "v rámci tzv. vázaného mandátu vlády",
+          "body": [
+            "zavedla ho lisabonská novela jednacích řádů obou komor",
+            "týká se změn primárního práva bez ratifikace (evolutivní klauzule)",
+            "vláda potřebuje předchozí souhlas obou komor",
+            "nestačí ani zdržet se hlasování"
+          ]
+        },
+        {
+          "id": "zv-04-k10",
+          "otazka": "Jaké povinnosti má vláda vůči Parlamentu v evropských věcech?",
+          "strana": 21,
+          "doklad": "povinnost vlády předkládat Parlamentu ČR dokumenty EU",
+          "body": [
+            "předkládat dokumenty EU a předběžná stanoviska",
+            "člen vlády přijde na výbor pro evropské záležitosti",
+            "informovat o postoji ČR a o zasedání Rady",
+            "zohlednit stanovisko komor",
+            "základem je článek 10b Ústavy"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-04-q01",
+          "otazka": "Kdo předsedá vládnímu Výboru pro EU (VV-EU)?",
+          "strana": 19,
+          "doklad": "předsedá a jeho jednání vede předseda vlády",
+          "odpovedi": [
+            "Ministr zahraničních věcí",
+            "Státní tajemník pro evropské záležitosti",
+            "Předseda vlády"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-04-q02",
+          "otazka": "Jak dlouhou lhůtu mají národní parlamenty na přezkum návrhu z hlediska subsidiarity?",
+          "strana": 20,
+          "doklad": "lhůtu osmi týdnů",
+          "odpovedi": [
+            "Osm týdnů",
+            "Šest týdnů",
+            "Tři měsíce"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-04-q03",
+          "otazka": "Jaký podíl hlasů národních parlamentů je potřeba pro žlutou kartu?",
+          "strana": 20,
+          "doklad": "Pokud nejméně jedna třetina parlamentů",
+          "odpovedi": [
+            "Nejméně jedna třetina",
+            "Nejméně jedna polovina",
+            "Nejméně dvě třetiny"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-04-q04",
+          "otazka": "Který článek Ústavy ČR je základem role Parlamentu v záležitostech EU?",
+          "strana": 21,
+          "doklad": "představuje článek 10b Ústavy ČR",
+          "odpovedi": [
+            "Článek 1",
+            "Článek 63",
+            "Článek 10b"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-04-q05",
+          "otazka": "Kdo vyjadřuje stanovisko Senátu k evropským dokumentům?",
+          "strana": 21,
+          "doklad": "zatímco v případě Senátu Parlamentu ČR se musí vyjádřit plénum",
+          "odpovedi": [
+            "Plénum Senátu",
+            "Výbor pro záležitosti EU",
+            "Předseda Senátu"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-04-q06",
+          "otazka": "Kdo schvaluje mandát předsedy vlády pro jednání Evropské rady?",
+          "strana": 19,
+          "doklad": "schvaluje mandát pro předsedu vlády pro jednání Evropské rady",
+          "odpovedi": [
+            "Poslanecká sněmovna",
+            "Vládní Výbor pro EU",
+            "Resortní koordinační skupina"
+          ],
+          "spravna": 1
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-04-d01",
+          "otazka": "Jaký je rozdíl mezi žlutou, oranžovou a červenou kartou?",
+          "strana": 21,
+          "doklad": "tzv. oranžová karta",
+          "body": [
+            "žlutá: třetina hlasů, Komise musí návrh přezkoumat",
+            "u policejní a trestní spolupráce stačí čtvrtina",
+            "oranžová: více než polovina, rozhodují i Rada a Parlament",
+            "červená: právo veta jednoho parlamentu, např. rodinné právo s mezinárodním prvkem"
+          ]
+        },
+        {
+          "id": "zv-04-d02",
+          "otazka": "Jak vzniká česká instrukce pro jednání v Bruselu?",
+          "strana": 19,
+          "doklad": "schvalování mj. všech instrukcí na jednání COREPER I a II",
+          "body": [
+            "věcně příslušný resort připraví návrh",
+            "projedná ho resortní koordinační skupina",
+            "instrukce pro COREPER a mandáty pro Radu schvaluje PV-EU",
+            "citlivé otázky řeší VV-EU"
+          ]
+        },
+        {
+          "id": "zv-04-d03",
+          "otazka": "V čem je spolupráce české vlády s Parlamentem v evropských věcech nadstandardní?",
+          "strana": 22,
+          "doklad": "je stav spolupráce Parlamentu ČR s vládou ČR nadstandardní",
+          "body": [
+            "zástupci komor se účastní jednání Výboru pro EU",
+            "mají přístup do databází DAP a ISAP",
+            "vidí i instrukce pro jednání, nejen rámcové pozice",
+            "v jiných státech je to spíše výjimka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nazev": "Bezpečnostní a obranná politika",
+      "zneni": "Základní pilíře vnější bezpečnosti ČR, relevantní mezinárodní organizace v oblasti bezpečnosti a obrany, jichž je ČR členem.",
+      "strany": [
+        23,
+        28
+      ],
+      "kostra": [
+        "Úvod: ústavní základ a Bezpečnostní strategie 2023",
+        "Struktura: prezident, vláda, Parlament, BRS a VKZBP",
+        "NATO: kolektivní obrana, tři úkoly, závazky",
+        "EU (SBOP) a OBSE: mise, nástroje, omezení",
+        "Závěr: dopad ruské agrese a současné závazky"
+      ],
+      "karticky": [
+        {
+          "id": "zv-05-k01",
+          "otazka": "Co stanoví ústavní zákon o bezpečnosti ČR?",
+          "strana": 23,
+          "doklad": "stanoví, že základní povinností státu je zajištění svrchovanosti",
+          "body": [
+            "ústavní zákon č. 110/1998 Sb.",
+            "povinnost státu: svrchovanost a územní celistvost",
+            "ochrana demokratických základů",
+            "ochrana životů, zdraví a majetku",
+            "zajišťují ozbrojené síly, bezpečnostní a záchranné sbory"
+          ]
+        },
+        {
+          "id": "zv-05-k02",
+          "otazka": "Co je Bezpečnostní strategie ČR?",
+          "strana": 23,
+          "doklad": "Základním koncepčním dokumentem bezpečnostní politiky státu je Bezpečnostní strategie",
+          "body": [
+            "základní koncepční dokument, z roku 2023",
+            "závazná pro celou státní a veřejnou správu",
+            "pojmenovává hrozby a bezpečnostní zájmy",
+            "propojuje vnější a vnitřní bezpečnost",
+            "NATO a EU přisuzuje kritický význam"
+          ]
+        },
+        {
+          "id": "zv-05-k03",
+          "otazka": "Jakou roli mají v bezpečnosti prezident, vláda a Parlament?",
+          "strana": 23,
+          "doklad": "Prezident je vrchním velitelem ozbrojených sil",
+          "body": [
+            "prezident: vrchní velitel ozbrojených sil",
+            "vláda: uskutečňuje bezpečnostní politiku a rozhoduje o vyslání sil do zahraničí",
+            "Parlament: spolurozhoduje a vyhlašuje válečný stav",
+            "koordinuje i poradce pro národní bezpečnost"
+          ]
+        },
+        {
+          "id": "zv-05-k04",
+          "otazka": "Co je Bezpečnostní rada státu?",
+          "strana": 23,
+          "doklad": "Bezpečnostní rada státu (BRS) je stálým pracovním orgánem vlády",
+          "body": [
+            "stálý pracovní orgán vlády podle čl. 9 zákona č. 110/1998 Sb.",
+            "koordinuje bezpečnost ČR a připravuje opatření",
+            "prezident se smí účastnit jejích jednání",
+            "má výbory, např. pro obranné plánování a zpravodajskou činnost",
+            "patří k ní i Ústřední krizový štáb"
+          ]
+        },
+        {
+          "id": "zv-05-k05",
+          "otazka": "Co je VKZBP?",
+          "strana": 23,
+          "doklad": "zabezpečuje vnitrostátní koordinaci zahraniční bezpečnostní politiky",
+          "body": [
+            "Výbor pro koordinaci zahraniční bezpečnostní politiky",
+            "stálý pracovní orgán BRS, založen 1999",
+            "koordinuje plnění závazků v OSN, NATO, OBSE a EU",
+            "posuzuje rizika regionální bezpečnosti"
+          ]
+        },
+        {
+          "id": "zv-05-k06",
+          "otazka": "Co je NATO a jaký k němu má ČR vztah?",
+          "strana": 24,
+          "doklad": "Vznikla v roce 1949 na základě Severoatlantické smlouvy",
+          "aktualne": "Text uvádí 30 členů. Po vstupu Finska (2023) a Švédska (2024) má NATO 32 členů.",
+          "overit": true,
+          "body": [
+            "politicko-vojenská aliance kolektivní obrany",
+            "vznikla 1949 Severoatlantickou smlouvou",
+            "ČR je členem od roku 1999",
+            "předtím prošla programem Partnerství pro mír",
+            "čl. 5 byl uplatněn jednou, po 11. září 2001"
+          ]
+        },
+        {
+          "id": "zv-05-k07",
+          "otazka": "Jaké jsou tři základní úkoly NATO podle textu?",
+          "strana": 24,
+          "doklad": "stanoví tři základní úkoly",
+          "aktualne": "Text vychází ze Strategického konceptu 2010. Koncept z Madridu 2022 uvádí obdobně odstrašení a obranu, prevenci a řešení krizí a kooperativní bezpečnost.",
+          "overit": true,
+          "body": [
+            "kolektivní obrana",
+            "krizový management",
+            "kooperativní bezpečnost"
+          ]
+        },
+        {
+          "id": "zv-05-k08",
+          "otazka": "K jakým výdajům na obranu se spojenci zavázali?",
+          "strana": 24,
+          "doklad": "tzv. Defence Investment Pledge",
+          "aktualne": "Na summitu v Haagu v červnu 2025 se spojenci zavázali k 5 % HDP do roku 2035: 3,5 % na obranu v užším smyslu a 1,5 % na související výdaje.",
+          "overit": true,
+          "body": [
+            "závazek ze summitu ve Walesu 2014",
+            "2 % HDP do roku 2024",
+            "20 % obranných výdajů na techniku, výzkum a vývoj"
+          ]
+        },
+        {
+          "id": "zv-05-k09",
+          "otazka": "Co je SBOP a jaké má nástroje?",
+          "strana": 25,
+          "doklad": "Společná bezpečnostní a obranná politika EU (SBOP) je specifickou součástí",
+          "aktualne": "Funkci vysokého představitele zastává od prosince 2024 Kaja Kallasová, ne Josep Borrell. Mise EUTM Mali a EUCAP Sahel Niger skončily v roce 2024.",
+          "overit": true,
+          "body": [
+            "součást společné zahraniční a bezpečnostní politiky",
+            "civilní a vojenské mise a operace",
+            "o spuštění rozhoduje Rada pro zahraniční věci",
+            "obsahuje doložku o vzájemné pomoci",
+            "Strategický kompas (2022) a Evropský mírový nástroj (2021)"
+          ]
+        },
+        {
+          "id": "zv-05-k10",
+          "otazka": "Co je OBSE?",
+          "strana": 26,
+          "doklad": "Je největší regionální bezpečnostní platformou na světě",
+          "body": [
+            "původně KBSE, Helsinský závěrečný dokument 1975",
+            "57 účastnických států z Evropy, Střední Asie a Severní Ameriky",
+            "včasné varování, prevence konfliktů, postkonfliktní obnova",
+            "rozhoduje plným konsensem",
+            "tři dimenze: politicko-bezpečnostní, ekonomicko-environmentální, lidskoprávní"
+          ]
+        },
+        {
+          "id": "zv-05-k11",
+          "otazka": "Jaké jsou klíčové dokumenty OBSE pro kontrolu zbrojení?",
+          "strana": 27,
+          "doklad": "Klíčové dokumenty jsou Smlouva o konvenčních silách",
+          "aktualne": "Smlouva o konvenčních silách byla podepsána v roce 1990 a platí od roku 1992. Rusko od ní v roce 2023 odstoupilo a státy NATO její provádění pozastavily. Smlouvu o otevřeném nebi opustily USA (2020) i Rusko (2021).",
+          "overit": true,
+          "body": [
+            "Smlouva o konvenčních silách v Evropě",
+            "Smlouva o otevřeném nebi",
+            "Vídeňský dokument z roku 2011 o transparentnosti"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-05-q01",
+          "otazka": "Kolikrát byl uplatněn článek 5 Severoatlantické smlouvy?",
+          "strana": 24,
+          "doklad": "byl uplatněn pouze jednou",
+          "odpovedi": [
+            "Dvakrát, v letech 2001 a 2022",
+            "Dosud ani jednou",
+            "Jednou, po útocích z 11. září 2001"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-05-q02",
+          "otazka": "Kolik členů má NATO v roce 2026?",
+          "strana": 24,
+          "doklad": "Aktuálně ji tvoří 30 členů",
+          "aktualne": "Učební text uvádí 30 členů. Od té doby vstoupily Finsko a Švédsko.",
+          "overit": true,
+          "odpovedi": [
+            "32",
+            "30",
+            "31"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-05-q03",
+          "otazka": "Kdo rozhoduje o vyslání ozbrojených sil mimo území ČR podle učebního textu?",
+          "strana": 23,
+          "doklad": "rozhoduje o vyslání ozbrojených sil mimo území ČR",
+          "aktualne": "Podle čl. 43 Ústavy rozhoduje vláda jen ve vymezených případech, nejdéle na 60 dnů. Jinak vyslání schvaluje Parlament.",
+          "overit": true,
+          "odpovedi": [
+            "Prezident republiky",
+            "Bezpečnostní rada státu",
+            "Vláda"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-05-q04",
+          "otazka": "Kdo rozhoduje o spuštění misí a operací SBOP?",
+          "strana": 25,
+          "doklad": "O spuštění misí a operací rozhoduje FAC",
+          "odpovedi": [
+            "Rada pro zahraniční věci",
+            "Evropská komise",
+            "Evropský parlament"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-05-q05",
+          "otazka": "Která z institucí je autonomní institucí OBSE?",
+          "strana": 27,
+          "doklad": "Úřad OBSE pro demokracii a lidská práva (ODIHR)",
+          "odpovedi": [
+            "OHCHR",
+            "CIVCOM",
+            "ODIHR"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-05-q06",
+          "otazka": "Ve kterém roce vstoupila ČR do NATO?",
+          "strana": 24,
+          "doklad": "stala se členem v roce 1999",
+          "odpovedi": [
+            "1999",
+            "1997",
+            "2004"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-05-d01",
+          "otazka": "Proč je dnes OBSE málo akceschopná?",
+          "strana": 27,
+          "doklad": "Schopnost OBSE čelit současným bezpečnostním výzvám",
+          "body": [
+            "rozhoduje se konsensem všech 57 států",
+            "Rusko a jeho spojenci blokují klíčová rozhodnutí",
+            "Rusko porušuje základní principy OBSE",
+            "Rusko neplní nástroje kontroly zbrojení"
+          ]
+        },
+        {
+          "id": "zv-05-d02",
+          "otazka": "Jak se doplňují NATO a EU v obraně?",
+          "strana": 25,
+          "doklad": "musí být konzistentní se závazky v rámci NATO",
+          "body": [
+            "NATO je základem kolektivní obrany svých členů",
+            "EU přidává civilní mise a finanční nástroje",
+            "závazky v EU musí být v souladu s NATO",
+            "roste potřeba spolupráce, např. u hybridních hrozeb"
+          ]
+        },
+        {
+          "id": "zv-05-d03",
+          "otazka": "Jak změnila ruská agrese přístup NATO k Rusku?",
+          "strana": 25,
+          "doklad": "je v současné době překonán ruskou válečnou agresí",
+          "body": [
+            "Rusko je klíčovou hrozbou",
+            "dvojí přístup, tedy odstrašení i dialog, je překonaný",
+            "sílí odstrašení a obrana východního křídla",
+            "důraz na politickou jednotu a odolnost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nazev": "Společná zahraniční a bezpečnostní politika EU",
+      "zneni": "Společná zahraniční a bezpečnostní politika EU a její institucionální zajištění.",
+      "strany": [
+        29,
+        33
+      ],
+      "kostra": [
+        "Úvod: co je SZBP a že jde o mezivládní politiku",
+        "Vývoj: 1970, Maastricht, Lisabon",
+        "Instituce: Evropská rada, Rada pro zahraniční věci, vysoký představitel, ESVA",
+        "Nástroje: závěry, rozhodnutí, prohlášení, demarše, sankce, mise",
+        "Závěr: jednomyslnost jako síla i slabina"
+      ],
+      "karticky": [
+        {
+          "id": "zv-06-k01",
+          "otazka": "Jak se vyvíjela společná zahraniční politika do Maastrichtu?",
+          "strana": 29,
+          "doklad": "Francie odmítá ratifikaci Evropské obranné smlouvy",
+          "body": [
+            "1951: vznik ESUO a první debaty",
+            "1954: Francie neratifikovala Evropskou obrannou smlouvu",
+            "debaty o obraně se přesunuly do NATO",
+            "1970: Evropská politická spolupráce, jen neformální konzultace"
+          ]
+        },
+        {
+          "id": "zv-06-k02",
+          "otazka": "Co přinesla Maastrichtská smlouva?",
+          "strana": 29,
+          "doklad": "2. pilířem EU byla od roku 1993 Společná zahraniční a bezpečnostní politika",
+          "body": [
+            "založila Evropskou unii a tři pilíře",
+            "SZBP jako druhý, mezivládní pilíř",
+            "suverenita zůstala členským státům",
+            "rozhoduje se jednomyslně"
+          ]
+        },
+        {
+          "id": "zv-06-k03",
+          "otazka": "Co změnila Lisabonská smlouva v SZBP?",
+          "strana": 29,
+          "doklad": "zrušila systém pilířů v EU",
+          "aktualne": "Vysokou představitelkou je od prosince 2024 Kaja Kallasová, předsedou Evropské rady António Costa. Text uvádí jejich předchůdce.",
+          "overit": true,
+          "body": [
+            "zrušila systém pilířů",
+            "vytvořila funkci vysokého představitele, zároveň místopředsedy Komise",
+            "zřídila Evropskou službu pro vnější činnost",
+            "zavedla stálého předsedu Evropské rady"
+          ]
+        },
+        {
+          "id": "zv-06-k04",
+          "otazka": "Proč se říká, že SZBP je mezivládní?",
+          "strana": 30,
+          "doklad": "tradičně a stále kladen důraz na mezivládní rovinu",
+          "body": [
+            "těžiště leží v suverenitě členských států",
+            "klíčová je Evropská rada a Rada",
+            "nepřijímají se legislativní akty",
+            "Soudní dvůr EU ji až na výjimky nepřezkoumává",
+            "za nedodržení nejsou sankce, jen politická cena"
+          ]
+        },
+        {
+          "id": "zv-06-k05",
+          "otazka": "Kdo v SZBP rozhoduje a kdo ji provádí?",
+          "strana": 31,
+          "doklad": "Hlavní politickou formací pro SZBP je formát Rady",
+          "body": [
+            "Evropská rada: strategické směřování",
+            "Rada pro zahraniční věci: hlavní rozhodnutí, schází se měsíčně",
+            "předsedá jí vysoký představitel bez hlasovacího práva",
+            "přípravu dělá PSC a COREPER II",
+            "provádějí členské státy, vysoký představitel a delegace EU"
+          ]
+        },
+        {
+          "id": "zv-06-k06",
+          "otazka": "Kde je SZBP upravena ve smlouvách?",
+          "strana": 30,
+          "doklad": "definována v Hlavě V, čl. 21 - 41 SEU",
+          "body": [
+            "Smlouva o EU, hlava V",
+            "čl. 18: vysoký představitel",
+            "čl. 21–41: SZBP",
+            "čl. 42–46: SBOP",
+            "ostatní vnější činnost: Smlouva o fungování EU, část pátá"
+          ]
+        },
+        {
+          "id": "zv-06-k07",
+          "otazka": "Jaké jsou priority Globální strategie EU z roku 2016?",
+          "strana": 30,
+          "doklad": "globální strategie pět hlavních priorit SZBP",
+          "aktualne": "Navazuje na ni Strategický kompas z roku 2022.",
+          "overit": true,
+          "body": [
+            "bezpečnost EU",
+            "odolnost států a společností v sousedství",
+            "integrovaný přístup ke konfliktům",
+            "kooperativní regionální uspořádání",
+            "globální vládnutí s důrazem na OSN"
+          ]
+        },
+        {
+          "id": "zv-06-k08",
+          "otazka": "Jaké nástroje SZBP používá?",
+          "strana": 31,
+          "doklad": "základní politický nástroj, formálně prezentující postoje EU",
+          "body": [
+            "závěry Rady",
+            "rozhodnutí o akcích a pozicích",
+            "prohlášení a demarše",
+            "volební pozorovatelské mise",
+            "zvláštní představitelé EU",
+            "sankce a mise SBOP"
+          ]
+        },
+        {
+          "id": "zv-06-k09",
+          "otazka": "Jaké druhy prohlášení EU vydává?",
+          "strana": 31,
+          "doklad": "Prohlášení Vysokého představitele jménem EU",
+          "body": [
+            "vysoký představitel jménem EU: souhlas všech států",
+            "vysoký představitel sám: rychlá reakce v rámci dohodnuté pozice",
+            "prohlášení mluvčího: méně závažné věci",
+            "společné prohlášení s členem Komise",
+            "místní prohlášení delegací EU ve třetí zemi"
+          ]
+        },
+        {
+          "id": "zv-06-k10",
+          "otazka": "Co jsou omezující opatření (sankce) EU?",
+          "strana": 32,
+          "doklad": "stanovují tzv. autonomní sankce EU",
+          "body": [
+            "přijímá je Rada pro zahraniční věci",
+            "provádějí sankce Rady bezpečnosti OSN, nebo jsou autonomní",
+            "míří proti vládám, entitám i jednotlivcům",
+            "zbraňové embargo a obchodní omezení",
+            "zmrazení majetku a zákaz vstupu"
+          ]
+        },
+        {
+          "id": "zv-06-k11",
+          "otazka": "Co je spolupráce Berlín plus?",
+          "strana": 32,
+          "doklad": "tzv. spolupráce Berlín plus",
+          "body": [
+            "spolupráce EU a NATO při zvládání krizí",
+            "EU má přístup k plánovacím schopnostem NATO",
+            "příklad: operace EUFOR Althea v Bosně a Hercegovině"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-06-q01",
+          "otazka": "Kdy byla zavedena SZBP jako druhý pilíř EU?",
+          "strana": 29,
+          "doklad": "založila Evropskou unii (1993)",
+          "odpovedi": [
+            "Římskou smlouvou, od roku 1958",
+            "Lisabonskou smlouvou, od roku 2009",
+            "Maastrichtskou smlouvou, od roku 1993"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-06-q02",
+          "otazka": "Jak se zpravidla rozhoduje v SZBP?",
+          "strana": 30,
+          "doklad": "Evropskou radou a Radou jednomyslně",
+          "odpovedi": [
+            "Prostou většinou",
+            "Jednomyslně",
+            "Kvalifikovanou většinou"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-06-q03",
+          "otazka": "Kdo stojí v čele Evropské služby pro vnější činnost?",
+          "strana": 30,
+          "doklad": "v jejímž čele stojí HR/VP",
+          "odpovedi": [
+            "Předseda Evropské rady",
+            "Vysoký představitel EU",
+            "Předseda Evropské komise"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-06-q04",
+          "otazka": "Co platí pro stát, který se zdrží hlasování o rozhodnutí SZBP?",
+          "strana": 31,
+          "doklad": "absentující stát však poté nesmí činit nic",
+          "odpovedi": [
+            "Musí rozhodnutí plně provést do 30 dnů",
+            "Rozhodnutí tím nelze přijmout",
+            "Nesmí rozhodnutí EU poškozovat ani ohrožovat"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-06-q05",
+          "otazka": "Kdo provádí demarše EU ve třetích zemích?",
+          "strana": 31,
+          "doklad": "vykonávají místní Delegace EU ve třetích zemích",
+          "odpovedi": [
+            "Velvyslanectví předsednického státu",
+            "Delegace EU v dané zemi",
+            "Generální sekretariát Rady"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-06-q06",
+          "otazka": "Co z toho je autonomní sankce EU?",
+          "strana": 32,
+          "doklad": "není možno schválit z hlediska EU potřebné sankce v RB OSN",
+          "odpovedi": [
+            "Sankce, kterou přijal jeden členský stát sám",
+            "Sankce přijatá EU bez rezoluce Rady bezpečnosti OSN",
+            "Sankce, kterou uložil Soudní dvůr EU"
+          ],
+          "spravna": 1
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-06-d01",
+          "otazka": "Jaké výhody a nevýhody má jednomyslnost v SZBP?",
+          "strana": 29,
+          "doklad": "Rozhodnutí o SZBP vyžadují jednomyslnost",
+          "aktualne": "Vláda se v programovém prohlášení z ledna 2026 zavázala nepřipustit oslabení principu jednomyslnosti.",
+          "overit": true,
+          "body": [
+            "výhoda: chrání suverenitu i menších států",
+            "výhoda: společná pozice má silnou váhu",
+            "nevýhoda: jeden stát může rozhodnutí zablokovat",
+            "nevýhoda: pomalejší reakce"
+          ]
+        },
+        {
+          "id": "zv-06-d02",
+          "otazka": "Proč má vysoký představitel „dva klobouky“?",
+          "strana": 32,
+          "doklad": "vyniká koordinační role HR/VP",
+          "body": [
+            "předsedá Radě pro zahraniční věci (mezivládní část)",
+            "je místopředsedou Komise (nadnárodní část)",
+            "propojuje SZBP s obchodem, rozvojem a sousedskou politikou",
+            "zajišťuje soudržnost vnější činnosti EU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nazev": "Organizace spojených národů",
+      "zneni": "Vznik OSN, její hlavní cíle definované Chartou OSN a hlavní oblasti působnosti.",
+      "strany": [
+        34,
+        36
+      ],
+      "kostra": [
+        "Úvod: vznik OSN po druhé světové válce",
+        "Cíle podle Charty",
+        "Šest hlavních orgánů",
+        "Tři pilíře: mír a bezpečnost, lidská práva, rozvoj",
+        "Závěr: Agenda 2030 a role ČR"
+      ],
+      "karticky": [
+        {
+          "id": "zv-07-k01",
+          "otazka": "Jak a kdy vznikla OSN?",
+          "strana": 34,
+          "doklad": "Chartu OSN vypracovali představitelé 50 zemí",
+          "body": [
+            "název navrhl F. D. Roosevelt, Deklarace Spojených národů 1. 1. 1942",
+            "konference v San Francisku, duben až červen 1945",
+            "Charta podepsána 26. 6. 1945",
+            "51 zakládajících členů včetně Československa",
+            "dnes 193 členských států"
+          ]
+        },
+        {
+          "id": "zv-07-k02",
+          "otazka": "Jaké jsou cíle OSN podle Charty?",
+          "strana": 35,
+          "doklad": "udržovat mezinárodní mír a bezpečnost",
+          "body": [
+            "udržovat mezinárodní mír a bezpečnost",
+            "rozvíjet přátelské vztahy mezi národy",
+            "spolupracovat při řešení ekonomických, sociálních, kulturních a humanitárních otázek",
+            "podporovat lidská práva a svobody",
+            "být střediskem koordinace společných kroků"
+          ]
+        },
+        {
+          "id": "zv-07-k03",
+          "otazka": "Jaké jsou hlavní orgány OSN?",
+          "strana": 34,
+          "doklad": "Charta OSN stanoví šest hlavních orgánů OSN",
+          "body": [
+            "Valné shromáždění",
+            "Rada bezpečnosti",
+            "Hospodářská a sociální rada (ECOSOC)",
+            "Poručenská rada",
+            "Mezinárodní soudní dvůr",
+            "Sekretariát"
+          ]
+        },
+        {
+          "id": "zv-07-k04",
+          "otazka": "Jak funguje Rada bezpečnosti?",
+          "strana": 34,
+          "doklad": "RB má 15 členů",
+          "aktualne": "ČR se podle Koncepce z roku 2025 uchází o nestálé členství v letech 2032–2033.",
+          "overit": true,
+          "body": [
+            "hlavní odpovědnost za mezinárodní mír a bezpečnost",
+            "15 členů",
+            "pět stálých s právem veta: Čína, Francie, Rusko, Velká Británie, USA",
+            "deset nestálých na dva roky, volí Valné shromáždění"
+          ]
+        },
+        {
+          "id": "zv-07-k05",
+          "otazka": "Co je Valné shromáždění?",
+          "strana": 34,
+          "doklad": "Skládá se ze zástupců všech členských států",
+          "body": [
+            "hlavní jednací orgán",
+            "všechny členské státy",
+            "každý stát má jeden hlas"
+          ]
+        },
+        {
+          "id": "zv-07-k06",
+          "otazka": "Co je ECOSOC a proč už nepracuje Poručenská rada?",
+          "strana": 34,
+          "doklad": "ECOSOC tvoří 54 členských států",
+          "body": [
+            "ECOSOC koordinuje hospodářskou a sociální činnost",
+            "54 států volených na tři roky, prostá většina",
+            "Poručenská rada splnila úkol, svěřená území se osamostatnila",
+            "summit OSN 2005 ji určil ke zrušení"
+          ]
+        },
+        {
+          "id": "zv-07-k07",
+          "otazka": "Co je Mezinárodní soudní dvůr?",
+          "strana": 34,
+          "doklad": "je hlavním soudním orgánem OSN",
+          "body": [
+            "hlavní soudní orgán OSN, sídlo v Haagu",
+            "15 soudců",
+            "volí je Valné shromáždění a Rada bezpečnosti odděleně",
+            "zastoupeny mají být hlavní právní systémy světa"
+          ]
+        },
+        {
+          "id": "zv-07-k08",
+          "otazka": "Kdo řídí Sekretariát OSN a jak je vybírán?",
+          "strana": 34,
+          "doklad": "jmenovaný VS OSN na základě doporučení RB OSN",
+          "aktualne": "Mandát Antónia Guterrese končí 31. prosince 2026. Od 1. ledna 2027 vede OSN dva měsíce prozatímně Catherine Pollardová, protože se Rada bezpečnosti neshodla na nástupci. Nejnovější stav si ověřte.",
+          "overit": true,
+          "body": [
+            "generální tajemník",
+            "jmenuje ho Valné shromáždění na doporučení Rady bezpečnosti",
+            "období pět let, lze jednou obnovit",
+            "Sekretariát sídlí v New Yorku, Ženevě a Vídni"
+          ]
+        },
+        {
+          "id": "zv-07-k09",
+          "otazka": "Jaké jsou tři pilíře OSN a kdo v nich působí?",
+          "strana": 35,
+          "doklad": "OSN stojí na třech hlavních pilířích",
+          "body": [
+            "mír a bezpečnost: mírové operace, MAAE, zákaz chemických zbraní",
+            "lidská práva: Rada pro lidská práva, Mezinárodní organizace práce",
+            "rozvoj: UNDP, UNHCR"
+          ]
+        },
+        {
+          "id": "zv-07-k10",
+          "otazka": "Co je Agenda 2030?",
+          "strana": 35,
+          "doklad": "Agenda 2030 obsahuje 17 Cílů udržitelného rozvoje",
+          "body": [
+            "přijata na summitu OSN v září 2015",
+            "17 cílů udržitelného rozvoje (SDGs) do roku 2030",
+            "navazuje na Rozvojové cíle tisíciletí",
+            "tři dimenze: ekonomická, sociální, environmentální",
+            "platí pro všechny země"
+          ]
+        },
+        {
+          "id": "zv-07-k11",
+          "otazka": "Jak ČR naplňuje Agendu 2030?",
+          "strana": 35,
+          "doklad": "Strategického rámce Česká republika 2030",
+          "aktualne": "Gesci za udržitelný rozvoj a složení vládních rad si ověřte, může se měnit s vládou.",
+          "overit": true,
+          "body": [
+            "Strategický rámec Česká republika 2030 z dubna 2017",
+            "koordinuje Rada vlády pro udržitelný rozvoj",
+            "gestorem je Ministerstvo životního prostředí",
+            "dobrovolný národní přezkum v roce 2017"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-07-q01",
+          "otazka": "Kolik členských států má OSN?",
+          "strana": 34,
+          "doklad": "tvoří OSN 193 členských států",
+          "odpovedi": [
+            "191",
+            "193",
+            "196"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-07-q02",
+          "otazka": "Na jak dlouho se volí nestálí členové Rady bezpečnosti?",
+          "strana": 34,
+          "doklad": "na dvouleté funkční období",
+          "odpovedi": [
+            "Na dva roky",
+            "Na tři roky",
+            "Na pět let"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-07-q03",
+          "otazka": "Který stát přistoupil do OSN zatím jako poslední?",
+          "strana": 34,
+          "doklad": "byl v roce 2011 Jižní Súdán",
+          "odpovedi": [
+            "Černá Hora",
+            "Kosovo",
+            "Jižní Súdán"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-07-q04",
+          "otazka": "Kde sídlí Mezinárodní soudní dvůr?",
+          "strana": 34,
+          "doklad": "se sídlem v nizozemském Haagu",
+          "odpovedi": [
+            "V Haagu",
+            "V Ženevě",
+            "Ve Štrasburku"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-07-q05",
+          "otazka": "Která země podepsala Chartu později, a přesto je zakládajícím členem?",
+          "strana": 34,
+          "doklad": "Polsko, které nebylo na konferenci zastoupeno",
+          "odpovedi": [
+            "Československo",
+            "Švýcarsko",
+            "Polsko"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-07-q06",
+          "otazka": "Které fórum sleduje naplňování Agendy 2030?",
+          "strana": 35,
+          "doklad": "Politické fórum na vysoké úrovni pro udržitelný rozvoj",
+          "odpovedi": [
+            "Politické fórum na vysoké úrovni (HLPF)",
+            "Hospodářská komise pro Evropu",
+            "Rada pro lidská práva"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-07-d01",
+          "otazka": "Čím se liší cíle udržitelného rozvoje od Rozvojových cílů tisíciletí?",
+          "strana": 35,
+          "doklad": "Novým rysem SDGs je zejména důraz na rovnováhu",
+          "body": [
+            "platí pro všechny země, ne jen rozvojové",
+            "vyvažují ekonomický, sociální a environmentální pilíř",
+            "zahrnují lidská práva, silné instituce a rozhodování (cíl 16)"
+          ]
+        },
+        {
+          "id": "zv-07-d02",
+          "otazka": "Proč je Rada bezpečnosti často zablokovaná?",
+          "strana": 34,
+          "doklad": "pět stálých členů s právem veta",
+          "body": [
+            "pět stálých členů má právo veta",
+            "mocnosti mají protichůdné zájmy",
+            "Rusko je stálým členem, a přitom vede útočnou válku",
+            "návrhy reforem nemají širší shodu"
+          ]
+        },
+        {
+          "id": "zv-07-d03",
+          "otazka": "Čím je OSN jedinečná proti jiným organizacím?",
+          "strana": 34,
+          "doklad": "jedinou veskrze univerzální organizací",
+          "body": [
+            "sdružuje téměř všechny státy světa",
+            "zabývá se bezpečností, lidskými právy i rozvojem",
+            "má široký systém odborných organizací a programů"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nazev": "Ochrana lidských práv a podpora demokracie",
+      "zneni": "Základní východiska ochrany lidských práv a podpory demokracie. Relevantní mezinárodní organizace působící v této oblasti, jichž je ČR členem.",
+      "strany": [
+        37,
+        42
+      ],
+      "kostra": [
+        "Úvod: lidská práva jsou přirozená, stát je jen garantuje",
+        "Právní základ: Charta OSN, Všeobecná deklarace, pakty, Evropská úmluva",
+        "Organizace: OSN, OBSE, Rada Evropy",
+        "ČR: koncepce, tematické priority, transformační spolupráce",
+        "Závěr: vazba lidských práv na bezpečnost"
+      ],
+      "karticky": [
+        {
+          "id": "zv-08-k01",
+          "otazka": "Jaké vlastnosti mají lidská práva?",
+          "strana": 37,
+          "doklad": "LP jsou nezadatelná",
+          "body": [
+            "přirozená a vrozená, stát je neuděluje, jen chrání",
+            "nezadatelná: člověk se jich nemůže vzdát",
+            "nezcizitelná: nelze je odejmout",
+            "nepromlčitelná: lze se jich dovolat vždy",
+            "nezrušitelná: žádný orgán je nemůže zrušit"
+          ]
+        },
+        {
+          "id": "zv-08-k02",
+          "otazka": "Co tvoří Mezinárodní listinu lidských práv?",
+          "strana": 37,
+          "doklad": "tvoří společně Mezinárodní listinu LP",
+          "body": [
+            "Všeobecná deklarace lidských práv (1948), přijata jako nezávazná",
+            "Mezinárodní pakt o občanských a politických právech (1966)",
+            "Mezinárodní pakt o hospodářských, sociálních a kulturních právech (1966)",
+            "text k nim řadí i Chartu OSN"
+          ]
+        },
+        {
+          "id": "zv-08-k03",
+          "otazka": "Které další úmluvy OSN chrání lidská práva?",
+          "strana": 37,
+          "doklad": "Úmluva o právech dítěte (CRC, 1989)",
+          "body": [
+            "odstranění rasové diskriminace (CERD)",
+            "odstranění diskriminace žen (CEDAW)",
+            "zákaz mučení (CAT)",
+            "práva dítěte (CRC)",
+            "práva osob se zdravotním postižením (CRPD)",
+            "ČR není stranou úmluvy o migrujících pracovnících (CMW)"
+          ]
+        },
+        {
+          "id": "zv-08-k04",
+          "otazka": "Kde jsou zaručena lidská práva v ČR?",
+          "strana": 37,
+          "doklad": "V ČR jsou LP garantována",
+          "body": [
+            "Ústava",
+            "Listina základních práv a svobod",
+            "mezinárodní smlouvy a Evropská úmluva o lidských právech",
+            "závazky z členství v EU a mezinárodních organizacích"
+          ]
+        },
+        {
+          "id": "zv-08-k05",
+          "otazka": "Které orgány OSN se věnují lidským právům?",
+          "strana": 37,
+          "doklad": "Hlavními LP pilíři v systému OSN jsou",
+          "aktualne": "Volker Türk nastoupil do funkce v říjnu 2022, ne 2023, jak uvádí text. Kdo úřad vede teď, si ověřte.",
+          "overit": true,
+          "body": [
+            "Rada pro lidská práva: 47 členů na tři roky",
+            "Úřad vysokého komisaře pro lidská práva (OHCHR)",
+            "třetí výbor Valného shromáždění"
+          ]
+        },
+        {
+          "id": "zv-08-k06",
+          "otazka": "Co je Univerzální periodický přezkum (UPR)?",
+          "strana": 38,
+          "doklad": "tzv. Univerzální periodický přezkum",
+          "body": [
+            "probíhá v Radě pro lidská práva",
+            "státy se hodnotí navzájem a dávají si doporučení",
+            "každá země přijde na řadu asi jednou za 4–5 let"
+          ]
+        },
+        {
+          "id": "zv-08-k07",
+          "otazka": "Jak chrání lidská práva OBSE?",
+          "strana": 38,
+          "doklad": "Lidská dimenze OBSE zahrnuje činnost tří autonomních institucí",
+          "body": [
+            "lidská dimenze je jednou ze tří dimenzí",
+            "ODIHR ve Varšavě: demokracie, lidská práva, volby",
+            "Vysoký komisař pro národnostní menšiny v Haagu",
+            "Představitel pro svobodu médií ve Vídni"
+          ]
+        },
+        {
+          "id": "zv-08-k08",
+          "otazka": "Co je Rada Evropy?",
+          "strana": 38,
+          "doklad": "Mandátem Rady Evropy je ochrana lidských práv",
+          "body": [
+            "vznikla 1949, sídlo ve Štrasburku",
+            "chrání lidská práva, demokracii a právní stát",
+            "46 členů, Rusko vyloučeno v březnu 2022",
+            "Výbor ministrů, Parlamentní shromáždění, komisař pro lidská práva",
+            "není orgánem EU"
+          ]
+        },
+        {
+          "id": "zv-08-k09",
+          "otazka": "Co je Evropský soud pro lidská práva?",
+          "strana": 39,
+          "doklad": "Do systému Rady Evropy patří také Evropský soud pro lidská práva",
+          "body": [
+            "soud v systému Rady Evropy",
+            "kontroluje dodržování Evropské úmluvy o lidských právech (1950)",
+            "na výkon rozsudků dohlíží Výbor ministrů",
+            "potýká se s vysokým počtem stížností"
+          ]
+        },
+        {
+          "id": "zv-08-k10",
+          "otazka": "Jaké jsou tematické priority ČR v lidských právech?",
+          "strana": 40,
+          "doklad": "Podpora občanské společnosti, včetně obránců LP",
+          "body": [
+            "mezinárodní lidskoprávní mechanismy (mainstreaming)",
+            "občanská společnost a obránci lidských práv",
+            "svoboda projevu a médií",
+            "politická a veřejná participace",
+            "instituce právního státu",
+            "rovnost a nediskriminace",
+            "zaměstnanost a životní prostředí"
+          ]
+        },
+        {
+          "id": "zv-08-k11",
+          "otazka": "Co je transformační spolupráce?",
+          "strana": 41,
+          "doklad": "mj. prostřednictvím sdílení české zkušenosti",
+          "aktualne": "Rozpočet (65 mil. Kč pro rok 2022) a seznam 11 zemí jsou starší. Současnou podobu programu si ověřte.",
+          "overit": true,
+          "body": [
+            "program MZV, sdílí českou zkušenost s přechodem k demokracii",
+            "podporuje lidská práva, občanskou společnost a nezávislá média",
+            "je nástrojem zahraniční rozvojové spolupráce",
+            "zaměřuje se hlavně na východní Evropu a západní Balkán",
+            "většina peněz jde na dotace nevládním organizacím"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-08-q01",
+          "otazka": "Kolik členů má Rada OSN pro lidská práva?",
+          "strana": 38,
+          "doklad": "Sestává ze 47 členů",
+          "odpovedi": [
+            "47",
+            "54",
+            "46"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-08-q02",
+          "otazka": "Která lidskoprávní úmluva OSN nezavazuje ČR?",
+          "strana": 37,
+          "doklad": "stranou všech výše zmíněných úmluv kromě CMW",
+          "odpovedi": [
+            "Úmluva o právech dítěte",
+            "Úmluva proti mučení",
+            "Úmluva o právech migrujících pracovníků"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-08-q03",
+          "otazka": "Kde sídlí ODIHR?",
+          "strana": 38,
+          "doklad": "(ODIHR, Varšava)",
+          "odpovedi": [
+            "Ve Vídni",
+            "V Haagu",
+            "Ve Varšavě"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-08-q04",
+          "otazka": "Kdo dohlíží na výkon rozsudků Evropského soudu pro lidská práva?",
+          "strana": 39,
+          "doklad": "Nad výkonem rozsudků ESLP dohlíží Výbor ministrů",
+          "odpovedi": [
+            "Výbor ministrů Rady Evropy",
+            "Evropská komise",
+            "Parlamentní shromáždění Rady Evropy"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-08-q05",
+          "otazka": "Jak hlasovalo Československo o Všeobecné deklaraci lidských práv?",
+          "strana": 37,
+          "doklad": "ČSR se zdrželo při hlasování",
+          "odpovedi": [
+            "Hlasovalo pro",
+            "Zdrželo se",
+            "Hlasovalo proti"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-08-q06",
+          "otazka": "Kdy byla vyloučena z Rady Evropy Ruská federace?",
+          "strana": 39,
+          "doklad": "Rusko bylo v březnu 2022 vyloučeno z Rady Evropy",
+          "odpovedi": [
+            "V březnu 2014",
+            "V září 2023",
+            "V březnu 2022"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-08-d01",
+          "otazka": "Jak souvisejí lidská práva s bezpečností?",
+          "strana": 39,
+          "doklad": "respektování LP zároveň zabraňuje nebo omezuje vznik bezpečnostních hrozeb",
+          "body": [
+            "dodržování práv omezuje konflikty, terorismus a neregulérní migraci",
+            "přispívá k prosperitě",
+            "proto se nevylučuje s bezpečnostní politikou ani podporou exportu"
+          ]
+        },
+        {
+          "id": "zv-08-d02",
+          "otazka": "Proč má ČR zvláštní legitimitu mluvit o lidských právech?",
+          "strana": 39,
+          "doklad": "jakož i z nedávné historické zkušenosti",
+          "body": [
+            "humanistická tradice: Komenský, Masaryk",
+            "Pražské jaro 1968 a disent, Charta 77",
+            "zkušenost s přechodem k demokracii",
+            "osobnosti Václav Havel a Jiří Dienstbier"
+          ]
+        },
+        {
+          "id": "zv-08-d03",
+          "otazka": "Jak se liší OSN, Rada Evropy a OBSE v ochraně lidských práv?",
+          "strana": 38,
+          "doklad": "OBSE sestává z 57 účastnických států",
+          "body": [
+            "OSN: celosvětová, politické i smluvní orgány",
+            "Rada Evropy: regionální, má soud se závaznými rozsudky",
+            "OBSE: politické závazky, pozorování voleb a mise",
+            "mají odlišné členství"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nazev": "Vídeňské úmluvy o diplomatických a konzulárních stycích",
+      "zneni": "Základní mezinárodní úmluvy v oblasti diplomatických a konzulárních styků.",
+      "strany": [
+        43,
+        46
+      ],
+      "kostra": [
+        "Úvod: dvě Vídeňské úmluvy, kodifikace obyčeje",
+        "VÚDS: navázání styků, funkce mise, agrément",
+        "Výsady a imunity a proč existují",
+        "VÚKS: konzulární funkce, patent a exequatur, užší imunity",
+        "Závěr: jak se stát brání zneužití (persona non grata)"
+      ],
+      "karticky": [
+        {
+          "id": "zv-09-k01",
+          "otazka": "Které úmluvy upravují diplomatické a konzulární styky?",
+          "strana": 43,
+          "doklad": "Vídeňská úmluva o diplomatických stycích (dále též VÚDS)",
+          "body": [
+            "Vídeňská úmluva o diplomatických stycích, 1961, v platnosti 1964",
+            "v ČR vyhláška č. 157/1964 Sb.",
+            "Vídeňská úmluva o konzulárních stycích, 1963, v platnosti 1967",
+            "v ČR vyhláška č. 32/1969 Sb.",
+            "předtím platilo jen obyčejové právo"
+          ]
+        },
+        {
+          "id": "zv-09-k02",
+          "otazka": "Jak se navazují diplomatické styky?",
+          "strana": 43,
+          "doklad": "děje vzájemnou dohodou",
+          "body": [
+            "vzájemnou dohodou států podle čl. 2",
+            "obvykle stručné memorandum nebo protokol",
+            "dohoda může být i mlčky (tacitně)",
+            "navázáním diplomatických styků vznikají i konzulární, není-li stanoveno jinak"
+          ]
+        },
+        {
+          "id": "zv-09-k03",
+          "otazka": "Co je právo legace?",
+          "strana": 43,
+          "doklad": "potvrzení zásady/práva legace",
+          "body": [
+            "ius legationis",
+            "aktivní: právo zřídit misi v cizím státě",
+            "pasivní: právo přijmout cizí misi na svém území",
+            "vysílající a přijímající stát"
+          ]
+        },
+        {
+          "id": "zv-09-k04",
+          "otazka": "Proč existují diplomatické výsady a imunity?",
+          "strana": 44,
+          "doklad": "účelem výsad a imunit není prospěch jednotlivce",
+          "body": [
+            "nejsou výhodou jednotlivce",
+            "zajišťují účinný výkon funkcí mise",
+            "jde o funkční pojetí",
+            "diplomaté musí dodržovat zákony přijímajícího státu (čl. 41)"
+          ]
+        },
+        {
+          "id": "zv-09-k05",
+          "otazka": "Co je agrément a co exequatur?",
+          "strana": 44,
+          "doklad": "nutnost udělení předběžného souhlasu designovanému šéfovi mise",
+          "body": [
+            "agrément: předběžný souhlas přijímajícího státu s vedoucím mise",
+            "předběžný souhlas může být vyžadován i u vojenského přidělence",
+            "exequatur: souhlas s vedoucím konzulárního úřadu",
+            "vydává se na základě konzulského patentu"
+          ]
+        },
+        {
+          "id": "zv-09-k06",
+          "otazka": "Jakou ochranu mají místnosti mise?",
+          "strana": 44,
+          "doklad": "absolutní imunita místností mise obsažená v článku 22",
+          "body": [
+            "místnosti mise jsou nedotknutelné (čl. 22)",
+            "přijímající stát je musí chránit",
+            "chráněno je i soukromé obydlí diplomata (čl. 30)",
+            "nesmí se používat neslučitelně s funkcemi mise",
+            "nedotknutelné jsou i archivy a písemnosti (čl. 24)"
+          ]
+        },
+        {
+          "id": "zv-09-k07",
+          "otazka": "Jaké má mise právo na spojení?",
+          "strana": 44,
+          "doklad": "ukládá přijímajícímu státu zajistit svobodné spojení mise",
+          "body": [
+            "svobodné spojení se svou vládou (čl. 27)",
+            "vysílačka jen se souhlasem přijímajícího státu",
+            "diplomatická pošta a kurýr",
+            "pošta se liší od diplomatických zásilek podle čl. 36"
+          ]
+        },
+        {
+          "id": "zv-09-k08",
+          "otazka": "Jaké imunity má diplomatický zástupce?",
+          "strana": 45,
+          "doklad": "Hlavní výčet diplomatických imunit začíná článkem 29",
+          "body": [
+            "osobní nedotknutelnost (čl. 29)",
+            "vynětí z trestní, civilní a správní jurisdikce s výjimkami (čl. 31)",
+            "nemusí vypovídat jako svědek",
+            "imunity mají i členové rodiny a další personál (čl. 37 a 38)"
+          ]
+        },
+        {
+          "id": "zv-09-k09",
+          "otazka": "Co může stát udělat, když diplomat poruší zákon?",
+          "strana": 45,
+          "doklad": "možnost žádat vysílající stát podle článku 32",
+          "body": [
+            "požádat vysílající stát, aby se vzdal imunity (čl. 32)",
+            "prohlásit ho za osobu non grata (čl. 9)",
+            "důvody nemusí uvádět",
+            "diplomat zůstává pod jurisdikcí vysílajícího státu"
+          ]
+        },
+        {
+          "id": "zv-09-k10",
+          "otazka": "Co upravuje Vídeňská úmluva o konzulárních stycích?",
+          "strana": 45,
+          "doklad": "zaměřuje na úpravu konzulárních styků států",
+          "body": [
+            "ochranu zájmů státu a jeho občanů",
+            "praktické funkce: pasy, víza, notářské úkony, návštěvy vězněných",
+            "výčet funkcí je v čl. 5 a není taxativní",
+            "zřízení úřadu i jeho obvod schvaluje přijímající stát"
+          ]
+        },
+        {
+          "id": "zv-09-k11",
+          "otazka": "Čím je zvláštní honorární konzul?",
+          "strana": 46,
+          "doklad": "úprava postavení honorárních konzulárních úředníků",
+          "body": [
+            "čestná funkce",
+            "obvykle občan přijímajícího státu nebo osoba tam usídlená",
+            "rozsah výsad a imunit je mnohem užší"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-09-q01",
+          "otazka": "Který článek VÚDS vyjmenovává funkce diplomatické mise?",
+          "strana": 44,
+          "doklad": "obsažena v článku 3 VÚDS",
+          "odpovedi": [
+            "Článek 3",
+            "Článek 5",
+            "Článek 41"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-09-q02",
+          "otazka": "Jak se nazývá souhlas s přijetím vedoucího konzulárního úřadu?",
+          "strana": 44,
+          "doklad": "který se nazývá exequatur",
+          "odpovedi": [
+            "Agrément",
+            "Konzulský patent",
+            "Exequatur"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-09-q03",
+          "otazka": "Co znamená přerušení diplomatických styků pro konzulární styky?",
+          "strana": 45,
+          "doklad": "přerušení diplomatických styků neznamená automatické přerušení",
+          "odpovedi": [
+            "Konzulární styky se přerušují zároveň",
+            "Konzulární styky se tím automaticky nepřerušují",
+            "Konzulární styky se přerušují po 30 dnech"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-09-q04",
+          "otazka": "Kdy byla sjednána Vídeňská úmluva o diplomatických stycích?",
+          "strana": 43,
+          "doklad": "sjednána v roce 1961, vstup v platnost 1964",
+          "odpovedi": [
+            "1963",
+            "1961",
+            "1945"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-09-q05",
+          "otazka": "Musí přijímající stát zdůvodnit prohlášení diplomata za personu non grata?",
+          "strana": 45,
+          "doklad": "V těchto případech se nemusí uvádět důvody",
+          "odpovedi": [
+            "Ano, vždy písemnou nótou",
+            "Ano, ale jen u vedoucího mise",
+            "Ne, důvody uvádět nemusí"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-09-q06",
+          "otazka": "Může diplomatická mise vykonávat konzulární funkce?",
+          "strana": 44,
+          "doklad": "umožňuje diplomatickým misím výkon konzulárních funkcí",
+          "odpovedi": [
+            "Ne, vždy je třeba konzulární úřad",
+            "Jen se souhlasem Rady bezpečnosti OSN",
+            "Ano, úmluva to umožňuje"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-09-d01",
+          "otazka": "Jak se liší imunity diplomatů a konzulárních úředníků?",
+          "strana": 45,
+          "doklad": "jejich rozsah je poněkud užší",
+          "body": [
+            "diplomat: široké vynětí z trestní, civilní i správní jurisdikce",
+            "konzul: vynětí jen pro úkony při výkonu konzulárních funkcí",
+            "konzul může mít povinnost svědčit",
+            "rozsah lze rozšířit dvoustrannou dohodou"
+          ]
+        },
+        {
+          "id": "zv-09-d02",
+          "otazka": "Znamenají imunity, že je diplomat beztrestný?",
+          "strana": 45,
+          "doklad": "otázky ohledně oprávněnosti tzv. beztrestnosti",
+          "body": [
+            "ne, musí dodržovat zákony přijímajícího státu",
+            "vysílající stát se může imunity vzdát",
+            "lze ho stíhat ve vysílajícím státě",
+            "přijímající stát ho může vypovědět"
+          ]
+        },
+        {
+          "id": "zv-09-d03",
+          "otazka": "Co se stane s konzulární agendou, když v zemi není konzulát?",
+          "strana": 45,
+          "doklad": "může diplomatická mise vykonávat konzulární funkce",
+          "body": [
+            "konzulární funkce může vykonávat velvyslanectví",
+            "postupuje podle Vídeňské úmluvy o konzulárních stycích",
+            "u občanů EU může pomoci i úřad jiného členského státu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nazev": "Zastupitelské úřady ČR a diplomatické hodnosti",
+      "zneni": "Typy zastupitelských úřadů ČR, proces ustanovení jejich vedoucích do funkce. Diplomatické a konzulární hodnosti jejich personálu.",
+      "strany": [
+        47,
+        49
+      ],
+      "kostra": [
+        "Úvod: co je zastupitelský úřad",
+        "Tři skupiny: diplomatické mise, konzulární úřady, stálé mise",
+        "Vedoucí: kdo je pověřuje nebo jmenuje",
+        "Hodnosti: diplomatické a konzulární",
+        "Závěr: velvyslanec jako funkce a jako hodnost"
+      ],
+      "karticky": [
+        {
+          "id": "zv-10-k01",
+          "otazka": "Jaké typy zastupitelských úřadů ČR má?",
+          "strana": 47,
+          "doklad": "velvyslanectví = diplomatická mise dle VÚDS",
+          "body": [
+            "velvyslanectví (diplomatická mise)",
+            "konzulární úřady",
+            "stálé mise při mezinárodních organizacích",
+            "styčný úřad nebo styčná kancelář"
+          ]
+        },
+        {
+          "id": "zv-10-k02",
+          "otazka": "Jaké druhy konzulárních úřadů existují?",
+          "strana": 47,
+          "doklad": "konzulární jednatelství = konzulární úřad dle VÚKS",
+          "body": [
+            "generální konzulát",
+            "konzulát",
+            "konzulární jednatelství",
+            "úřad vedený honorárním konzulárním úředníkem"
+          ]
+        },
+        {
+          "id": "zv-10-k03",
+          "otazka": "Jak se jmenují zastoupení ČR při mezinárodních organizacích?",
+          "strana": 47,
+          "doklad": "stálé zastoupení (při EU)",
+          "body": [
+            "stálá mise při OSN a dalších",
+            "stálé zastoupení při EU",
+            "stálá delegace při NATO"
+          ]
+        },
+        {
+          "id": "zv-10-k04",
+          "otazka": "Kdo může vést velvyslanectví?",
+          "strana": 47,
+          "doklad": "jmenován ministrem zahraničních věcí",
+          "body": [
+            "mimořádný a zplnomocněný velvyslanec",
+            "chargé d’affaires (bez přívlastku nebo en pied)",
+            "chargé d’affaires ad interim jen dočasně"
+          ]
+        },
+        {
+          "id": "zv-10-k05",
+          "otazka": "Jak se velvyslanec dostane do funkce?",
+          "strana": 47,
+          "doklad": "pověřen prezidentem republiky dle Ústavy, čl. 63",
+          "body": [
+            "pověřuje ho prezident republiky podle čl. 63 Ústavy",
+            "na návrh vlády (kapitola 20)",
+            "přijímající stát dává předem agrément",
+            "veze pověřovací listiny hlavě přijímajícího státu"
+          ]
+        },
+        {
+          "id": "zv-10-k06",
+          "otazka": "Jaký je rozdíl mezi chargé d’affaires en pied a ad interim?",
+          "strana": 47,
+          "doklad": "dočasný vedoucí diplomatické mise v době nepřítomnosti velvyslance",
+          "body": [
+            "en pied: řádný vedoucí mise, jmenuje ho ministr zahraničí",
+            "ad interim: zastupuje v nepřítomnosti velvyslance"
+          ]
+        },
+        {
+          "id": "zv-10-k07",
+          "otazka": "Kdo jmenuje vedoucí konzulárních úřadů?",
+          "strana": 47,
+          "doklad": "Všichni jsou jmenováni ministrem zahraničních věcí",
+          "body": [
+            "ministr zahraničních věcí",
+            "platí to pro generálního konzula, konzula i konzulárního jednatele",
+            "platí to i pro honorární konzuly"
+          ]
+        },
+        {
+          "id": "zv-10-k08",
+          "otazka": "Kdo pověřuje vedoucí stálých misí?",
+          "strana": 48,
+          "doklad": "vedoucí stálé delegace",
+          "body": [
+            "prezident republiky, pokud je zároveň vedoucím zastupitelského úřadu",
+            "v ostatních případech ministr zahraničních věcí",
+            "označují se stálý zástupce, stálý představitel nebo vedoucí stálé delegace"
+          ]
+        },
+        {
+          "id": "zv-10-k09",
+          "otazka": "Vyjmenujte diplomatické hodnosti od nejnižší.",
+          "strana": 48,
+          "doklad": "Diplomatické hodnosti v české zahraniční službě",
+          "body": [
+            "attaché",
+            "III. tajemník",
+            "II. tajemník",
+            "I. tajemník",
+            "velvyslanecký rada",
+            "rada-vyslanec",
+            "velvyslanec"
+          ]
+        },
+        {
+          "id": "zv-10-k10",
+          "otazka": "Vyjmenujte konzulární hodnosti od nejnižší.",
+          "strana": 48,
+          "doklad": "Konzulární hodnosti v české zahraniční službě",
+          "body": [
+            "konzulární jednatel",
+            "vicekonzul",
+            "konzul",
+            "generální konzul",
+            "upravuje je vyhláška č. 189/2017 Sb."
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-10-q01",
+          "otazka": "Kdo pověřuje velvyslance?",
+          "strana": 47,
+          "doklad": "mimořádný a zplnomocněný velvyslanec – pověřen prezidentem republiky",
+          "odpovedi": [
+            "Prezident republiky",
+            "Předseda vlády",
+            "Ministr zahraničních věcí"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-10-q02",
+          "otazka": "Kdo jmenuje generálního konzula?",
+          "strana": 47,
+          "doklad": "honorární konzul, honorární generální konzul",
+          "odpovedi": [
+            "Ministr zahraničních věcí",
+            "Prezident republiky",
+            "Vláda"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-10-q03",
+          "otazka": "Jak se jmenuje zastoupení ČR při NATO?",
+          "strana": 47,
+          "doklad": "stálá delegace (při NATO)",
+          "odpovedi": [
+            "Stálá delegace",
+            "Stálé zastoupení",
+            "Velvyslanectví"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-10-q04",
+          "otazka": "Která diplomatická hodnost je nejnižší?",
+          "strana": 48,
+          "doklad": "attaché",
+          "odpovedi": [
+            "III. tajemník",
+            "Konzulární jednatel",
+            "Attaché"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-10-q05",
+          "otazka": "Která hodnost je bezprostředně nad I. tajemníkem?",
+          "strana": 48,
+          "doklad": "velvyslanecký rada",
+          "odpovedi": [
+            "Rada-vyslanec",
+            "Velvyslanec",
+            "Velvyslanecký rada"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-10-q06",
+          "otazka": "Kdo je chargé d’affaires ad interim?",
+          "strana": 47,
+          "doklad": "chargé d’affaires ad interim – dočasný vedoucí",
+          "odpovedi": [
+            "Trvalý vedoucí mise jmenovaný ministrem",
+            "Dočasný vedoucí mise v nepřítomnosti velvyslance",
+            "Zvláštní vyslanec prezidenta republiky"
+          ],
+          "spravna": 1
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-10-d01",
+          "otazka": "Proč může být někdo velvyslancem hodností, a přitom nevést velvyslanectví?",
+          "strana": 47,
+          "doklad": "Diplomatické a konzulární hodnosti",
+          "body": [
+            "velvyslanec je zároveň hodnost i funkce",
+            "hodnost vyjadřuje kariérní stupeň",
+            "funkce vedoucího úřadu vyžaduje pověření prezidentem",
+            "diplomat s hodností velvyslance může pracovat i v ústředí"
+          ]
+        },
+        {
+          "id": "zv-10-d02",
+          "otazka": "Kdy ČR zřizuje styčný úřad místo velvyslanectví?",
+          "strana": 47,
+          "doklad": "Styčný úřad, styčná kancelář",
+          "body": [
+            "ve vztahu k entitě, která z pohledu mezinárodního práva není státem",
+            "umožňuje udržovat vztahy bez diplomatických styků",
+            "upravuje to i zákon o zahraniční službě (okruh 20)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nazev": "Formy diplomatické korespondence",
+      "zneni": "Formy oficiální diplomatické korespondence a situace, ve kterých se používají.",
+      "strany": [
+        50,
+        51
+      ],
+      "kostra": [
+        "Úvod: písemný styk mezi státy má pevná pravidla",
+        "Nóty: struktura a druhy",
+        "Listiny pro vedoucí misí: pověřovací listiny, kabinetní listy, pověřovací dopisy, patenty",
+        "Dopisy a telegramy",
+        "Závěr: volba formy je sama o sobě sdělením"
+      ],
+      "karticky": [
+        {
+          "id": "zv-11-k01",
+          "otazka": "Co je nóta a k čemu slouží?",
+          "strana": 50,
+          "doklad": "nejběžnější forma oficiální diplomatické komunikace",
+          "body": [
+            "nejběžnější forma oficiální komunikace mezi státy",
+            "používá se pro všechna sdělení a dotazy",
+            "hlavně mezi misí nebo konzulárním úřadem a ministerstvem zahraničí",
+            "používají ji i ministerstva zahraničí mezi sebou"
+          ]
+        },
+        {
+          "id": "zv-11-k02",
+          "otazka": "Jakou má nóta strukturu?",
+          "strana": 50,
+          "doklad": "jednotná struktura: 1. úvodní zdvořilost",
+          "body": [
+            "úvodní zdvořilost",
+            "vlastní sdělení",
+            "závěrečná zdvořilost",
+            "píše se ve třetí osobě, protože pisatel jedná za stát"
+          ]
+        },
+        {
+          "id": "zv-11-k03",
+          "otazka": "Jaké formální náležitosti má nóta?",
+          "strana": 50,
+          "doklad": "nótový papír – opatřený státním znakem",
+          "body": [
+            "nótový papír se státním znakem",
+            "parafa (kromě cirkulární nóty)",
+            "kulaté razítko s malým státním znakem",
+            "číslo nóty vlevo nahoře, pod ním údaj o přílohách",
+            "zjednodušená adresa: adresát a město"
+          ]
+        },
+        {
+          "id": "zv-11-k04",
+          "otazka": "Jaké jsou hlavní druhy nót?",
+          "strana": 50,
+          "doklad": "verbální: mezi MZV a diplomatickou misí",
+          "body": [
+            "verbální: mezi MZV a diplomatickou misí",
+            "cirkulární: určená více adresátům",
+            "protestní: výslovně obsahuje slovo protest"
+          ]
+        },
+        {
+          "id": "zv-11-k05",
+          "otazka": "Kdy jde o protestní nótu?",
+          "strana": 50,
+          "doklad": "musí být explicitně uvedeno slovo protest/protestuje",
+          "body": [
+            "v textu musí být slovo protest nebo protestuje",
+            "znepokojení, obava nebo nespokojenost nestačí",
+            "použití se musí pečlivě zvážit"
+          ]
+        },
+        {
+          "id": "zv-11-k06",
+          "otazka": "Co jsou pověřovací a odvolací listiny?",
+          "strana": 50,
+          "doklad": "formálně podobné dopisu od hlavy státu vysílajícího",
+          "body": [
+            "jsou určené pro mimořádné a zplnomocněné velvyslance",
+            "píše hlava vysílajícího státu hlavě přijímajícího státu",
+            "mají pevně daný text",
+            "české mají podpis prezidenta a suchou pečeť"
+          ]
+        },
+        {
+          "id": "zv-11-k07",
+          "otazka": "Co jsou kabinetní listy?",
+          "strana": 51,
+          "doklad": "pověření chargé d’affaires",
+          "body": [
+            "pověření chargé d’affaires",
+            "píše ministr zahraničí svému protějšku",
+            "pevně daný text"
+          ]
+        },
+        {
+          "id": "zv-11-k08",
+          "otazka": "Co jsou pověřovací dopisy?",
+          "strana": 51,
+          "doklad": "pověření vedoucího mise při multilaterálních organizacích",
+          "body": [
+            "pověření vedoucího mise při mezinárodní organizaci",
+            "píše ministr zahraničí nejvyššímu představiteli organizace",
+            "např. generálnímu tajemníkovi OSN"
+          ]
+        },
+        {
+          "id": "zv-11-k09",
+          "otazka": "Co je konzulský patent a exequatur?",
+          "strana": 51,
+          "doklad": "konzulský patent je pověření vedoucích konzulárních úřadů",
+          "body": [
+            "patent: pověření vedoucího konzulárního úřadu",
+            "exequatur: souhlas přijímajícího státu",
+            "formálně jde o sdělení ministra zahraničí"
+          ]
+        },
+        {
+          "id": "zv-11-k10",
+          "otazka": "Čím se liší dopis a telegram?",
+          "strana": 51,
+          "doklad": "bez hlavičky, jen oslovení, text, pozdrav",
+          "body": [
+            "oba používají hlavy států, předsedové vlád a ministři zahraničí",
+            "dopis: hlavička, oslovení, text, pozdrav, vlastnoruční podpis",
+            "telegram: bez hlavičky a bez podpisu, jen jméno a funkce",
+            "telegram slouží k protokolárním účelům, např. blahopřání",
+            "doručuje se obvykle přes velvyslanectví verbální nótou"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-11-q01",
+          "otazka": "Na které nótě se podle textu neuvádí parafa?",
+          "strana": 50,
+          "doklad": "parafa (kromě cirkulární nóty)",
+          "odpovedi": [
+            "Na verbální",
+            "Na protestní",
+            "Na cirkulární"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-11-q02",
+          "otazka": "Kterým dokumentem se pověřuje chargé d’affaires?",
+          "strana": 51,
+          "doklad": "Kabinetní listy",
+          "odpovedi": [
+            "Kabinetním listem",
+            "Pověřovací listinou",
+            "Konzulským patentem"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-11-q03",
+          "otazka": "V jaké osobě se píše nóta?",
+          "strana": 50,
+          "doklad": "text ve třetí osobě je užíván proto",
+          "odpovedi": [
+            "Ve třetí osobě",
+            "V první osobě jednotného čísla",
+            "V první osobě množného čísla"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-11-q04",
+          "otazka": "Komu je adresována pověřovací listina velvyslance?",
+          "strana": 50,
+          "doklad": "hlavě státu přijímajícího",
+          "odpovedi": [
+            "Ministru zahraničí přijímajícího státu",
+            "Předsedovi vlády přijímajícího státu",
+            "Hlavě přijímajícího státu"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-11-q05",
+          "otazka": "Která nóta je určena více adresátům?",
+          "strana": 50,
+          "doklad": "cirkulární: určena více adresátům",
+          "odpovedi": [
+            "Cirkulární",
+            "Verbální",
+            "Protestní"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-11-q06",
+          "otazka": "Co chybí v telegramu, ale v dopise je?",
+          "strana": 51,
+          "doklad": "jméno a funkce odesilatele (bez podpisu)",
+          "odpovedi": [
+            "Oslovení a pozdrav",
+            "Text a funkce odesílatele",
+            "Hlavička a podpis"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-11-d01",
+          "otazka": "Jakou formu zvolíte, když chce stát vyjádřit znepokojení, ale ne protest?",
+          "strana": 50,
+          "doklad": "Nóty vyjadřující znepokojení",
+          "body": [
+            "verbální nótu bez slova protest",
+            "protestní nóta je silnější krok a musí se zvážit",
+            "volba slov i formy je diplomatický signál"
+          ]
+        },
+        {
+          "id": "zv-11-d02",
+          "otazka": "Projděte listiny podle toho, koho pověřují.",
+          "strana": 50,
+          "doklad": "Pověřovací a odvolací listiny",
+          "body": [
+            "velvyslanec: pověřovací listiny od hlavy státu",
+            "chargé d’affaires: kabinetní list od ministra",
+            "vedoucí mise u organizace: pověřovací dopis od ministra",
+            "vedoucí konzulárního úřadu: konzulský patent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nazev": "Veřejná diplomacie",
+      "zneni": "Definice pojmu veřejná diplomacie, její cíle, nástroje a působnost.",
+      "strany": [
+        52,
+        57
+      ],
+      "kostra": [
+        "Úvod: pojem nemá jednotnou definici, cílem je veřejnost",
+        "Cíle: dobré jméno, důvěra, prosazování zájmů",
+        "Oblasti: kulturní, sportovní, digitální, krajané",
+        "Aktéři: MZV, zastupitelské úřady, Česká centra, agentury",
+        "Závěr: jak VD pomáhá tradiční diplomacii"
+      ],
+      "karticky": [
+        {
+          "id": "zv-12-k01",
+          "otazka": "Co je veřejná diplomacie?",
+          "strana": 52,
+          "doklad": "neexistuje všeobecně přijímaná definice VD",
+          "body": [
+            "neexistuje jednotná definice",
+            "transparentní proces, který posiluje důvěru a porozumění veřejnosti",
+            "míří na zahraniční i domácí publikum",
+            "pomáhá prosazovat cíle zahraniční politiky"
+          ]
+        },
+        {
+          "id": "zv-12-k02",
+          "otazka": "Čím se liší od tradiční diplomacie?",
+          "strana": 52,
+          "doklad": "Důležitý rozdíl mezi tradiční mezivládní diplomacií a VD",
+          "body": [
+            "jiní aktéři, jiné publikum a jiné formy",
+            "tradiční diplomacie: vztahy mezi vládami",
+            "veřejná diplomacie: oslovuje veřejnost otevřeně",
+            "dříve se chápala jako protiklad tajné diplomacie"
+          ]
+        },
+        {
+          "id": "zv-12-k03",
+          "otazka": "Jak se pojem veřejné diplomacie vyvíjel?",
+          "strana": 52,
+          "doklad": "z pera bývalého amerického diplomata Edmunda A. Gulliona",
+          "body": [
+            "1871: slovní spojení použil kongresman Samuel S. Cox",
+            "první světová válka a po ní: otevřená diplomacie prezidenta Wilsona",
+            "1965: definice Edmunda A. Gulliona",
+            "nahradila slovo propaganda, které mělo špatný zvuk"
+          ]
+        },
+        {
+          "id": "zv-12-k04",
+          "otazka": "Co je nová veřejná diplomacie?",
+          "strana": 52,
+          "doklad": "dostalo označení „nová veřejná diplomacie“",
+          "body": [
+            "širší pojetí z nedávné doby",
+            "aktéry nejsou jen státy a mezinárodní organizace",
+            "zapojují se nevládní organizace, nadnárodní organizace i firmy"
+          ]
+        },
+        {
+          "id": "zv-12-k05",
+          "otazka": "Jaké jsou cíle veřejné diplomacie?",
+          "strana": 52,
+          "doklad": "napomáhat prosazování národních zájmů v zahraničí",
+          "body": [
+            "šířit dobré jméno země a pozitivní obraz",
+            "přiblížit hodnoty, kulturu a historii",
+            "pomáhat prosazovat národní zájmy",
+            "budovat důvěru a kontakty",
+            "vysvětlovat zahraniční politiku i domácí veřejnosti"
+          ]
+        },
+        {
+          "id": "zv-12-k06",
+          "otazka": "Jaké oblasti veřejná diplomacie zahrnuje?",
+          "strana": 53,
+          "doklad": "VD zahrnuje řadu oblastí a diplomatických disciplín",
+          "body": [
+            "kulturní diplomacie",
+            "sportovní diplomacie",
+            "digitální diplomacie",
+            "nové formy, např. klimatická nebo zoo diplomacie",
+            "spolupráce s krajany a výuka češtiny"
+          ]
+        },
+        {
+          "id": "zv-12-k07",
+          "otazka": "Co je kulturní diplomacie a jakou má výhodu?",
+          "strana": 53,
+          "doklad": "využití kulturních projektů a vztahů k prezentaci země",
+          "body": [
+            "prezentace země hudbou, literaturou, filmem a uměním",
+            "silný pozitivní efekt: „prodáváme to, v čem jsme dobří“",
+            "osloví i vzdálené země, které ČR téměř neznají"
+          ]
+        },
+        {
+          "id": "zv-12-k08",
+          "otazka": "Jaké dokumenty upravují prezentaci ČR?",
+          "strana": 54,
+          "doklad": "Koncepce jednotné prezentace ČR byla vládou schválena v roce 2005",
+          "aktualne": "Koncepci zahraniční politiky z roku 2015 nahradila Koncepce z května 2025. Dobré jméno Česka je v ní dál jedním z trvalých cílů.",
+          "overit": true,
+          "body": [
+            "Koncepce jednotné prezentace ČR z roku 2005",
+            "Koncepce zahraniční politiky, cíl Dobré jméno v zahraničí",
+            "od roku 2019 snaha o jednotné logo a značku"
+          ]
+        },
+        {
+          "id": "zv-12-k09",
+          "otazka": "Jakou roli má MZV ve veřejné diplomacii?",
+          "strana": 54,
+          "doklad": "má na vládní úrovni koordinační úlohu",
+          "aktualne": "Názvy odborů a jejich gesce se mění. Aktuální organizační strukturu si ověřte na webu MZV.",
+          "overit": true,
+          "body": [
+            "koordinuje veřejnou diplomacii zaměřenou do zahraničí",
+            "odpovídá za ni Odbor komunikace",
+            "určuje priority a zajišťuje peníze pro zastupitelské úřady",
+            "uděluje cenu Gratias agit"
+          ]
+        },
+        {
+          "id": "zv-12-k10",
+          "otazka": "Jak se zapojují zastupitelské úřady?",
+          "strana": 55,
+          "doklad": "ZÚ jsou výkladní skříní české diplomacie v zahraničí",
+          "body": [
+            "tvoří roční plány akcí veřejné diplomacie",
+            "pracují s krajany a přáteli ČR",
+            "zapojen je i konzulární a ekonomický úsek",
+            "jsou výkladní skříní české diplomacie"
+          ]
+        },
+        {
+          "id": "zv-12-k11",
+          "otazka": "Kdo jsou další partneři MZV?",
+          "strana": 56,
+          "doklad": "Další významní partneři MZV v rámci VD",
+          "aktualne": "Síť Českých center a zřizovatele agentur si ověřte, údaje v textu jsou starší.",
+          "overit": true,
+          "body": [
+            "Česká centra: příspěvková organizace MZV",
+            "CzechTourism: pod ministerstvem pro místní rozvoj",
+            "CzechTrade a CzechInvest: agentury ministerstva průmyslu a obchodu",
+            "Ústav mezinárodních vztahů, zřizovatelem je MZV"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-12-q01",
+          "otazka": "Čí příspěvkovou organizací jsou Česká centra?",
+          "strana": 56,
+          "doklad": "Česká centra (ČC) - příspěvková organizace MZV",
+          "odpovedi": [
+            "Ministerstva kultury",
+            "Ministerstva pro místní rozvoj",
+            "Ministerstva zahraničních věcí"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-12-q02",
+          "otazka": "Za co se uděluje cena Gratias agit?",
+          "strana": 55,
+          "doklad": "Cena Gratias agit – udělovaná za šíření dobrého jména",
+          "odpovedi": [
+            "Za dlouholetou službu v diplomacii",
+            "Za šíření dobrého jména ČR v zahraničí",
+            "Za úspěchy v exportu"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-12-q03",
+          "otazka": "Kdo stojí za často uváděnou definicí veřejné diplomacie z roku 1965?",
+          "strana": 52,
+          "doklad": "Edmunda A. Gulliona z roku 1965",
+          "odpovedi": [
+            "Samuel S. Cox",
+            "Woodrow Wilson",
+            "Edmund A. Gullion"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-12-q04",
+          "otazka": "Která agentura propaguje ČR jako turistickou destinaci?",
+          "strana": 56,
+          "doklad": "orientovaná na prezentaci ČR jako turistické destinace",
+          "odpovedi": [
+            "CzechTourism",
+            "CzechTrade",
+            "CzechInvest"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-12-q05",
+          "otazka": "Jak je financováno zahraniční vysílání Radia Praha?",
+          "strana": 55,
+          "doklad": "vysílání Českého rozhlasu do zahraničí, financováno MZV",
+          "aktualne": "Způsob financování si ověřte, vláda chystala změny ve financování veřejnoprávních médií.",
+          "overit": true,
+          "odpovedi": [
+            "Z prostředků MZV",
+            "Z rozhlasových poplatků",
+            "Z rozpočtu Českých center"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-12-q06",
+          "otazka": "Co dělá Kancelář generálního komisaře?",
+          "strana": 56,
+          "doklad": "Kancelář generálního komisaře účasti ČR na EXPO",
+          "odpovedi": [
+            "Zajišťuje účast ČR na světových výstavách EXPO",
+            "Řídí síť Českých center",
+            "Organizuje český olympijský dům"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-12-d01",
+          "otazka": "Proč může veřejná diplomacie uspět tam, kde tradiční ne?",
+          "strana": 53,
+          "doklad": "Svým pozitivním dopadem na zahraničí",
+          "body": [
+            "má nenásilné formy a široký dosah",
+            "osloví veřejnost, ne jen vlády",
+            "jde napříč generacemi a skupinami",
+            "nepřímo ovlivní i politiku cizího státu vůči ČR"
+          ]
+        },
+        {
+          "id": "zv-12-d02",
+          "otazka": "Jaký je rozdíl mezi veřejnou diplomacií a propagandou?",
+          "strana": 52,
+          "doklad": "protože tento pojem někdy nabýval pejorativního významu",
+          "body": [
+            "veřejná diplomacie je transparentní",
+            "staví na důvěře a porozumění",
+            "pojem nahradil dříve užívanou „propagaci“, která získala pejorativní nádech"
+          ]
+        },
+        {
+          "id": "zv-12-d03",
+          "otazka": "Navrhněte akci veřejné diplomacie pro velvyslanectví.",
+          "strana": 55,
+          "doklad": "využívání výrazných milníků a osobností z české historie",
+          "body": [
+            "propojit výročí nebo osobnost s místním publikem",
+            "zapojit krajany, Česká centra nebo firmy",
+            "využít sociální sítě",
+            "určit cíl a cílovou skupinu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nazev": "Zastupitelské úřady mimo EU",
+      "zneni": "Základní role zastupitelských úřadů s ohledem na specifika mimoevropských zemí.",
+      "strany": [
+        58,
+        63
+      ],
+      "kostra": [
+        "Úvod: čím se liší prostředí mimo EU",
+        "Organizace: sekce mimoevropských zemí a teritoriální odbory",
+        "Úkoly úřadů: politika, ekonomika, rozvoj, konzulární pomoc",
+        "Dobré jméno a krajané",
+        "Závěr: rizika a příležitosti mimoevropských trhů"
+      ],
+      "karticky": [
+        {
+          "id": "zv-13-k01",
+          "otazka": "Co tvoří sekci mimoevropských zemí podle textu?",
+          "strana": 58,
+          "doklad": "zahrnuje kancelář vrchního ředitele pro řízení sekce",
+          "aktualne": "Organizační struktura MZV se mění. Aktuální členění si ověřte na webu MZV.",
+          "overit": true,
+          "body": [
+            "odbory: Amerika, Asie a Tichomoří",
+            "Blízký východ a severní Afrika, subsaharská Afrika",
+            "odbor ekonomické diplomacie",
+            "odbor mnohostranných ekonomických vztahů",
+            "odbor rozvojové spolupráce a humanitární pomoci"
+          ]
+        },
+        {
+          "id": "zv-13-k02",
+          "otazka": "Kdo řídí velvyslanectví a kdo konzulární úřady?",
+          "strana": 58,
+          "doklad": "jsou řízeny příslušným teritoriálním odborem",
+          "body": [
+            "velvyslanectví: příslušný teritoriální odbor",
+            "konzulární úřady: vrchní ředitel sekce právní a konzulární",
+            "odborně řídí i další věcně příslušné útvary",
+            "velvyslanectví zajišťuje jednotnou politiku, je-li v zemi více úřadů"
+          ]
+        },
+        {
+          "id": "zv-13-k03",
+          "otazka": "Jaké postavení má přidělenec obrany?",
+          "strana": 58,
+          "doklad": "Úřad přidělence obrany je součástí velvyslanectví",
+          "body": [
+            "jeho úřad je součástí velvyslanectví",
+            "podřízen je vedoucímu zastupitelského úřadu",
+            "odborně ho řídí Ministerstvo obrany"
+          ]
+        },
+        {
+          "id": "zv-13-k04",
+          "otazka": "Co dělají teritoriální odbory?",
+          "strana": 58,
+          "doklad": "koordinují vztahy ČR se zeměmi své působnosti",
+          "body": [
+            "sledují situaci v zemích a formulují politiku vůči nim",
+            "řídí a hodnotí zastupitelské úřady",
+            "připravují návštěvy a koncepce vztahů",
+            "připravují pozice pro společnou zahraniční politiku EU",
+            "vydávají stanoviska k vývozu vojenského materiálu"
+          ]
+        },
+        {
+          "id": "zv-13-k05",
+          "otazka": "Uveďte příklady gescí jednotlivých odborů.",
+          "strana": 59,
+          "doklad": "koordinace zapojení ČR do formátu ASEM",
+          "aktualne": "Text uvádí i platformu 16+1. Její podoba a české zapojení se změnily, ověřte si je.",
+          "overit": true,
+          "body": [
+            "Asie: ASEM, EU-ASEAN",
+            "Blízký východ: Unie pro Středomoří, Liga arabských států",
+            "subsaharská Afrika: skupina ACP, Svěřenecký fond pro Afriku",
+            "Amerika: OAS, EU-CELAC, EU-MERCOSUR"
+          ]
+        },
+        {
+          "id": "zv-13-k06",
+          "otazka": "Čím se řídí činnost zastupitelských úřadů?",
+          "strana": 60,
+          "doklad": "se řídí mezinárodními úmluvami, příslušnými zákony",
+          "aktualne": "Zákon o státní službě nahradil od 1. listopadu 2026 zákon č. 195/2026 Sb. o státních zaměstnancích.",
+          "overit": true,
+          "body": [
+            "mezinárodní úmluvy",
+            "zákon o zahraniční službě a zákoník práce",
+            "předpisy o státních zaměstnancích",
+            "interní předpisy",
+            "Koncepce zahraniční politiky a programové prohlášení vlády"
+          ]
+        },
+        {
+          "id": "zv-13-k07",
+          "otazka": "Jaký globální kontext musí úřady brát v potaz?",
+          "strana": 61,
+          "doklad": "zvyšují nároky globálního Jihu",
+          "body": [
+            "posun moci a multipolarita",
+            "rostoucí váha globálního Jihu",
+            "soutěž o suroviny, energii a vodu",
+            "rozpadající se státy, terorismus a migrace",
+            "oslabování multilaterálního řádu"
+          ]
+        },
+        {
+          "id": "zv-13-k08",
+          "otazka": "Jakou roli má ekonomická diplomacie mimo EU?",
+          "strana": 61,
+          "doklad": "Zvláštní pozornost proto česká ekonomická diplomacie věnuje teritoriím mimoevropským",
+          "body": [
+            "velký růstový potenciál trhů",
+            "rizika: nestabilita, korupce, slabá vymahatelnost práva",
+            "navazování kontaktů a přístup na trh",
+            "spojení s rozvojovou spoluprací (např. B2B, Aid for Trade)"
+          ]
+        },
+        {
+          "id": "zv-13-k09",
+          "otazka": "Jakou roli mají konzulární a vízové služby?",
+          "strana": 62,
+          "doklad": "Klíčovým nástrojem zahraniční politiky při realizaci příležitostí",
+          "body": [
+            "pomoc občanům ČR a dalších států EU",
+            "informace a asistence v problémech",
+            "regulace vstupu a pobytu cizinců"
+          ]
+        },
+        {
+          "id": "zv-13-k10",
+          "otazka": "Jak vypadá současná krajanská politika?",
+          "strana": 62,
+          "doklad": "rozdělit do pěti pilířů",
+          "aktualne": "Korespondenční hlasování ze zahraničí bylo zavedeno a poprvé použito při volbách do Poslanecké sněmovny v roce 2025.",
+          "overit": true,
+          "body": [
+            "podpora spolků",
+            "podpora českého jazyka",
+            "posílení konzulárních služeb",
+            "komunikace a informace",
+            "návratová politika"
+          ]
+        },
+        {
+          "id": "zv-13-k11",
+          "otazka": "Čím se liší dnešní krajané od tradičních komunit?",
+          "strana": 62,
+          "doklad": "Moderní krajan, na rozdíl od minulosti",
+          "body": [
+            "tradiční komunity vznikly emigrací v 19. a 20. století",
+            "dnešní Češi odcházejí kvůli mobilitě a často se vracejí",
+            "zůstávají v pravidelném kontaktu s vlastí",
+            "zajímají je praktické věci: volby, služby, školy"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-13-q01",
+          "otazka": "Který útvar řídí velvyslanectví?",
+          "strana": 58,
+          "doklad": "Velvyslanectví, styčný úřad nebo kancelář jsou řízeny",
+          "odpovedi": [
+            "Příslušný teritoriální odbor",
+            "Sekce právní a konzulární",
+            "Úřad vlády"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-13-q02",
+          "otazka": "Kdo vysílá vojenského a leteckého přidělence?",
+          "strana": 58,
+          "doklad": "odborně jej řídí Ministerstvo obrany, které ho vysílá",
+          "odpovedi": [
+            "Ministerstvo zahraničních věcí",
+            "Generální štáb NATO",
+            "Ministerstvo obrany"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-13-q03",
+          "otazka": "Na čem je podle textu založeno oficiální pojetí krajanství?",
+          "strana": 62,
+          "doklad": "založeno na prokázání českých kořenů",
+          "odpovedi": [
+            "Na českém občanství",
+            "Na prokázání českých kořenů",
+            "Na trvalém pobytu v ČR"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-13-q04",
+          "otazka": "Který odbor má podle textu v gesci skupinu ACP?",
+          "strana": 60,
+          "doklad": "agendy ACP (skupina zemí Afriky, Karibiku a Tichomoří)",
+          "odpovedi": [
+            "Odbor amerických států",
+            "Odbor států Asie a Tichomoří",
+            "Odbor států subsaharské Afriky"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-13-q05",
+          "otazka": "Která organizace patří do gesce odboru amerických států?",
+          "strana": 60,
+          "doklad": "ve formátu OAS (Organizace amerických států)",
+          "odpovedi": [
+            "OAS",
+            "ASEM",
+            "CPLP"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-13-q06",
+          "otazka": "Kdo dohlíží na konzulární úřad vedený honorárním konzulem?",
+          "strana": 58,
+          "doklad": "dohlíží zastupitelský úřad určený ministrem",
+          "odpovedi": [
+            "Zastupitelský úřad určený ministrem",
+            "Vždy Ministerstvo vnitra",
+            "Nejbližší úřad jiného státu EU"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-13-d01",
+          "otazka": "Čím se liší práce velvyslanectví mimo EU od práce v zemi EU?",
+          "strana": 60,
+          "doklad": "Zahraniční politika ČR vůči státům mimo EU",
+          "body": [
+            "v EU se mnoho agend řeší přímo v Bruselu",
+            "mimo EU roste váha konzulární pomoci a víz",
+            "důležitější je otevírání dveří firmám a rozvojová spolupráce",
+            "bezpečnostní rizika bývají vyšší"
+          ]
+        },
+        {
+          "id": "zv-13-d02",
+          "otazka": "Jak mohou úřady snižovat strategickou závislost ČR?",
+          "strana": 60,
+          "doklad": "vyhodnocovat možnost vzniku strategické závislosti",
+          "body": [
+            "vyhodnocovat rizika při podpoře obchodu",
+            "pomáhat hledat nové trhy a dodavatele",
+            "sledovat vývoj v zemi a včas varovat"
+          ]
+        },
+        {
+          "id": "zv-13-d03",
+          "otazka": "Proč je spolupráce s krajany výhodná pro obě strany?",
+          "strana": 62,
+          "doklad": "přináší významné oboustranné benefity",
+          "body": [
+            "krajané šíří dobré jméno ČR a zprostředkují kontakty",
+            "stát jim pomáhá se službami, jazykem a kulturou",
+            "část z nich se může vrátit se zkušenostmi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nazev": "Ekonomická diplomacie",
+      "zneni": "Role a nástroje MZV v oblasti ekonomické diplomacie.",
+      "strany": [
+        64,
+        71
+      ],
+      "kostra": [
+        "Úvod: ČR jako malá otevřená ekonomika",
+        "Role MZV podle kompetenčního zákona a spolupráce s MPO",
+        "Nástroje: informace, služby, PROPED",
+        "Multilaterální rovina: OECD, WTO a další",
+        "Závěr: diverzifikace exportu mimo EU"
+      ],
+      "karticky": [
+        {
+          "id": "zv-14-k01",
+          "otazka": "Jaké je postavení ČR ve světové ekonomice?",
+          "strana": 64,
+          "doklad": "Malá otevřená ekonomika závislá na vývozu",
+          "aktualne": "Čísla v textu jsou z let 2018 až 2023. Koncepce z roku 2025 uvádí, že vývoz tvoří téměř 80 % HDP a 80 % vývozu míří do EU.",
+          "overit": true,
+          "body": [
+            "malá otevřená ekonomika závislá na vývozu",
+            "většina exportu míří do EU, asi třetina do Německa",
+            "závislost na automobilovém průmyslu",
+            "velký podíl reexportů"
+          ]
+        },
+        {
+          "id": "zv-14-k02",
+          "otazka": "Co je ekonomická diplomacie a proč její význam roste?",
+          "strana": 64,
+          "doklad": "Dochází k „ekonomizaci“ mezinárodních vztahů",
+          "body": [
+            "navazuje kontakty a otevírá trhy třetích zemí",
+            "mezinárodní vztahy se „ekonomizují“",
+            "státy víc podporují export",
+            "propojuje se s rozvojovou spoluprací"
+          ]
+        },
+        {
+          "id": "zv-14-k03",
+          "otazka": "Jaké jsou hlavní směry podpory firem?",
+          "strana": 64,
+          "doklad": "asistujeme při jednání se zahraničními partnery",
+          "body": [
+            "hledání příležitostí",
+            "asistenční služby",
+            "budování vztahů",
+            "přístup na trh",
+            "řešení problémů"
+          ]
+        },
+        {
+          "id": "zv-14-k04",
+          "otazka": "Z čeho vyplývá role MZV?",
+          "strana": 64,
+          "doklad": "Role MZV vyplývá z § 6 kompetenčního zákona",
+          "body": [
+            "§ 6 zákona č. 2/1969 Sb. (kompetenční zákon)",
+            "MZV koordinuje vnější ekonomické vztahy",
+            "má síť zastupitelských úřadů",
+            "pojem ekonomická diplomacie v zákoně přímo není"
+          ]
+        },
+        {
+          "id": "zv-14-k05",
+          "otazka": "Kdo další se podílí na podpoře exportu?",
+          "strana": 65,
+          "doklad": "Do státní podpory exportu spadají i např. Česká exportní banka",
+          "body": [
+            "Ministerstvo průmyslu a obchodu",
+            "CzechTrade a CzechInvest",
+            "Česká exportní banka a EGAP",
+            "Česká rozvojová agentura",
+            "sektorová ministerstva"
+          ]
+        },
+        {
+          "id": "zv-14-k06",
+          "otazka": "Jak je ekonomická agenda zajištěna na úřadech?",
+          "strana": 65,
+          "doklad": "Na každém zastupitelském úřadu je v určité kapacitě ekonomický úsek",
+          "aktualne": "Počty diplomatů a kanceláří jsou k 1. září 2023. Pokud je chcete uvést, ověřte si aktuální.",
+          "overit": true,
+          "body": [
+            "ekonomický úsek je v určité podobě na každém úřadu",
+            "na malém úřadu agendu dělá zpravidla zástupce velvyslance",
+            "na vybraných úřadech působí zemědělští a vědečtí diplomaté",
+            "pomáhají místní ekonomičtí experti"
+          ]
+        },
+        {
+          "id": "zv-14-k07",
+          "otazka": "Podle čeho se hodnotí ekonomická práce úřadů?",
+          "strana": 66,
+          "doklad": "Hodnocení je strukturováno do šesti pilířů",
+          "body": [
+            "ekonomické zpravodajství",
+            "asistence exportérům",
+            "projekty ekonomické diplomacie",
+            "spolupráce s MZV",
+            "spolupráce s rezorty",
+            "hodnocení od podnikatelských svazů"
+          ]
+        },
+        {
+          "id": "zv-14-k08",
+          "otazka": "Jaké informace dostávají exportéři?",
+          "strana": 66,
+          "doklad": "Mapa globálních oborových příležitostí (MOP)",
+          "body": [
+            "Mapa globálních oborových příležitostí",
+            "souhrnné teritoriální informace",
+            "časopis Moderní ekonomická diplomacie",
+            "semináře a konzultace s ekonomickými diplomaty"
+          ]
+        },
+        {
+          "id": "zv-14-k09",
+          "otazka": "Jaké služby jsou pro firmy zdarma?",
+          "strana": 67,
+          "doklad": "Princip Základní služby zdarma",
+          "body": [
+            "vstupní exportní konzultace",
+            "příprava na jednání v daném teritoriu",
+            "vyhledání obchodních příležitostí",
+            "asistence při jednání s úřady a státními podniky",
+            "specializované služby jsou placené"
+          ]
+        },
+        {
+          "id": "zv-14-k10",
+          "otazka": "Co jsou projekty PROPED?",
+          "strana": 68,
+          "doklad": "PROPED jsou cíleně zaměřené akce",
+          "aktualne": "Rozpočet 50 mil. Kč a počet asi 300 projektů ročně jsou starší údaje, ověřte si je.",
+          "overit": true,
+          "body": [
+            "akce na podporu českého exportu v zahraničí",
+            "pořádají je zastupitelské úřady",
+            "financují je společně MZV a další rezorty od roku 2017"
+          ]
+        },
+        {
+          "id": "zv-14-k11",
+          "otazka": "Co je OECD a jakou má pro ČR roli?",
+          "strana": 69,
+          "doklad": "OECD jako mezinárodní vládní organizace se sídlem v Paříži",
+          "aktualne": "Seznam zemí, které o vstupu do OECD jednají, se mění. Ověřte si ho.",
+          "overit": true,
+          "body": [
+            "sídlo v Paříži, vznik 1961",
+            "nástupkyně organizace z doby Marshallova plánu",
+            "koordinuje politiky, tvoří statistiky a analýzy",
+            "ČR je členem od 21. prosince 1995",
+            "spolupráci koordinuje MZV"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-14-q01",
+          "otazka": "Která instituce pojišťuje exportní rizika?",
+          "strana": 65,
+          "doklad": "EGAP (Exportní garanční a pojišťovací společnost)",
+          "odpovedi": [
+            "CzechInvest",
+            "Česká rozvojová agentura",
+            "EGAP"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-14-q02",
+          "otazka": "Od kdy je ČR členem OECD?",
+          "strana": 70,
+          "doklad": "ČR se stala členem 21. prosince 1995",
+          "odpovedi": [
+            "Od roku 1993",
+            "Od roku 1999",
+            "Od roku 1995"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-14-q03",
+          "otazka": "Který zákon určuje působnost MZV?",
+          "strana": 64,
+          "doklad": "zákon č. 2/1969 Sb.",
+          "odpovedi": [
+            "Zákon č. 150/2017 Sb.",
+            "Zákon č. 2/1969 Sb.",
+            "Zákon č. 151/2010 Sb."
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-14-q04",
+          "otazka": "Kdo vydává Mapu globálních oborových příležitostí?",
+          "strana": 66,
+          "doklad": "vydává MZV vždy v červnu",
+          "odpovedi": [
+            "Ministerstvo průmyslu a obchodu",
+            "Ministerstvo zahraničních věcí",
+            "Hospodářská komora"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-14-q05",
+          "otazka": "Kdo vykonává ekonomickou agendu na malém úřadu bez specialisty?",
+          "strana": 65,
+          "doklad": "zpravidla agendu vykonává zástupce velvyslance",
+          "odpovedi": [
+            "Zpravidla zástupce velvyslance",
+            "Zpravidla konzul jiného státu EU",
+            "Zpravidla ředitel Českého centra"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-14-q06",
+          "otazka": "Kde sídlí OECD?",
+          "strana": 69,
+          "doklad": "OECD jako mezinárodní vládní organizace se sídlem v Paříži",
+          "odpovedi": [
+            "V Ženevě",
+            "V Paříži",
+            "V Bruselu"
+          ],
+          "spravna": 1
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-14-d01",
+          "otazka": "Jaká rizika má závislost českého exportu na EU a jak je snižovat?",
+          "strana": 64,
+          "doklad": "teritoriální závislost na vnitřním trhu EU",
+          "body": [
+            "výkyv v Německu se rychle přenese do ČR",
+            "velkou váhu má jediný obor, automobilový průmysl",
+            "řešením je diverzifikace trhů i oborů",
+            "pomáhají PROPED, veletrhy, pojištění a síť úřadů"
+          ]
+        },
+        {
+          "id": "zv-14-d02",
+          "otazka": "Jak se dělí role MZV a MPO?",
+          "strana": 65,
+          "doklad": "Pouze kompetence MZV a MPO jsou však definovány",
+          "aktualne": "Programové prohlášení z ledna 2026 počítá s podporou firem koordinovanou oběma ministerstvy.",
+          "overit": true,
+          "body": [
+            "obě mají působnost přímo v kompetenčním zákoně",
+            "MZV: koordinace vnějších ekonomických vztahů a síť úřadů",
+            "MPO: podpora podnikání, CzechTrade a CzechInvest",
+            "potkávají se v Klientském centru pro export"
+          ]
+        },
+        {
+          "id": "zv-14-d03",
+          "otazka": "Popište, jak úřad pomůže firmě, která chce vyvážet do nové země.",
+          "strana": 68,
+          "doklad": "Klientské centrum Jednotné kontaktní místo",
+          "body": [
+            "úvodní konzultace a informace o trhu",
+            "ověření kontaktů a pomoc s jednáním",
+            "odkaz na EGAP a ČEB kvůli financování a riziku",
+            "případně účast na akci PROPED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "nazev": "Rozvojová spolupráce a humanitární pomoc",
+      "zneni": "Hlavní cíle české zahraniční rozvojové spolupráce a humanitární pomoci a jejich vazba na zahraniční politiku ČR. Mezinárodní závazky ČR při realizaci zahraniční rozvojové spolupráce a humanitární pomoci.",
+      "strany": [
+        72,
+        78
+      ],
+      "kostra": [
+        "Úvod: rozvojová spolupráce a humanitární pomoc jako nástroj politiky a výraz solidarity",
+        "Cíle: chudoba a stabilita proti záchraně životů",
+        "Instituce: MZV, ČRA, Rada pro ZRS",
+        "Závazky: OSN, OECD, EU",
+        "Závěr: prioritní země a vazba na bezpečnost"
+      ],
+      "karticky": [
+        {
+          "id": "zv-15-k01",
+          "otazka": "Jaké jsou cíle zahraniční rozvojové spolupráce?",
+          "strana": 72,
+          "doklad": "Hlavním posláním zahraniční rozvojové spolupráce je omezování chudoby",
+          "body": [
+            "omezování chudoby a nerovností",
+            "posilování odolnosti partnerských zemí",
+            "přispění ke stabilnímu a udržitelnému světu",
+            "snižování rizik pro ČR"
+          ]
+        },
+        {
+          "id": "zv-15-k02",
+          "otazka": "Jaké jsou cíle humanitární pomoci?",
+          "strana": 72,
+          "doklad": "Hlavním posláním humanitární pomoci je záchrana životů",
+          "body": [
+            "záchrana životů a zdraví",
+            "omezení utrpení při katastrofách, konfliktech a vysídlení",
+            "obnova po katastrofách",
+            "snižování rizika dalších katastrof"
+          ]
+        },
+        {
+          "id": "zv-15-k03",
+          "otazka": "Proč je tato pomoc důležitá pro ČR?",
+          "strana": 72,
+          "doklad": "je jedním z klíčových nástrojů zahraniční politiky",
+          "body": [
+            "výraz solidarity",
+            "nástroj zahraniční politiky",
+            "investice do vlastní bezpečnosti",
+            "dobré jméno a příležitosti pro české subjekty"
+          ]
+        },
+        {
+          "id": "zv-15-k04",
+          "otazka": "Který zákon tuto oblast upravuje a kdo ji koordinuje?",
+          "strana": 72,
+          "doklad": "Legislativním základem naplňování ZRS je zákon č. 151/2010 Sb.",
+          "aktualne": "MZV v roce 2026 ohlásilo změnu rozvojové politiky s větším zapojením firem. Aktuální podobu si ověřte.",
+          "overit": true,
+          "body": [
+            "zákon č. 151/2010 Sb.",
+            "koordinátorem je MZV",
+            "připravuje strategie, plány a evaluace",
+            "řídí Českou rozvojovou agenturu"
+          ]
+        },
+        {
+          "id": "zv-15-k05",
+          "otazka": "Co dělá Česká rozvojová agentura?",
+          "strana": 72,
+          "doklad": "Česká rozvojová agentura (ČRA) zajišťuje realizaci",
+          "body": [
+            "realizuje dvoustrannou rozvojovou spolupráci",
+            "vybírá a připravuje projekty",
+            "vypisuje výběrová řízení, zakázky a dotace",
+            "sleduje průběh projektů"
+          ]
+        },
+        {
+          "id": "zv-15-k06",
+          "otazka": "K čemu slouží Rada pro zahraniční rozvojovou spolupráci?",
+          "strana": 73,
+          "doklad": "administruje Radu pro ZRS, která zajišťuje meziresortní koordinaci",
+          "body": [
+            "meziresortní koordinace",
+            "soulad rozvojové spolupráce s ostatními politikami",
+            "členy jsou resorty",
+            "pozorovatelé: ČRA, kraje, obce, nevládní organizace a firmy"
+          ]
+        },
+        {
+          "id": "zv-15-k07",
+          "otazka": "Jaké finanční závazky má ČR?",
+          "strana": 73,
+          "doklad": "mají přispívat alespoň 0,33 % HND",
+          "body": [
+            "OSN: vyspělé země 0,7 % HND",
+            "EU jako celek: 0,7 % HND",
+            "ČR jako novější člen EU: 0,33 % HND, nejpozději do roku 2030"
+          ]
+        },
+        {
+          "id": "zv-15-k08",
+          "otazka": "Jaké jsou mezinárodní rámce rozvojové spolupráce?",
+          "strana": 73,
+          "doklad": "Mezinárodní závazky v oblasti zahraniční rozvojové spolupráce vyplývají",
+          "body": [
+            "Agenda 2030 a 17 cílů udržitelného rozvoje",
+            "členství v OECD a jejím výboru DAC",
+            "Evropský konsensus o rozvoji",
+            "Pařížská klimatická dohoda",
+            "Sendaiský rámec pro snižování rizika katastrof"
+          ]
+        },
+        {
+          "id": "zv-15-k09",
+          "otazka": "Jaké tematické priority má ČR?",
+          "strana": 73,
+          "doklad": "budování stabilních a demokratických institucí (SDG 16)",
+          "body": [
+            "stabilní a demokratické instituce",
+            "přírodní zdroje, zejména voda",
+            "zemědělství a rozvoj venkova",
+            "inkluzivní sociální rozvoj",
+            "ekonomický růst a čistá energie"
+          ]
+        },
+        {
+          "id": "zv-15-k10",
+          "otazka": "Které země jsou podle textu prioritní a které specifické?",
+          "strana": 74,
+          "doklad": "jsou prioritními partnerskými zeměmi ZRS ČR",
+          "aktualne": "Výběr platí podle textu od roku 2018. Současný seznam si ověřte na webu MZV.",
+          "overit": true,
+          "body": [
+            "prioritní: Bosna a Hercegovina, Etiopie, Gruzie",
+            "prioritní: Kambodža, Moldavsko, Zambie",
+            "specifické: Afghánistán, Irák, Sýrie, Ukrajina"
+          ]
+        },
+        {
+          "id": "zv-15-k11",
+          "otazka": "Jakými zásadami se řídí humanitární pomoc?",
+          "strana": 75,
+          "doklad": "s důrazem na lidskost, nestrannost, neutralitu a nezávislost",
+          "body": [
+            "lidskost",
+            "nestrannost",
+            "neutralita",
+            "nezávislost",
+            "vychází ze zásad Dobrého humanitárního dárcovství"
+          ]
+        },
+        {
+          "id": "zv-15-k12",
+          "otazka": "Jak ČR pomáhá mnohostranně?",
+          "strana": 76,
+          "doklad": "skrze multilaterální formáty dlouhodobě více než 70 % své ODA",
+          "body": [
+            "přes 70 % oficiální rozvojové pomoci",
+            "hlavním kanálem je EU, přístup Team Europe",
+            "vybrané organizace OSN: UNDP, FAO, WFP a UNV",
+            "spolupráce s výborem OECD/DAC"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-15-q01",
+          "otazka": "Kdo řídí Českou rozvojovou agenturu?",
+          "strana": 72,
+          "doklad": "a řídí Českou rozvojovou agenturu",
+          "odpovedi": [
+            "Ministerstvo zahraničních věcí",
+            "Ministerstvo vnitra",
+            "Úřad vlády"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-15-q02",
+          "otazka": "Jaký podíl HND má ČR na rozvojovou pomoc vynakládat do roku 2030?",
+          "strana": 74,
+          "doklad": "dosažení podílu 0,33 % HND",
+          "odpovedi": [
+            "0,7 %",
+            "0,33 %",
+            "0,17 %"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-15-q03",
+          "otazka": "Kdo odpovídá za humanitární pomoc do států EU?",
+          "strana": 73,
+          "doklad": "kde má hlavní odpovědnost Ministerstvo vnitra",
+          "odpovedi": [
+            "Ministerstvo zahraničních věcí",
+            "Česká rozvojová agentura",
+            "Ministerstvo vnitra"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-15-q04",
+          "otazka": "Která země patří podle textu mezi prioritní partnerské země?",
+          "strana": 74,
+          "doklad": "Zambie",
+          "odpovedi": [
+            "Afghánistán",
+            "Vietnam",
+            "Zambie"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-15-q05",
+          "otazka": "Který nástroj EU od roku 2021 financuje rozvojovou spolupráci?",
+          "strana": 74,
+          "doklad": "Globální Evropa (NDICI-GE)",
+          "odpovedi": [
+            "Evropský mírový nástroj",
+            "NDICI – Globální Evropa",
+            "Fond soudržnosti"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-15-q06",
+          "otazka": "Co znamená zkratka ODA?",
+          "strana": 74,
+          "doklad": "oficiální rozvojová pomoc (ODA)",
+          "odpovedi": [
+            "Oficiální rozvojová pomoc",
+            "Organizace pro rozvoj Afriky",
+            "Operační dohoda o pomoci"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-15-d01",
+          "otazka": "Jaký je rozdíl mezi rozvojovou spoluprací a humanitární pomocí?",
+          "strana": 72,
+          "doklad": "V součinnosti s humanitární pomocí",
+          "body": [
+            "humanitární: okamžitá, zachraňuje životy",
+            "rozvojová: dlouhodobá, řeší příčiny chudoby",
+            "humanitární je nestranná, rozvojová se soustředí na vybrané země",
+            "propojuje je takzvaný nexus"
+          ]
+        },
+        {
+          "id": "zv-15-d02",
+          "otazka": "Jak rozvojová spolupráce přispívá k bezpečnosti ČR?",
+          "strana": 72,
+          "doklad": "investicí do vlastní bezpečnosti",
+          "body": [
+            "stabilizuje rizikové země",
+            "omezuje příčiny konfliktů a nuceného vysídlení",
+            "posiluje odolnost vůči katastrofám a změně klimatu"
+          ]
+        },
+        {
+          "id": "zv-15-d03",
+          "otazka": "Proč se ČR soustředí jen na omezený počet zemí?",
+          "strana": 72,
+          "doklad": "soustřeďuje na omezený počet partnerských zemí",
+          "body": [
+            "má omezené peníze a kapacity",
+            "soustředěním roste dopad a viditelnost",
+            "využívá svou zkušenost s transformací",
+            "kombinuje nejchudší země a země se středními příjmy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nazev": "Mezinárodní právo",
+      "zneni": "Subjekty, prameny a druhy pravidel mezinárodního práva. Řešení sporů, odpovědnost a donucení v mezinárodním právu.",
+      "strany": [
+        79,
+        83
+      ],
+      "kostra": [
+        "Úvod: co je mezinárodní právo a čím se liší od vnitrostátního",
+        "Prameny: čl. 38 Statutu MSD",
+        "Pravidla: dispozitivní a kogentní",
+        "Subjekty a řešení sporů",
+        "Závěr: odpovědnost, donucení a sebeobrana"
+      ],
+      "karticky": [
+        {
+          "id": "zv-16-k01",
+          "otazka": "Co je mezinárodní právo?",
+          "strana": 79,
+          "doklad": "souhrn právních pravidel upravujících vzájemné vztahy",
+          "body": [
+            "soubor pravidel pro vztahy rovnoprávných subjektů, hlavně států",
+            "koordinuje chování států",
+            "vede ke stabilitě a jistotě",
+            "řeší spory a chrání společné zájmy"
+          ]
+        },
+        {
+          "id": "zv-16-k02",
+          "otazka": "Čím se liší od vnitrostátního práva?",
+          "strana": 79,
+          "doklad": "souřadnost subjektů (par in parem non habet imperium)",
+          "body": [
+            "chybí nadřazený zákonodárce",
+            "chybí centrální donucovací moc",
+            "subjekty jsou si rovné",
+            "část norem není psaná",
+            "stát je zároveň tvůrcem, adresátem i soudcem"
+          ]
+        },
+        {
+          "id": "zv-16-k03",
+          "otazka": "Jaké jsou prameny mezinárodního práva?",
+          "strana": 79,
+          "doklad": "Formální prameny mezinárodního práva vypočítává čl. 38",
+          "body": [
+            "vypočítává je čl. 38 Statutu Mezinárodního soudního dvora",
+            "základní: mezinárodní smlouvy a obyčej",
+            "pomocný: obecné zásady právní, např. pacta sunt servanda",
+            "pomůcky: soudní rozhodnutí a nauka",
+            "prameny netvoří hierarchii"
+          ]
+        },
+        {
+          "id": "zv-16-k04",
+          "otazka": "Jaké prvky má mezinárodní obyčej?",
+          "strana": 79,
+          "doklad": "usus longaevus (ustálená praxe",
+          "body": [
+            "objektivní: ustálená praxe (usus longaevus)",
+            "praxe je dlouhodobá, jednotná, reprezentativní a rozšířená",
+            "subjektivní: přesvědčení o právní závaznosti (opinio iuris)",
+            "může být obecný, regionální nebo partikulární"
+          ]
+        },
+        {
+          "id": "zv-16-k05",
+          "otazka": "Jaký je rozdíl mezi dispozitivní a kogentní normou?",
+          "strana": 80,
+          "doklad": "Normy, od nichž není dovoleno se odchýlit",
+          "body": [
+            "dispozitivní: státy se od ní mohou dohodou odchýlit",
+            "kogentní: odchýlit se nelze",
+            "kogentní změní jen nová norma stejné povahy",
+            "příklady: zákaz použití síly, mučení a genocidy"
+          ]
+        },
+        {
+          "id": "zv-16-k06",
+          "otazka": "Kdo je subjektem mezinárodního práva?",
+          "strana": 81,
+          "doklad": "Mezinárodní organizace vládní povahy (= odvozené subjekty)",
+          "body": [
+            "státy jako původní subjekty",
+            "mezinárodní vládní organizace jako odvozené",
+            "zvláštní entity: Svatý stolec, Řád maltézských rytířů, Mezinárodní výbor Červeného kříže",
+            "povstalecké skupiny",
+            "u jednotlivců se nauka neshoduje"
+          ]
+        },
+        {
+          "id": "zv-16-k07",
+          "otazka": "Jaké jsou prostředky mírového řešení sporů?",
+          "strana": 81,
+          "doklad": "Prostředky mírového řešení sporů",
+          "body": [
+            "přímé diplomatické jednání",
+            "vyšetřovací komise",
+            "dobré služby a zprostředkování",
+            "smírčí řízení",
+            "rozhodčí řízení",
+            "soudní řízení"
+          ]
+        },
+        {
+          "id": "zv-16-k08",
+          "otazka": "Které mezinárodní soudy znáte?",
+          "strana": 82,
+          "doklad": "Mezinárodní tribunál pro mořské právo",
+          "body": [
+            "Mezinárodní soudní dvůr v Haagu",
+            "Mezinárodní tribunál pro mořské právo v Hamburku",
+            "Evropský soud pro lidská práva",
+            "Mezinárodní trestní soud",
+            "Meziamerický soud pro lidská práva"
+          ]
+        },
+        {
+          "id": "zv-16-k09",
+          "otazka": "Kdy vzniká odpovědnost státu a co obsahuje?",
+          "strana": 82,
+          "doklad": "Mezinárodněprávní (MP) odpovědnost je automatický následek",
+          "body": [
+            "objektivní prvek: porušení závazku",
+            "subjektivní prvek: jednání lze přičíst státu",
+            "povinnost ukončit protiprávní jednání",
+            "povinnost odčinit újmu: restituce, kompenzace, satisfakce"
+          ]
+        },
+        {
+          "id": "zv-16-k10",
+          "otazka": "Jaký je rozdíl mezi retorzí a represálií?",
+          "strana": 82,
+          "doklad": "represálie poškozuje mezinárodním právem chráněný zájem",
+          "body": [
+            "retorze: nepřátelský, ale právem dovolený krok",
+            "represálie (protiopatření): jinak protiprávní krok jako odpověď",
+            "u represálie je nutné předchozí upozornění",
+            "příklad v ekonomice: embargo nebo bojkot"
+          ]
+        },
+        {
+          "id": "zv-16-k11",
+          "otazka": "Jaká jsou kolektivní donucovací opatření?",
+          "strana": 83,
+          "doklad": "Donucovací opatření prováděná více státy společně",
+          "body": [
+            "akce Rady bezpečnosti OSN",
+            "opatření uvnitř mezinárodních organizací",
+            "kolektivní sebeobrana",
+            "opatření podle kapitoly VIII Charty OSN"
+          ]
+        },
+        {
+          "id": "zv-16-k12",
+          "otazka": "Co víte o právu na sebeobranu?",
+          "strana": 83,
+          "doklad": "čl. 51 Charty OSN dočasná povaha",
+          "body": [
+            "čl. 51 Charty OSN",
+            "má dočasnou povahu",
+            "má defenzivní charakter"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-16-q01",
+          "otazka": "Který článek Statutu MSD vypočítává prameny mezinárodního práva?",
+          "strana": 79,
+          "doklad": "vypočítává čl. 38 Statutu",
+          "odpovedi": [
+            "Článek 51",
+            "Článek 38",
+            "Článek 19"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-16-q02",
+          "otazka": "Co znamená opinio iuris?",
+          "strana": 80,
+          "doklad": "přesvědčení o právní závaznosti) = subjektivní prvek obyčeje",
+          "odpovedi": [
+            "Dlouhodobě ustálená praxe",
+            "Přesvědčení o právní závaznosti",
+            "Názor soudce Mezinárodního soudního dvora"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-16-q03",
+          "otazka": "Která norma je kogentní?",
+          "strana": 80,
+          "doklad": "zákaz páchání genocidy",
+          "odpovedi": [
+            "Úprava dvoustranného obchodu",
+            "Zákaz genocidy",
+            "Pravidla protokolu"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-16-q04",
+          "otazka": "Jakou povahu má podle textu uznání státu?",
+          "strana": 81,
+          "doklad": "otázka uznání státu (deklaratorní povaha)",
+          "odpovedi": [
+            "Konstitutivní",
+            "Kogentní",
+            "Deklaratorní"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-16-q05",
+          "otazka": "Kdo je odvozeným subjektem mezinárodního práva?",
+          "strana": 81,
+          "doklad": "(= odvozené subjekty)",
+          "odpovedi": [
+            "Stát",
+            "Nevládní organizace",
+            "Mezinárodní vládní organizace"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-16-q06",
+          "otazka": "Kde sídlí Mezinárodní tribunál pro mořské právo?",
+          "strana": 82,
+          "doklad": "(1982, Hamburk)",
+          "odpovedi": [
+            "V Haagu",
+            "V Londýně",
+            "V Hamburku"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-16-d01",
+          "otazka": "Je mezinárodní právo opravdu právo, když ho nemá kdo vynutit?",
+          "strana": 79,
+          "doklad": "chybí nadřazenost normotvorné vůle",
+          "body": [
+            "donucení existuje, ale je decentralizované",
+            "státy používají retorze a protiopatření",
+            "Rada bezpečnosti může přijmout závazná opatření",
+            "většina norem se dodržuje z vlastního zájmu a vzájemnosti"
+          ]
+        },
+        {
+          "id": "zv-16-d02",
+          "otazka": "Jaký je rozdíl mezi dobrými službami a zprostředkováním?",
+          "strana": 81,
+          "doklad": "včetně rozdílu mezi dobrými službami a zprostředkováním",
+          "aktualne": "Učební text rozdíl jen zmiňuje a nevysvětluje. Odpověď vychází z obecné nauky mezinárodního práva.",
+          "overit": true,
+          "body": [
+            "dobré služby: třetí strana jen umožní jednání",
+            "zprostředkování: třetí strana se jednání účastní a navrhuje řešení",
+            "ani jedno není pro strany závazné"
+          ]
+        },
+        {
+          "id": "zv-16-d03",
+          "otazka": "Jak se liší arbitráž od soudního řízení?",
+          "strana": 82,
+          "doklad": "sborem stálých soudců z povolání",
+          "body": [
+            "arbitráž: strany si volí rozhodce a často i pravidla",
+            "soud: stálý sbor soudců a pevná procesní pravidla",
+            "oba výsledky jsou závazné",
+            "obojí vyžaduje souhlas stran"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nazev": "Právo EU",
+      "zneni": "Systém práva EU (vč. rozdělení na primární a sekundární právo) a jeho účinky.",
+      "strany": [
+        84,
+        86
+      ],
+      "kostra": [
+        "Úvod: autonomní právní řád nadřazený právu států",
+        "Primární právo a mezinárodní smlouvy",
+        "Sekundární a terciární právo",
+        "Účinky: přednost, použitelnost, přímý účinek",
+        "Závěr: zásady svěření pravomocí, subsidiarity a proporcionality"
+      ],
+      "karticky": [
+        {
+          "id": "zv-17-k01",
+          "otazka": "Čím je právní řád EU zvláštní?",
+          "strana": 84,
+          "doklad": "Evropská unie vytváří autonomní právní řád",
+          "body": [
+            "je autonomní, vznikl přenosem pravomocí států",
+            "má přednost před právem členských států",
+            "je součástí jejich právních řádů",
+            "práva a povinnosti mají i jednotlivci"
+          ]
+        },
+        {
+          "id": "zv-17-k02",
+          "otazka": "Která rozhodnutí jsou pro právo EU základní?",
+          "strana": 84,
+          "doklad": "Viz rozhodnutí SDEU Van Gend en Loos",
+          "aktualne": "Text uvádí u věci Van Gend en Loos rok 1962. Jde o věc 26/62, rozsudek je z 5. února 1963.",
+          "overit": true,
+          "body": [
+            "Van Gend en Loos: přímý účinek",
+            "Costa v. ENEL (1964): přednost práva EU"
+          ]
+        },
+        {
+          "id": "zv-17-k03",
+          "otazka": "Co patří do primárního práva?",
+          "strana": 84,
+          "doklad": "zakládací smlouvy (Smlouva o EU",
+          "body": [
+            "Smlouva o EU a Smlouva o fungování EU",
+            "smlouvy o přistoupení",
+            "Listina základních práv EU",
+            "obecné zásady unijního práva"
+          ]
+        },
+        {
+          "id": "zv-17-k04",
+          "otazka": "Co patří do sekundárního práva?",
+          "strana": 84,
+          "doklad": "Sekundární právo (čl. 288 a 289",
+          "body": [
+            "nařízení",
+            "směrnice",
+            "rozhodnutí",
+            "doporučení a stanoviska, ta nejsou závazná",
+            "základ: čl. 288 a 289 Smlouvy o fungování EU"
+          ]
+        },
+        {
+          "id": "zv-17-k05",
+          "otazka": "Jaký je rozdíl mezi nařízením a směrnicí?",
+          "strana": 84,
+          "doklad": "je závazná pro každý stát, kterému je určena",
+          "body": [
+            "nařízení: obecně závazné, přímo použitelné v celém rozsahu",
+            "směrnice: závazná co do výsledku",
+            "u směrnice si formu a prostředky volí stát",
+            "směrnici je třeba převést do vnitrostátního práva"
+          ]
+        },
+        {
+          "id": "zv-17-k06",
+          "otazka": "Jaký je rozdíl mezi legislativním a nelegislativním aktem?",
+          "strana": 84,
+          "doklad": "Legislativní akty jsou akty přijímané na návrh Evropské komise",
+          "body": [
+            "legislativní: řádným nebo zvláštním legislativním postupem",
+            "do projednání se zapojují národní parlamenty",
+            "nelegislativní: přijímá se jinak, např. prováděcí akty",
+            "doporučení a stanoviska jsou vždy nelegislativní"
+          ]
+        },
+        {
+          "id": "zv-17-k07",
+          "otazka": "Co je terciární právo?",
+          "strana": 85,
+          "doklad": "Akty v přenesené pravomoci",
+          "body": [
+            "akty v přenesené pravomoci (čl. 290): doplňují nebo mění nepodstatné prvky",
+            "prováděcí akty (čl. 291): jednotné podmínky provádění",
+            "vždy jde o nelegislativní akty"
+          ]
+        },
+        {
+          "id": "zv-17-k08",
+          "otazka": "Co znamená přednost práva EU?",
+          "strana": 85,
+          "doklad": "právo EU má absolutní přednost před vnitrostátním právním řádem",
+          "body": [
+            "právo EU se použije před vnitrostátním",
+            "podle textu platí i vůči ústavám",
+            "formuloval ji Soudní dvůr ve věci Costa v. ENEL"
+          ]
+        },
+        {
+          "id": "zv-17-k09",
+          "otazka": "Co je přímý účinek?",
+          "strana": 85,
+          "doklad": "jednotlivci se mohou dovolávat práva EU",
+          "body": [
+            "jednotlivec se může práva EU dovolat přímo",
+            "typicky u vnitrostátního soudu",
+            "liší se od bezprostřední použitelnosti, kdy předpis platí bez převzetí"
+          ]
+        },
+        {
+          "id": "zv-17-k10",
+          "otazka": "Jak text vysvětluje nepřímý účinek?",
+          "strana": 85,
+          "doklad": "pokud členský stát selže a netransponuje směrnici",
+          "aktualne": "Pozor, učebnice práva EU popisují nepřímý účinek jinak: vnitrostátní soud vykládá domácí právo v souladu se směrnicí. To, co popisuje text, se obvykle označuje jako přímý účinek neprovedené směrnice. U zkoušky je dobré znát obojí.",
+          "overit": true,
+          "body": [
+            "text: stát směrnici řádně nebo včas nepřevede",
+            "směrnice se pak stane fakticky bezprostředně použitelnou"
+          ]
+        },
+        {
+          "id": "zv-17-k11",
+          "otazka": "Jaké jsou obecné principy práva EU?",
+          "strana": 85,
+          "doklad": "Zásada omezeného zmocnění",
+          "body": [
+            "svěření pravomocí: EU jedná jen v mezích svěřených pravomocí",
+            "subsidiarita: EU jedná, jen když to státy samy nezvládnou uspokojivě",
+            "proporcionalita: jen to, co je nezbytné"
+          ]
+        },
+        {
+          "id": "zv-17-k12",
+          "otazka": "Kde se právo EU hledá?",
+          "strana": 85,
+          "doklad": "Databáze práva EU EUR-Lex",
+          "body": [
+            "EUR-Lex: předpisy EU",
+            "databáze Soudního dvora EU: judikatura",
+            "databáze mezinárodních smluv EU"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-17-q01",
+          "otazka": "Který akt je přímo použitelný ve všech členských státech?",
+          "strana": 84,
+          "doklad": "přímo použitelné ve všech členských státech",
+          "odpovedi": [
+            "Směrnice",
+            "Doporučení",
+            "Nařízení"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-17-q02",
+          "otazka": "Co z toho není závazné?",
+          "strana": 84,
+          "doklad": "Doporučení a stanoviska: nejsou závazná",
+          "odpovedi": [
+            "Rozhodnutí",
+            "Směrnice",
+            "Stanovisko"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-17-q03",
+          "otazka": "Kam patří Listina základních práv EU?",
+          "strana": 84,
+          "doklad": "Listina základních práv EU",
+          "odpovedi": [
+            "Do sekundárního práva",
+            "Do primárního práva",
+            "Do terciárního práva"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-17-q04",
+          "otazka": "Která zásada říká, že EU jedná jen v mezích pravomocí daných smlouvami?",
+          "strana": 85,
+          "doklad": "Unie jedná pouze v mezích pravomocí svěřených jí",
+          "odpovedi": [
+            "Zásada proporcionality",
+            "Zásada subsidiarity",
+            "Zásada svěření pravomocí"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-17-q05",
+          "otazka": "Které rozhodnutí je spojeno s předností práva EU?",
+          "strana": 84,
+          "doklad": "a Costa v. ENEL z roku 1964",
+          "odpovedi": [
+            "Van Gend en Loos",
+            "Cassis de Dijon",
+            "Costa v. ENEL"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-17-q06",
+          "otazka": "Co upravují prováděcí akty?",
+          "strana": 85,
+          "doklad": "stanovují jednotné podmínky provádění",
+          "odpovedi": [
+            "Jednotné podmínky provádění závazných aktů EU",
+            "Změny zakládacích smluv",
+            "Podmínky přistoupení nových států"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-17-d01",
+          "otazka": "Co se stane, když ČR včas nepřevede směrnici?",
+          "strana": 85,
+          "doklad": "netransponuje směrnici do svého právního řádu",
+          "body": [
+            "Komise může zahájit řízení o porušení Smlouvy",
+            "Soudní dvůr může uložit pokutu",
+            "jednotlivec se může za určitých podmínek směrnice dovolat vůči státu",
+            "stát může odpovídat za škodu"
+          ]
+        },
+        {
+          "id": "zv-17-d02",
+          "otazka": "Vysvětlete subsidiaritu a proporcionalitu na příkladu.",
+          "strana": 85,
+          "doklad": "obsah ani forma činnosti Unie nepřekročí rámec",
+          "body": [
+            "subsidiarita: má vůbec jednat EU, nebo stačí stát?",
+            "proporcionalita: jak silný zásah je nezbytný?",
+            "příklad: přeshraniční znečištění řeší lépe EU, místní dopravu obec"
+          ]
+        },
+        {
+          "id": "zv-17-d03",
+          "otazka": "Jaké je místo mezinárodních smluv EU v hierarchii?",
+          "strana": 84,
+          "doklad": "Mezinárodní smlouvy sjednávané EU",
+          "body": [
+            "stojí pod primárním právem",
+            "stojí nad sekundárním právem",
+            "jsou závazné pro instituce i členské státy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nazev": "Vízová problematika",
+      "zneni": "Role MZV a zastupitelských úřadů při realizaci vízové politiky a zpracování žádostí o víza.",
+      "strany": [
+        87,
+        89
+      ],
+      "kostra": [
+        "Úvod: krátkodobé pobyty řeší EU, dlouhodobé stát",
+        "Předpisy: vízový kodex, seznam zemí, zákon o pobytu cizinců",
+        "Kdo rozhoduje: ZÚ do 90 dnů, MV nad 90 dnů",
+        "Praxe: outsourcing, zastupování, přezkum",
+        "Závěr: rovnováha mezi bezpečností a otevřeností"
+      ],
+      "karticky": [
+        {
+          "id": "zv-18-k01",
+          "otazka": "Co je společná vízová politika?",
+          "strana": 87,
+          "doklad": "Společná vízová politika zahrnuje oblast krátkodobých pobytů",
+          "body": [
+            "část vnějších vztahů a nástroj řízení migrace",
+            "krátkodobé pobyty do 90 dnů během 180 dnů",
+            "platí v schengenském prostoru",
+            "ČR se plně zapojila v roce 2008"
+          ]
+        },
+        {
+          "id": "zv-18-k02",
+          "otazka": "Kdo upravuje dlouhodobé pobyty?",
+          "strana": 87,
+          "doklad": "náleží pak do kompetence národních právních úprav",
+          "body": [
+            "členské státy vlastním právem",
+            "v ČR zákon č. 326/1999 Sb. o pobytu cizinců",
+            "jde o pobyty nad 90 dnů"
+          ]
+        },
+        {
+          "id": "zv-18-k03",
+          "otazka": "Jaké předpisy EU upravují víza?",
+          "strana": 87,
+          "doklad": "(tzv. vízový kodex)",
+          "body": [
+            "nařízení 2018/1806: seznam zemí s vízovou povinností a bez ní",
+            "nařízení č. 810/2009, vízový kodex: vyřizování krátkodobých víz"
+          ]
+        },
+        {
+          "id": "zv-18-k04",
+          "otazka": "Kdo rozhoduje o vízu?",
+          "strana": 87,
+          "doklad": "je rozhodnutí o udělení víza v pravomoci určených pracovníků",
+          "body": [
+            "do 90 dnů: určení pracovníci vízových úseků ZÚ",
+            "nad 90 dnů: Ministerstvo vnitra",
+            "u dlouhodobých ZÚ žádost jen přijme a vízum vyznačí"
+          ]
+        },
+        {
+          "id": "zv-18-k05",
+          "otazka": "Co je vízový outsourcing?",
+          "strana": 87,
+          "doklad": "využívání poskytovatelů vnějších služeb",
+          "body": [
+            "využití externích poskytovatelů od roku 2015",
+            "žádost lze podat ve vízovém centru, často blíž žadateli",
+            "centrum zadá údaje a odebere biometriku",
+            "rozhodnutí zůstává na úřadu"
+          ]
+        },
+        {
+          "id": "zv-18-k06",
+          "otazka": "Co je zastupování při vydávání víz?",
+          "strana": 88,
+          "doklad": "bilaterálních dohod s členskými státy schengenského prostoru o zastupování",
+          "body": [
+            "dohoda mezi státy schengenského prostoru",
+            "žádost vyřídí úřad jiného státu tam, kde ČR vízový úsek nemá",
+            "vychází z vízového kodexu"
+          ]
+        },
+        {
+          "id": "zv-18-k07",
+          "otazka": "Jakou roli mají styční důstojníci policie?",
+          "strana": 88,
+          "doklad": "styční důstojníci z řad Policie ČR",
+          "body": [
+            "působí na vybraných úřadech od roku 2010",
+            "na základě dohody MZV a MV",
+            "prověřují žadatele a jejich doklady",
+            "cílem je odhalit nelegální migraci"
+          ]
+        },
+        {
+          "id": "zv-18-k08",
+          "otazka": "Jaké výhody mají rodinní příslušníci občanů EU?",
+          "strana": 88,
+          "doklad": "usnadnění pro rodinné příslušníky občanů EU",
+          "body": [
+            "méně dokladů k žádosti",
+            "vízum zdarma",
+            "co nejkratší vyřízení",
+            "na vízum mají po splnění podmínek právní nárok",
+            "zamítnutí může přezkoumat soud"
+          ]
+        },
+        {
+          "id": "zv-18-k09",
+          "otazka": "Jak se lze bránit proti zamítnutí krátkodobého víza?",
+          "strana": 88,
+          "doklad": "podat žádost o nové posouzení důvodů",
+          "aktualne": "Novela mohla změnit lhůty i příslušný orgán. Aktuální znění zákona o pobytu cizinců si ověřte.",
+          "overit": true,
+          "body": [
+            "žádost o nové posouzení do 15 dnů u úřadu, který rozhodl",
+            "úřad může do 5 dnů rozhodnutí sám změnit",
+            "jinak ji postoupí komisi Vízového odboru MZV",
+            "potom je možný soudní přezkum"
+          ]
+        },
+        {
+          "id": "zv-18-k10",
+          "otazka": "Co může ČR sjednat sama v oblasti bezvízového styku?",
+          "strana": 89,
+          "doklad": "sjednávání limitovaných bezvízových dohod",
+          "body": [
+            "jen dohody pro držitele diplomatických a služebních pasů",
+            "sjednává je MZV po schválení vládou",
+            "ostatní změny vízové povinnosti jsou jen na úrovni EU"
+          ]
+        },
+        {
+          "id": "zv-18-k11",
+          "otazka": "Co jsou projekty cílené pracovní migrace a kvóty?",
+          "strana": 89,
+          "doklad": "vytvořením projektů cílené pracovní migrace",
+          "aktualne": "Seznam zemí a výše kvót se mění nařízením vlády. Ověřte si aktuální stav.",
+          "overit": true,
+          "body": [
+            "vládní projekty pro nábor zahraničních pracovníků",
+            "určují podmínky a prioritní země",
+            "kvóty omezují počet žádostí na jednotlivých úřadech",
+            "týkají se zaměstnaneckých karet a víz za podnikáním"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-18-q01",
+          "otazka": "Jak dlouho smí trvat krátkodobý pobyt v schengenském prostoru?",
+          "strana": 87,
+          "doklad": "(do 90 dnů během jakéhokoliv období 180 dnů)",
+          "odpovedi": [
+            "90 dnů během jednoho roku",
+            "90 dnů během 180 dnů",
+            "180 dnů během jednoho roku"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-18-q02",
+          "otazka": "Kdo rozhoduje o vízu nad 90 dnů?",
+          "strana": 87,
+          "doklad": "u pobytů nad 90 dnů tato pravomoc spadá pod Ministerstvo vnitra ČR",
+          "odpovedi": [
+            "Zastupitelský úřad",
+            "Vízový odbor MZV",
+            "Ministerstvo vnitra"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-18-q03",
+          "otazka": "Do kolika dnů lze požádat o nové posouzení zamítnutého krátkodobého víza?",
+          "strana": 88,
+          "doklad": "ve lhůtě do 15 dnů",
+          "odpovedi": [
+            "Do 5 dnů",
+            "Do 30 dnů",
+            "Do 15 dnů"
+          ],
+          "spravna": 2
+        },
+        {
+          "id": "zv-18-q04",
+          "otazka": "Pro koho může ČR sama sjednat bezvízovou dohodu?",
+          "strana": 89,
+          "doklad": "pro držitele diplomatických a služebních pasů",
+          "odpovedi": [
+            "Pro držitele diplomatických a služebních pasů",
+            "Pro studenty a vědce",
+            "Pro všechny občany třetí země"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-18-q05",
+          "otazka": "Který předpis obsahuje seznam zemí s vízovou povinností?",
+          "strana": 87,
+          "doklad": "obsahuje seznamy států, jejichž občané podléhají",
+          "odpovedi": [
+            "Nařízení č. 810/2009",
+            "Nařízení 2018/1806",
+            "Zákon č. 326/1999 Sb."
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-18-q06",
+          "otazka": "Co odebírá vízové centrum od žadatelů?",
+          "strana": 88,
+          "doklad": "včetně odběru biometrických prvků",
+          "odpovedi": [
+            "Krevní vzorek a otisky prstů",
+            "Pouze podpis žadatele",
+            "Otisky prstů a snímek fotografie"
+          ],
+          "spravna": 2
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-18-d01",
+          "otazka": "Jak vízová politika vyvažuje bezpečnost a otevřenost?",
+          "strana": 87,
+          "doklad": "nástroj pro řízení migrace",
+          "body": [
+            "víza umožňují prověřit žadatele předem",
+            "usnadnění pro rodiny občanů EU, studenty a pracovníky",
+            "digitalizace a centra zlepšují dostupnost",
+            "styční důstojníci odhalují falešné doklady"
+          ]
+        },
+        {
+          "id": "zv-18-d02",
+          "otazka": "Popište cestu žádosti o krátkodobé vízum.",
+          "strana": 87,
+          "doklad": "možnost podání žádosti ve vízovém aplikačním středisku",
+          "body": [
+            "podání na úřadu nebo ve vízovém centru",
+            "zadání údajů a biometrika",
+            "posouzení a rozhodnutí úřadu",
+            "při zamítnutí nové posouzení a soud"
+          ]
+        },
+        {
+          "id": "zv-18-d03",
+          "otazka": "Proč nemůže ČR sama zrušit vízovou povinnost pro celou zemi?",
+          "strana": 89,
+          "doklad": "je možná pouze na komunitární úrovni",
+          "body": [
+            "hranice uvnitř Schengenu se nekontrolují",
+            "seznam zemí proto musí být společný",
+            "mění se jen nařízením EU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nazev": "Konzulární služba a DROZD",
+      "zneni": "Výkon konzulárních funkcí dle čl. 5 Vídeňské úmluvy o konzulárních stycích. Příklady konzulární činnosti a vysvětlení fungování systému DROZD.",
+      "strany": [
+        90,
+        92
+      ],
+      "kostra": [
+        "Úvod: konzulární služba chrání občany a zájmy státu",
+        "Právní základ: čl. 5 VÚKS a § 16 zákona o zahraniční službě",
+        "Hlavní činnosti s příklady",
+        "DROZD: k čemu slouží a jak funguje",
+        "Závěr: pomoc nezastoupeným občanům EU"
+      ],
+      "karticky": [
+        {
+          "id": "zv-19-k01",
+          "otazka": "Kde jsou konzulární funkce upraveny?",
+          "strana": 90,
+          "doklad": "Čl. 5 Vídeňské úmluvy o konzulárních stycích",
+          "body": [
+            "čl. 5 Vídeňské úmluvy o konzulárních stycích",
+            "§ 16 zákona č. 150/2017 Sb. o zahraniční službě",
+            "další předpisy a mezinárodní smlouvy",
+            "vždy v souladu s právem přijímajícího státu"
+          ]
+        },
+        {
+          "id": "zv-19-k02",
+          "otazka": "Jaké funkce chrání občany?",
+          "strana": 90,
+          "doklad": "v chránění zájmů vysílajícího státu a jeho státních příslušníků",
+          "body": [
+            "ochrana zájmů státu a jeho občanů, fyzických i právnických osob",
+            "pomoc a podpora občanům",
+            "ochrana nezletilých a osob bez plné způsobilosti",
+            "zastoupení před soudy a úřady",
+            "ochrana v dědických věcech"
+          ]
+        },
+        {
+          "id": "zv-19-k03",
+          "otazka": "Jaké funkce rozvíjejí vztahy mezi státy?",
+          "strana": 90,
+          "doklad": "v podpoře rozvoje obchodních, hospodářských, kulturních",
+          "body": [
+            "podpora obchodních, hospodářských, kulturních a vědeckých styků",
+            "zjišťování vývoje v zemi zákonnými prostředky",
+            "zprávy vládě a informace zájemcům"
+          ]
+        },
+        {
+          "id": "zv-19-k04",
+          "otazka": "Jaké doklady konzulát vydává?",
+          "strana": 90,
+          "doklad": "ve vydávání cestovních pasů",
+          "body": [
+            "cestovní pasy a doklady vlastním občanům",
+            "víza a dokumenty osobám, které chtějí přicestovat"
+          ]
+        },
+        {
+          "id": "zv-19-k05",
+          "otazka": "Jaké notářské a správní úkony konzulát provádí?",
+          "strana": 90,
+          "doklad": "v provádění funkce notáře, civilního matrikáře",
+          "body": [
+            "funkce notáře",
+            "funkce matrikáře",
+            "další správní úkony",
+            "nesmí být v rozporu s právem přijímajícího státu"
+          ]
+        },
+        {
+          "id": "zv-19-k06",
+          "otazka": "Jak konzulát pomáhá soudům?",
+          "strana": 90,
+          "doklad": "v doručování soudních a mimosoudních dokumentů",
+          "body": [
+            "doručuje soudní a mimosoudní dokumenty",
+            "vyřizuje dožádání a provádí důkazy",
+            "podle mezinárodních dohod nebo práva přijímajícího státu"
+          ]
+        },
+        {
+          "id": "zv-19-k07",
+          "otazka": "Jaké pravomoci má konzulát k lodím a letadlům?",
+          "strana": 91,
+          "doklad": "ve výkonu práva dozoru a inspekce",
+          "body": [
+            "dozor a inspekce lodí a letadel vysílajícího státu",
+            "pomoc posádkám",
+            "vyšetřování nehod během plavby",
+            "řešení sporů mezi kapitánem a posádkou"
+          ]
+        },
+        {
+          "id": "zv-19-k08",
+          "otazka": "Jaké konzulární činnosti uvádí zákon o zahraniční službě?",
+          "strana": 91,
+          "doklad": "Seznam konzulárních činností stanovuje zákon",
+          "body": [
+            "konzulární ochrana",
+            "ověřování a úkony notářské povahy",
+            "matriční a státoobčanská agenda",
+            "cestovní doklady",
+            "volby v zahraničí",
+            "dědická agenda",
+            "víza a pobyt cizinců"
+          ]
+        },
+        {
+          "id": "zv-19-k09",
+          "otazka": "Co je DROZD?",
+          "strana": 91,
+          "doklad": "Dobrovolná registrace občanů České republiky při cestách",
+          "body": [
+            "dobrovolná registrace občanů ČR při cestách do zahraničí",
+            "umožní úřadům kontaktovat lidi v dané zemi",
+            "hromadné e-maily a SMS",
+            "včasné varování a organizace pomoci"
+          ]
+        },
+        {
+          "id": "zv-19-k10",
+          "otazka": "Jaké údaje se do DROZD zadávají?",
+          "strana": 91,
+          "doklad": "vyplněním jednoduchého formuláře složeného ze čtyř částí",
+          "body": [
+            "informace o cestovateli",
+            "údaje o pobytu",
+            "spolucestující",
+            "kontaktní osoba v ČR",
+            "občan dává souhlas se zpracováním osobních údajů"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-19-q01",
+          "otazka": "Je výčet konzulárních funkcí v čl. 5 VÚKS uzavřený?",
+          "strana": 91,
+          "doklad": "v provádění jiných funkcí svěřených konzulárnímu úřadu",
+          "odpovedi": [
+            "Ne, stát může úřadu svěřit i jiné funkce",
+            "Ano, jiné funkce jsou zakázány",
+            "Ano, lze ho měnit jen rezolucí OSN"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-19-q02",
+          "otazka": "Který paragraf zákona o zahraniční službě vypočítává konzulární činnosti?",
+          "strana": 91,
+          "doklad": "stanovuje zákon o zahraniční službě v §16",
+          "odpovedi": [
+            "§ 6",
+            "§ 16",
+            "§ 52"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-19-q03",
+          "otazka": "Jak systém DROZD kontaktuje zaregistrované?",
+          "strana": 91,
+          "doklad": "rozesílání hromadných e-mailů a SMS",
+          "odpovedi": [
+            "E-mailem a SMS",
+            "Dopisem na adresu v ČR",
+            "Jen telefonicky přes velvyslanectví"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-19-q04",
+          "otazka": "Je registrace v DROZD povinná?",
+          "strana": 91,
+          "doklad": "kteří poskytnou na dobrovolném základě údaje",
+          "odpovedi": [
+            "Ano, u cest mimo EU",
+            "Ne, je dobrovolná",
+            "Ano, u pobytu nad 90 dnů"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-19-q05",
+          "otazka": "Která činnost patří mezi konzulární podle zákona?",
+          "strana": 91,
+          "doklad": "činnost volebního orgánu",
+          "odpovedi": [
+            "Schvalování vývozních licencí",
+            "Činnost volebního orgánu",
+            "Udělování azylu"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-19-q06",
+          "otazka": "Podle čeho se zpracovávají údaje v systému DROZD?",
+          "strana": 92,
+          "doklad": "č. 2016/679 o ochraně fyzických osob",
+          "odpovedi": [
+            "Podle nařízení GDPR",
+            "Podle vízového kodexu",
+            "Podle schengenského hraničního kodexu"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-19-d01",
+          "otazka": "Český turista přišel v cizině o doklady a peníze. Co konzul může a nemůže?",
+          "strana": 90,
+          "doklad": "v poskytování pomoci a podpory státním příslušníkům",
+          "aktualne": "Podrobnosti v učebním textu nejsou. Přesné podmínky pomoci uvádí web MZV.",
+          "overit": true,
+          "body": [
+            "může vydat náhradní cestovní doklad",
+            "může zprostředkovat kontakt s rodinou a převod peněz",
+            "poradí s postupem u místních úřadů",
+            "nemůže zasahovat do řízení místních orgánů ani platit jeho dluhy"
+          ]
+        },
+        {
+          "id": "zv-19-d02",
+          "otazka": "Co když v zemi není české velvyslanectví?",
+          "strana": 91,
+          "doklad": "vykonává v rozsahu vymezeném tímto zákonem",
+          "aktualne": "Vychází z okruhu 20, z části o směrnici č. 2015/637.",
+          "overit": true,
+          "body": [
+            "občan EU se může obrátit na úřad jiného členského státu",
+            "upravuje to směrnice Rady (EU) 2015/637",
+            "pomoci může i honorární konzul",
+            "stejně pomáhá ČR nezastoupeným občanům jiných států EU"
+          ]
+        },
+        {
+          "id": "zv-19-d03",
+          "otazka": "Proč se vyplatí registrovat v DROZD?",
+          "strana": 91,
+          "doklad": "včas varovat před hrozícím nebezpečím",
+          "body": [
+            "stát ví, kdo je v zemi při krizi",
+            "občan dostane varování a pokyny",
+            "rychleji se organizuje evakuace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "nazev": "Zákon o zahraniční službě",
+      "zneni": "Zákon o zahraniční službě z hlediska předmětu úpravy, rozsahu působnosti a zásad výkonu zahraniční služby.",
+      "strany": [
+        93,
+        96
+      ],
+      "kostra": [
+        "Úvod: zákon č. 150/2017 Sb. a proč vznikl",
+        "Předmět a rozsah: co zákon upravuje",
+        "Zásady: věrnost, profesionalita, nedělitelnost, dodržování závazků",
+        "Organizace: zastupitelské úřady, vedoucí, hodnosti",
+        "Závěr: vztah k novému zákonu o státních zaměstnancích"
+      ],
+      "karticky": [
+        {
+          "id": "zv-20-k01",
+          "otazka": "Proč vznikl zákon o zahraniční službě?",
+          "strana": 93,
+          "doklad": "postrádal právní řád ČR právní předpis",
+          "body": [
+            "zákon č. 150/2017 Sb., účinný od 1. 7. 2017",
+            "předtím chyběl ucelený předpis",
+            "vycházelo se z kompetenčního zákona a mezinárodních smluv",
+            "organizaci do roku 2014 řídil zákoník práce, od roku 2015 zákon o státní službě"
+          ]
+        },
+        {
+          "id": "zv-20-k02",
+          "otazka": "Co zákon upravuje?",
+          "strana": 93,
+          "doklad": "Zákon o zahraniční službě konkretizuje kompetence přiznané MZV",
+          "aktualne": "Zákon o státní službě (č. 234/2014 Sb.) zrušil a od 1. listopadu 2026 nahradil zákon č. 195/2026 Sb. o státních zaměstnancích. Související zákon č. 197/2026 Sb. změnil i zákon o zahraniční službě. Vztahy jsou nově pracovní, ne služební.",
+          "overit": true,
+          "body": [
+            "zásady a způsob výkonu zahraniční služby",
+            "postavení, zřizování a rušení zastupitelských úřadů",
+            "výkon konzulární služby",
+            "personální vztahy jako zvláštní zákon",
+            "diplomatické a konzulární hodnosti"
+          ]
+        },
+        {
+          "id": "zv-20-k03",
+          "otazka": "Jak zákon definuje zahraniční službu?",
+          "strana": 93,
+          "doklad": "Zahraniční službu zákon definuje jako činnost",
+          "body": [
+            "navazování, udržování a rozvíjení vztahů s cizími státy a dalšími subjekty",
+            "ochrana zájmů ČR a jejích občanů v zahraničí",
+            "vykonává se v MZV",
+            "dělí se na službu v ústředí a v zahraničí"
+          ]
+        },
+        {
+          "id": "zv-20-k04",
+          "otazka": "Jaké jsou zásady zahraniční služby?",
+          "strana": 94,
+          "doklad": "nedělitelnosti – tato zásada reflektuje",
+          "body": [
+            "věrnost České republice",
+            "profesionalita, kariérní diplomaté podle objektivních kritérií",
+            "nedělitelnost, jednotné vystupování v zahraničí",
+            "dodržování mezinárodních závazků a práva EU",
+            "výčet není uzavřený"
+          ]
+        },
+        {
+          "id": "zv-20-k05",
+          "otazka": "Jaké jsou druhy zahraniční služby?",
+          "strana": 94,
+          "doklad": "rozlišuje službu v ústředí a službu v zahraničí",
+          "body": [
+            "služba v ústředí",
+            "služba v zahraničí",
+            "zvláštní druh: konzulární služba v obou podobách",
+            "v zahraničí je výčet konzulárních činností příkladný, v ústředí taxativní"
+          ]
+        },
+        {
+          "id": "zv-20-k06",
+          "otazka": "Čím se zahraniční služba liší od běžné státní služby?",
+          "strana": 94,
+          "doklad": "upravuje zahraniční službu jako státní službu sui generis",
+          "aktualne": "Od 1. listopadu 2026 platí zákon č. 195/2026 Sb. Popis odchylek v textu vychází ze staré úpravy, porovnejte ho s aktuálním zněním zákona č. 150/2017 Sb.",
+          "overit": true,
+          "body": [
+            "jde o státní službu svého druhu (sui generis)",
+            "běžná služba: stabilita a předvídatelnost",
+            "zahraniční: rotace, flexibilita a adaptace",
+            "zvláštní instituty, např. překlenovací místo nebo vyslání k předání agendy"
+          ]
+        },
+        {
+          "id": "zv-20-k07",
+          "otazka": "Jaké kategorie pracovníků zákon zná?",
+          "strana": 95,
+          "doklad": "definuje diplomatického pracovníka",
+          "body": [
+            "diplomatický pracovník",
+            "administrativní pracovník",
+            "technický pracovník",
+            "konzulární úředník a honorární konzulární úředník",
+            "zvláštní zmocněnec pro mimořádný úkol"
+          ]
+        },
+        {
+          "id": "zv-20-k08",
+          "otazka": "Které zastupitelské úřady zákon rozlišuje?",
+          "strana": 95,
+          "doklad": "mezi zastupitelské úřady řadí",
+          "body": [
+            "velvyslanectví",
+            "stálé mise při mezinárodních organizacích",
+            "konzulární úřady",
+            "zvláštní mise, dočasné",
+            "styčné úřady nebo kanceláře pro entity, které nejsou státem"
+          ]
+        },
+        {
+          "id": "zv-20-k09",
+          "otazka": "Kdo zřizuje a ruší zastupitelské úřady?",
+          "strana": 95,
+          "doklad": "Zastupitelské úřady zřizuje a ruší svým rozhodnutím ministr",
+          "aktualne": "Funkce státního tajemníka vychází ze staré úpravy státní služby. Po změně k 1. listopadu 2026 si ověřte, kdo ji převzal.",
+          "overit": true,
+          "body": [
+            "ministr zahraničních věcí",
+            "po projednání se státním tajemníkem",
+            "o velvyslanectví, stálé misi a styčném úřadu předem informuje vládu"
+          ]
+        },
+        {
+          "id": "zv-20-k10",
+          "otazka": "Kdo pověřuje vedoucí zastupitelských úřadů?",
+          "strana": 95,
+          "doklad": "uvedené vedoucí pověřuje a odvolává na návrh vlády prezident",
+          "body": [
+            "velvyslance a vedoucí stálých misí prezident na návrh vlády",
+            "ostatní ministr zahraničních věcí",
+            "velvyslanec může zároveň zastupovat ČR u organizace",
+            "existuje nerezidentní a létající velvyslanec"
+          ]
+        },
+        {
+          "id": "zv-20-k11",
+          "otazka": "Jak se získávají diplomatické hodnosti?",
+          "strana": 96,
+          "doklad": "Základní podmínkou pro získání jakékoliv hodnosti",
+          "aktualne": "Podle textu hodnosti uděluje státní tajemník. Po změně zákona k 1. listopadu 2026 si příslušnost ověřte.",
+          "overit": true,
+          "body": [
+            "podmínkou je diplomatická příprava",
+            "rozhoduje délka služby a počet vyslání do zahraničí",
+            "přiznání: na návrh zaměstnance",
+            "propůjčení: povinně při vyslání nebo jmenování do vedoucí funkce",
+            "podrobnosti: vyhláška č. 189/2017 Sb."
+          ]
+        },
+        {
+          "id": "zv-20-k12",
+          "otazka": "Jak si odpovídají diplomatické a konzulární hodnosti?",
+          "strana": 96,
+          "doklad": "konzulární jednatel pro attaché",
+          "body": [
+            "konzulární jednatel: attaché",
+            "vicekonzul: III. a II. tajemník",
+            "konzul: I. tajemník a velvyslanecký rada",
+            "generální konzul: rada-vyslanec a velvyslanec"
+          ]
+        }
+      ],
+      "testove": [
+        {
+          "id": "zv-20-q01",
+          "otazka": "Od kdy je zákon o zahraniční službě účinný?",
+          "strana": 93,
+          "doklad": "tj. do 1. 7. 2017",
+          "odpovedi": [
+            "Od 1. července 2017",
+            "Od 1. ledna 2015",
+            "Od 1. ledna 2019"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-20-q02",
+          "otazka": "Kdo pověřuje velvyslance a na čí návrh?",
+          "strana": 95,
+          "doklad": "pověřuje a odvolává na návrh vlády prezident",
+          "odpovedi": [
+            "Vláda na návrh ministra zahraničních věcí",
+            "Prezident na návrh vlády",
+            "Ministr zahraničních věcí na návrh prezidenta"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-20-q03",
+          "otazka": "Co je nerezidentní velvyslanec?",
+          "strana": 95,
+          "doklad": "nerezidentního velvyslance (vykonává funkci z velvyslanectví",
+          "odpovedi": [
+            "Působí z velvyslanectví v jiném státě",
+            "Působí z ústředí ministerstva",
+            "Zastupuje velvyslance v jeho nepřítomnosti"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-20-q04",
+          "otazka": "Která konzulární hodnost odpovídá I. tajemníkovi?",
+          "strana": 96,
+          "doklad": "konzul pro I. tajemníka",
+          "odpovedi": [
+            "Vicekonzul",
+            "Konzul",
+            "Generální konzul"
+          ],
+          "spravna": 1
+        },
+        {
+          "id": "zv-20-q05",
+          "otazka": "Jaký charakter má zvláštní mise?",
+          "strana": 95,
+          "doklad": "mají pouze dočasný charakter",
+          "odpovedi": [
+            "Dočasný, k určitému úkolu",
+            "Trvalý, u mezinárodní organizace",
+            "Trvalý, u entity, která není státem"
+          ],
+          "spravna": 0
+        },
+        {
+          "id": "zv-20-q06",
+          "otazka": "Který zákon od 1. listopadu 2026 nahradil zákon o státní službě?",
+          "strana": 93,
+          "doklad": "zákon č. 234/2014 Sb., o státní službě",
+          "aktualne": "Učební text tuto změnu neobsahuje, protože je z prosince 2024.",
+          "overit": true,
+          "odpovedi": [
+            "Zákon č. 195/2026 Sb. o státních zaměstnancích",
+            "Zákon č. 150/2017 Sb. o zahraniční službě",
+            "Zákon č. 262/2006 Sb., zákoník práce"
+          ],
+          "spravna": 0
+        }
+      ],
+      "doplnujici": [
+        {
+          "id": "zv-20-d01",
+          "otazka": "Co vyjadřuje zásada nedělitelnosti zahraniční služby?",
+          "strana": 94,
+          "doklad": "koordinační úlohu MZV s cílem zajištění",
+          "body": [
+            "v zahraničí působí i CzechTrade, CzechTourism a CzechInvest",
+            "navenek má ČR vystupovat jednotně",
+            "koordinuje to MZV"
+          ]
+        },
+        {
+          "id": "zv-20-d02",
+          "otazka": "Proč zákon ukládá střídat službu v ústředí a v zahraničí?",
+          "strana": 94,
+          "doklad": "střídání výkonu služby v ústředí",
+          "body": [
+            "diplomat neztrácí kontakt s domácí politikou",
+            "zkušenosti ze zahraničí se vracejí do ústředí",
+            "podporuje to profesionální kariérní systém"
+          ]
+        },
+        {
+          "id": "zv-20-d03",
+          "otazka": "Jaký je rozdíl mezi přiznáním a propůjčením hodnosti?",
+          "strana": 96,
+          "doklad": "Zatímco k přiznání hodnosti dochází na návrh",
+          "body": [
+            "přiznání: na návrh zaměstnance po splnění podmínek",
+            "propůjčení: povinnost při vyslání nebo jmenování do vedoucí funkce",
+            "nepropůjčuje se hodnost, která už byla přiznána"
+          ]
+        }
+      ]
+    }
+  ]
+}
