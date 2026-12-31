@@ -2,14 +2,17 @@ package cz.uz.trener.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import cz.uz.trener.data.DruhUceni
 import cz.uz.trener.data.Repozitar
 import cz.uz.trener.data.Sezeni
 import cz.uz.trener.data.StavBanky
-import cz.uz.trener.domain.Kariera
 import cz.uz.trener.domain.POCET_V_TESTU
+import cz.uz.trener.domain.Postup
 import cz.uz.trener.domain.StavOtazky
 import cz.uz.trener.domain.VYCHOZI_DAVKA
+import cz.uz.trener.domain.den
 import cz.uz.trener.domain.stavyOtazek
+import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.delay
@@ -22,9 +25,10 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flowOn
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+
+enum class StavPosty { CEKA, ROZDELANA, HOTOVA }
 
 data class BeziciTest(val sezeniId: Long, val zbyvaMs: Long)
 
@@ -36,8 +40,12 @@ sealed interface StavUvodu {
     data class Pripraveno(
         val otazekVSade: Int,
         val pocty: Map<StavOtazky, Int>,
-        val kariera: Kariera,
-        val rozdelaneUceni: Long? = null,
+        val postup: Postup,
+        val posta: StavPosty = StavPosty.CEKA,
+        /** Nedokončená učení podle druhu, hodnota je ID sezení. */
+        val rozdelana: Map<DruhUceni, Long> = emptyMap(),
+        /** Vybírá hlášku sovy, mění se jen s novou událostí. */
+        val seminko: Long = 0,
         val bezici: BeziciTest? = null,
     ) : StavUvodu {
         val sKlicem: Int get() = pocty.values.sum()
@@ -60,18 +68,29 @@ class UvodViewModel(private val repozitar: Repozitar) : ViewModel() {
 
     private fun pripraveno(): Flow<StavUvodu> {
         // Odpočet tiká každou sekundu, statistiky se proto počítají zvlášť jen po změně historie.
-        val zaklad = repozitar.prubeh.map { prubeh ->
+        val zaklad = combine(repozitar.prubeh, repozitar.rozdelanaUceni) { prubeh, rozdelana ->
+            val ted = repozitar.hodiny()
+            val zona = ZoneId.systemDefault()
+            // Včerejší nedokončenou poštu nahradí dnešní.
+            val platna = rozdelana.filter {
+                it.druh != DruhUceni.POSTA || den(it.zacatek, zona) == den(ted, zona)
+            }
             StavUvodu.Pripraveno(
                 otazekVSade = prubeh.sada.otazky.size,
                 pocty = stavyOtazek(prubeh.stavUceni).values.groupingBy { it }.eachCount(),
-                kariera = prubeh.kariera(),
+                postup = prubeh.postup(ted),
+                posta = when {
+                    prubeh.postaHotova(ted) -> StavPosty.HOTOVA
+                    platna.any { it.druh == DruhUceni.POSTA } -> StavPosty.ROZDELANA
+                    else -> StavPosty.CEKA
+                },
+                rozdelana = platna.associate { it.druh to it.id },
+                seminko = den(ted, zona) + prubeh.testy.size + prubeh.posty.size,
             )
         }.flowOn(Dispatchers.Default)
-        return combine(
-            zaklad,
-            repozitar.rozdelaneUceni,
-            repozitar.rozdelanyTest.flatMapLatest(::odpocet),
-        ) { stav, rozdelane, bezici -> stav.copy(rozdelaneUceni = rozdelane?.id, bezici = bezici) }
+        return combine(zaklad, repozitar.rozdelanyTest.flatMapLatest(::odpocet)) { stav, bezici ->
+            stav.copy(bezici = bezici)
+        }
     }
 
     /** Test, kterému mezitím vypršel čas, se odevzdá i bez otevření jeho obrazovky. */
@@ -93,6 +112,16 @@ class UvodViewModel(private val repozitar: Repozitar) : ViewModel() {
 
     fun zacniUceni(hotovo: (Long) -> Unit) = zaloz(hotovo) {
         repozitar.zacniUceni(repozitar.stavUceni.first(), VYCHOZI_DAVKA)
+    }
+
+    fun zacniPostu(hotovo: (Long) -> Unit) = zaloz(hotovo) {
+        repozitar.zacniPostu(repozitar.stavUceni.first())
+    }
+
+    /** Jen resty, které dnes můžou dostat razítko. */
+    fun zacniResty(hotovo: (Long) -> Unit) = zaloz(hotovo) {
+        val resty = (stav.value as? StavUvodu.Pripraveno)?.postup?.resty?.naDnes.orEmpty()
+        repozitar.zacniUceni(resty.take(VYCHOZI_DAVKA).map { it.otazka.id }, DruhUceni.RESTY)
     }
 
     fun zacniTest(hotovo: (Long) -> Unit) = zaloz(hotovo) { repozitar.zacniTest() }

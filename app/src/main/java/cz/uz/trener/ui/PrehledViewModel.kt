@@ -3,9 +3,10 @@ package cz.uz.trener.ui
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import cz.uz.trener.data.Repozitar
-import cz.uz.trener.domain.Kariera
+import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.Odmena
 import cz.uz.trener.domain.Otazka
+import cz.uz.trener.domain.Postup
 import cz.uz.trener.domain.UspesnostOkruhu
 import cz.uz.trener.domain.jeSpravne
 import cz.uz.trener.domain.uspesnostOkruhu
@@ -32,8 +33,9 @@ class PrehledViewModel(repozitar: Repozitar) : ViewModel() {
     }.flowOn(Dispatchers.Default).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
 
-class OdznakyViewModel(repozitar: Repozitar) : ViewModel() {
-    val stav: StateFlow<Kariera?> = repozitar.prubeh.map { it.kariera() }
+/** Pro obrazovky Odznaky a Kancelář. */
+class PostupViewModel(repozitar: Repozitar) : ViewModel() {
+    val stav: StateFlow<Postup?> = repozitar.prubeh.map { it.postup(repozitar.hodiny()) }
         .flowOn(Dispatchers.Default)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }
@@ -45,6 +47,7 @@ data class StavVysledku(
     val okruhy: List<RadekOkruhu>,
     val chyby: List<ChybaVTestu>,
     val odmena: Odmena = Odmena(),
+    val kancelar: Kancelar = Kancelar(0),
 )
 
 class VysledekViewModel(private val sezeniId: Long, private val repozitar: Repozitar) : ViewModel() {
@@ -74,6 +77,7 @@ class VysledekViewModel(private val sezeniId: Long, private val repozitar: Repoz
                 .filter { !it.jeSpravne(sada.klic) }
                 .map { ChybaVTestu(podleId.getValue(it.otazkaId), it.zvolena) },
             odmena = prubeh.odmenaZaSezeni(sezeniId),
+            kancelar = prubeh.postup(repozitar.hodiny()).kancelar,
         )
     }
 

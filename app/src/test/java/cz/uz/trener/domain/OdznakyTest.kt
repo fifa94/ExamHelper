@@ -88,10 +88,13 @@ class OdznakyTest {
 
     @Test
     fun `nove odznaky jsou jen ty, ktere pribyly`() {
-        val o = odmena(kariera(testy = testy(22)), kariera(testy = testy(22, 23)))
+        fun postup(k: Kariera, znamek: Int = 0) = Postup(k, Resty(emptyList(), 0), Kancelar(znamek))
+        val o = odmena(postup(kariera(testy = testy(22)), 1), postup(kariera(testy = testy(22, 23)), 3))
+        assertEquals(2, o.znamek)
+        assertEquals(listOf(Predmet.LAMPA), o.predmety)
         assertEquals(setOf("slozeno-1", "napravila"), o.odznaky.map { it.id }.toSet())
         assertNull(o.povyseni)
-        assertEquals("Referentka", odmena(kariera(), kariera(testy = testy(5))).povyseni?.nazev)
+        assertEquals("Referentka", odmena(postup(kariera()), postup(kariera(testy = testy(5)))).povyseni?.nazev)
     }
 
     @Test
@@ -100,7 +103,8 @@ class OdznakyTest {
         val sada = (1..40).map { otazka("o$it", okruh = it % 4 + 1) }
         val historie = sada.flatMapIndexed { i, o -> listOf(odpoved(o.id, 0, cas = (i % 14) * den)) }
         val k = kariera(StavUceni(sada, historie), testy(22, *IntArray(29) { 30 }), ctyri, ZoneId.of("UTC"))
-        assertEquals(k.odznaky.size, k.ziskanych)
+        // Zbývají jen čtyři odznaky za poštu a resty.
+        assertEquals(k.odznaky.size - 4, k.ziskanych)
         assertNull(k.dalsiHodnost)
     }
 }

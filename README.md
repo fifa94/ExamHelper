@@ -20,6 +20,10 @@ Testy ukládají snímky obrazovek do `app/build/snimky`.
 Aplikace bere otázky z `Questions/questions.json`. Otázka s `"spravna": null` se do učení ani do testu nezařadí.
 Pro ostrý test jich musí mít klíč aspoň 30.
 
+## Hlášky sovy
+
+Texty jsou v `app/src/main/assets/hlasky.json` a dají se tam volně dopisovat. Skupiny: `uvod`, `posta`, `resty`, `radost`, `povzbuzeni`.
+
 ## Podpisový klíč
 
 **Vyřeš před první instalací do telefonu ségry.** Aktualizace musí mít stejný podpis jako nainstalovaná verze,

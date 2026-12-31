@@ -1,6 +1,5 @@
 package cz.uz.trener.domain
 
-import java.time.Instant
 import java.time.ZoneId
 
 data class UspesnostOkruhu(val okruh: Int, val spravne: Int, val celkem: Int)
@@ -18,8 +17,7 @@ fun uspesnostOkruhu(stav: StavUceni, zona: ZoneId): List<UspesnostOkruhu> {
         .filter { it.otazkaId in otazky }
         .sortedBy { it.cas }
         .filter {
-            val den = Instant.ofEpochMilli(it.cas).atZone(zona).toLocalDate().toEpochDay()
-            val prvni = videneDnes.add(it.otazkaId to den)
+            val prvni = videneDnes.add(it.otazkaId to den(it.cas, zona))
             prvni || it.rezim == Rezim.TEST
         }
         .groupBy { otazky.getValue(it.otazkaId).okruh }

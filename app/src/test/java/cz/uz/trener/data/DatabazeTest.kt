@@ -1,14 +1,20 @@
 package cz.uz.trener.data
 
 import android.content.pm.PackageManager
+import android.database.sqlite.SQLiteDatabase
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Aplikace
 import cz.uz.trener.Prostredi
 import cz.uz.trener.domain.Jistota
 import cz.uz.trener.domain.Rezim
+import java.io.File
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -41,6 +47,35 @@ class DatabazeTest {
         )
         val navrhId = p.db.navrhy().vloz(navrh)
         assertEquals(listOf(navrh.copy(id = navrhId)), p.db.navrhy().vsechny().first())
+    }
+
+    /** Databáze první nahrané verze se musí otevřít i v nové a nic neztratit. */
+    @Test
+    fun `migrace z verze 1 zachova pokrok`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Aplikace>()
+        val soubor = context.getDatabasePath("migrace.db").apply { parentFile?.mkdirs() }
+        val schema = Json.parseToJsonElement(
+            File("schemas/cz.uz.trener.data.Databaze/1.json").readText(),
+        ).jsonObject.getValue("database").jsonObject
+        SQLiteDatabase.openOrCreateDatabase(soubor, null).use { db ->
+            schema.getValue("entities").jsonArray.map { it.jsonObject }.forEach { tabulka ->
+                val nazev = tabulka.getValue("tableName").jsonPrimitive.content
+                val prikazy = listOf(tabulka) + tabulka["indices"]?.jsonArray.orEmpty().map { it.jsonObject }
+                prikazy.forEach {
+                    db.execSQL(it.getValue("createSql").jsonPrimitive.content.replace("\${TABLE_NAME}", nazev))
+                }
+            }
+            schema.getValue("setupQueries").jsonArray.forEach { db.execSQL(it.jsonPrimitive.content) }
+            db.execSQL("INSERT INTO sezeni (id, rezim, zacatek, konec, otazky, pozice, oznacene) VALUES (7, 'UCENI', 1, 2, '[\"a\"]', 0, '[]')")
+            db.execSQL("INSERT INTO odpoved (otazkaId, zvolena, cas, trvaniMs, jistota, rezim, sezeniId) VALUES ('a', 1, 2, 3, 'VIM', 'UCENI', 7)")
+            db.version = 1
+        }
+        val nova = Databaze.otevri(context, "migrace.db")
+        val sezeni = checkNotNull(nova.sezeni().podleId(7))
+        assertEquals(listOf("a"), sezeni.otazky)
+        assertEquals(DruhUceni.BEZNE, sezeni.druh)
+        assertEquals(1, nova.odpovedi().historie().first().single().zvolena)
+        nova.close()
     }
 
     @Test

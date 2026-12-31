@@ -121,21 +121,48 @@ private fun Razitko(ziskany: Boolean) {
     }
 }
 
-/** Povýšení a nové odznaky po testu nebo učení. */
+/** Všechno, co přineslo jedno učení nebo test: resty, povýšení, známky, vybavení a odznaky. */
 @Composable
 fun NovaOdmena(odmena: Odmena, prave: Boolean) {
-    if (odmena.odznaky.isEmpty()) return
+    if (odmena.prazdna) return
+    if (odmena.vyrizenychRestu > 0) {
+        Karta {
+            Text(
+                "Vyřízeno: ${sklonuj(odmena.vyrizenychRestu, "rest", "resty", "restů")}",
+                Modifier.semantics { heading() },
+                style = Pisma.h3,
+                color = barvy.ink,
+            )
+            Skartovacka(odmena.vyrizenychRestu, prave)
+        }
+    }
+    if (odmena == Odmena(vyrizenychRestu = odmena.vyrizenychRestu)) return
     Karta(barva = barvy.soft) {
         odmena.povyseni?.let {
             Text("Povýšení!", Modifier.semantics { heading() }, style = Pisma.h2, color = barvy.red)
             Text("Tvoje nová hodnost: ${it.nazev}", style = Pisma.teloSilne, color = barvy.ink)
         }
-        Text(
-            if (odmena.odznaky.size == 1) "Nový odznak" else "Nové odznaky",
-            Modifier.semantics { heading() },
-            style = Pisma.h3,
-            color = barvy.ink,
-        )
+        if (odmena.znamek > 0) {
+            Text("+${znamek(odmena.znamek)} do kanceláře", style = Pisma.teloSilne, color = barvy.ink)
+        }
+        odmena.predmety.forEach {
+            Text("Nové v kanceláři: ${it.nazev.lowercase()}", style = Pisma.teloSilne, color = barvy.ink)
+        }
+        if (odmena.razitek > 0) {
+            Text(
+                "Na resty přibylo ${sklonuj(odmena.razitek, "razítko", "razítka", "razítek")}.",
+                style = Pisma.telo,
+                color = barvy.ink,
+            )
+        }
+        if (odmena.odznaky.isNotEmpty()) {
+            Text(
+                if (odmena.odznaky.size == 1) "Nový odznak" else "Nové odznaky",
+                Modifier.semantics { heading() },
+                style = Pisma.h3,
+                color = barvy.ink,
+            )
+        }
         odmena.odznaky.forEachIndexed { i, odznak ->
             Row(
                 horizontalArrangement = Arrangement.spacedBy(14.dp),

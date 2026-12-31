@@ -1,10 +1,14 @@
 package cz.uz.trener.ui
 
 import android.graphics.Bitmap
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -14,19 +18,26 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isDialog
 import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.hasScrollAction
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Prostredi
+import cz.uz.trener.data.DruhUceni
+import cz.uz.trener.domain.Hlasky
+import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.LIMIT_TESTU_MS
+import cz.uz.trener.domain.Odmena
+import cz.uz.trener.domain.Predmet
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Rezim
 import java.io.File
@@ -43,6 +54,8 @@ import org.robolectric.annotation.Config
 class PruchodTest {
     @get:Rule
     val compose = createComposeRule()
+
+    private val hlasky = Hlasky.nacti(File("src/main/assets/hlasky.json").readText())
 
     private fun snimek(nazev: String) {
         compose.waitForIdle()
@@ -72,10 +85,17 @@ class PruchodTest {
     private fun ucSeATestuj(tmavy: Boolean, predpona: String) {
         val p = Prostredi()
         listOf(14, 18, 17, 22, 24, 21, 26).forEach { pridejTest(p, it) }
-        compose.setContent { TemaTrener(tmavy) { Navigace(p.repozitar) } }
+        compose.setContent { TemaTrener(tmavy) { Navigace(p.repozitar, hlasky = hlasky) } }
 
         cekejNa("Tvoje hodnost")
         snimek("$predpona-uvod")
+        compose.onNodeWithText("Resty").performScrollTo()
+        snimek("$predpona-uvod-resty")
+        compose.onNode(hasContentDescription("Otevřít kancelář", substring = true)).performScrollTo().performClick()
+        cekejNa("Pojmenovat sovu")
+        snimek("$predpona-kancelar")
+        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
+        cekejNa("Tvoje hodnost")
 
         klepni("Učit se")
         cekejNa("Učení, 1 z")
@@ -91,7 +111,7 @@ class PruchodTest {
         snimek("$predpona-uceni-chyba")
 
         compose.onNodeWithText("Učení, 1 z", substring = true).assertExists()
-        compose.onNode(androidx.compose.ui.test.hasContentDescription("Zpět na úvod")).performClick()
+        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
         cekejNa("Pokračovat v učení")
 
         klepni("Ostrý test")
@@ -114,13 +134,13 @@ class PruchodTest {
         snimek("$predpona-vysledek")
         compose.onNode(hasScrollAction()).performScrollToNode(hasText("Bez odpovědi"))
         snimek("$predpona-vysledek-chyby")
-        compose.onNode(androidx.compose.ui.test.hasContentDescription("Zpět na úvod")).performClick()
+        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
 
         cekejNa("Odznaky (")
         compose.onNodeWithText("Výsledky testů a okruhů").performScrollTo().performClick()
         cekejNa("Body v posledních testech")
         snimek("$predpona-prehled")
-        compose.onNode(androidx.compose.ui.test.hasContentDescription("Zpět na úvod")).performClick()
+        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
         cekejNa("Odznaky (")
         compose.onNodeWithText("Odznaky (", substring = true).performScrollTo().performClick()
         cekejNa("Získané")
@@ -154,8 +174,11 @@ class PruchodTest {
         fun ukaz(nazev: String, posun: Long, novy: @Composable () -> Unit) {
             compose.runOnIdle { obsah = novy }
             compose.mainClock.advanceTimeByFrame()
+            compose.waitForIdle()
+            compose.mainClock.advanceTimeByFrame()
             compose.mainClock.advanceTimeBy(posun)
             compose.waitForIdle()
+            compose.onRoot().captureToImage() // první snímek po výměně obsahu bývá ještě starý
             val soubor = File("build/snimky/$nazev.png").apply { parentFile?.mkdirs() }
             val obraz = compose.onAllNodes(isRoot())[0].captureToImage().asAndroidBitmap()
             soubor.outputStream().use { obraz.compress(Bitmap.CompressFormat.PNG, 100, it) }
@@ -171,20 +194,39 @@ class PruchodTest {
         stav = dotaz.copy(cislo = 6, vyhodnoceno = true, serie = 5)
         ukaz("oslava-2-serie", 500, uceni)
 
-        val vysledek = StavVysledku(test, emptyList(), emptyList(), prubeh.odmenaZaSezeni(test.sezeniId))
+        val vysledek = StavVysledku(test, emptyList(), emptyList(), prubeh.odmenaZaSezeni(test.sezeniId), Kancelar(4))
         val slozeno: @Composable () -> Unit = { VysledekObrazovka(vysledek, prave = true, {}, {}) }
         ukaz("oslava-3-ohnostroj", 1_000, slozeno)
         ukaz("oslava-4-ohnostroj", 900, slozeno)
         // Dotyk oslavu ukončí.
         compose.onAllNodes(isRoot())[0].performTouchInput { click(topCenter) }
         ukaz("oslava-5-po-klepnuti", 100, slozeno)
+
+        val vyrizeno = StavObrazovkyUceni.Souhrn(
+            napoprve = 4, celkem = 5, chyby = emptyList(), prave = true,
+            odmena = Odmena(vyrizenychRestu = 2, znamek = 2, predmety = listOf(Predmet.LAMPA)),
+            druh = DruhUceni.RESTY, kancelar = Kancelar(4),
+        )
+        val resty: @Composable () -> Unit = {
+            CompositionLocalProvider(LokalniHlasky provides hlasky) { UceniObrazovka(vyrizeno, {}, {}, {}, {}, {}) }
+        }
+        ukaz("oslava-6-skartovacka", 800, resty)
+        listOf(Nalada.KLID to 0, Nalada.RADOST to 40, Nalada.POVZBUZENI to 10).forEach { (nalada, znamek) ->
+            ukaz("sova-$nalada", 300) {
+                key(nalada) {
+                    Column(Modifier.fillMaxSize().background(barvy.top)) {
+                        SovaVKancelari(Kancelar(znamek).predmety, nalada, "Sova $nalada")
+                    }
+                }
+            }
+        }
         p.zavri()
     }
 
     @Test
     fun `bez klice nejde zacit a uvod rekne proc`() {
         val p = Prostredi(json = { File("../Questions/questions.json").readText().replace(Regex("\"spravna\": \\d"), "\"spravna\": null") })
-        compose.setContent { TemaTrener(false) { Navigace(p.repozitar) } }
+        compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky) } }
         cekejNa("Klíč není úplný")
         compose.onNodeWithText("Učit se").assertIsNotEnabled()
         compose.onNodeWithText("Ostrý test").assertIsNotEnabled()
@@ -195,7 +237,7 @@ class PruchodTest {
     @Test
     fun `test po limitu prejde na vysledek sam`() {
         val p = Prostredi()
-        compose.setContent { TemaTrener(false) { Navigace(p.repozitar) } }
+        compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky) } }
         cekejNa("Tvoje hodnost")
         klepni("Ostrý test")
         cekejNa("Otázka 1 z 30")

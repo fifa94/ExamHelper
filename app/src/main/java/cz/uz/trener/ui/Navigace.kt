@@ -14,7 +14,10 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
+import cz.uz.trener.data.Predvolby
 import cz.uz.trener.data.Repozitar
+import cz.uz.trener.domain.Hlasky
+import cz.uz.trener.domain.Zvuk
 import kotlinx.serialization.Serializable
 
 // Cíle nesmí být private, navigace si jejich serializátor hledá reflexí.
@@ -36,6 +39,9 @@ internal object Prehled
 @Serializable
 internal object Odznaky
 
+@Serializable
+internal object CilKancelar
+
 @Composable
 private inline fun <reified VM : ViewModel> model(crossinline vytvor: () -> VM): VM =
     viewModel(factory = viewModelFactory { initializer { vytvor() } })
@@ -47,11 +53,23 @@ private fun NavHostController.zUvoduNa(cil: Any) = navigate(cil) {
 }
 
 @Composable
-fun Navigace(repozitar: Repozitar, efekty: Boolean = true, onEfekty: (Boolean) -> Unit = {}) =
-    CompositionLocalProvider(LokalniEfekty provides efekty) { Cile(repozitar, onEfekty) }
+fun Navigace(
+    repozitar: Repozitar,
+    predvolby: Predvolby = Predvolby(),
+    onPredvolby: (Predvolby) -> Unit = {},
+    hlasky: Hlasky = Hlasky(),
+    zvuk: (Zvuk, Float) -> Unit = { _, _ -> },
+) {
+    val prehraj: (Zvuk, Float) -> Unit = if (predvolby.zvuky) zvuk else ({ _, _ -> })
+    CompositionLocalProvider(
+        LokalniEfekty provides predvolby.efekty,
+        LokalniZvuk provides prehraj,
+        LokalniHlasky provides hlasky,
+    ) { Cile(repozitar, predvolby, onPredvolby) }
+}
 
 @Composable
-private fun Cile(repozitar: Repozitar, onEfekty: (Boolean) -> Unit) {
+private fun Cile(repozitar: Repozitar, predvolby: Predvolby, onPredvolby: (Predvolby) -> Unit) {
     val nav = rememberNavController()
     val naUvod: () -> Unit = { nav.popBackStack<Uvod>(inclusive = false) }
 
@@ -59,15 +77,22 @@ private fun Cile(repozitar: Repozitar, onEfekty: (Boolean) -> Unit) {
         composable<Uvod> {
             val vm = model { UvodViewModel(repozitar) }
             val stav by vm.stav.collectAsStateWithLifecycle()
+            val naUceni: (Long) -> Unit = { nav.zUvoduNa(Uceni(it)) }
             UvodObrazovka(
                 stav = stav,
-                onUceni = { vm.zacniUceni { nav.zUvoduNa(Uceni(it)) } },
-                onTest = { vm.zacniTest { nav.zUvoduNa(OstryTest(it)) } },
-                onPokracujUceni = { nav.zUvoduNa(Uceni(it)) },
-                onPokracujTest = { nav.zUvoduNa(OstryTest(it)) },
-                onPrehled = { nav.zUvoduNa(Prehled) },
-                onOdznaky = { nav.zUvoduNa(Odznaky) },
-                onEfekty = onEfekty,
+                predvolby = predvolby,
+                akce = AkceUvodu(
+                    uceni = { vm.zacniUceni(naUceni) },
+                    posta = { vm.zacniPostu(naUceni) },
+                    resty = { vm.zacniResty(naUceni) },
+                    test = { vm.zacniTest { nav.zUvoduNa(OstryTest(it)) } },
+                    pokracujUceni = naUceni,
+                    pokracujTest = { nav.zUvoduNa(OstryTest(it)) },
+                    prehled = { nav.zUvoduNa(Prehled) },
+                    odznaky = { nav.zUvoduNa(Odznaky) },
+                    kancelar = { nav.zUvoduNa(CilKancelar) },
+                    predvolby = onPredvolby,
+                ),
             )
         }
         composable<Uceni> { zaznam ->
@@ -110,9 +135,19 @@ private fun Cile(repozitar: Repozitar, onEfekty: (Boolean) -> Unit) {
             )
         }
         composable<Odznaky> {
-            val vm = model { OdznakyViewModel(repozitar) }
+            val vm = model { PostupViewModel(repozitar) }
             val stav by vm.stav.collectAsStateWithLifecycle()
-            OdznakyObrazovka(stav, naUvod)
+            OdznakyObrazovka(stav?.kariera, naUvod)
+        }
+        composable<CilKancelar> {
+            val vm = model { PostupViewModel(repozitar) }
+            val stav by vm.stav.collectAsStateWithLifecycle()
+            KancelarObrazovka(
+                kancelar = stav?.kancelar,
+                jmeno = predvolby.jmenoSovy,
+                onJmeno = { onPredvolby(predvolby.copy(jmenoSovy = it)) },
+                onZpet = naUvod,
+            )
         }
         composable<Prehled> {
             val vm = model { PrehledViewModel(repozitar) }

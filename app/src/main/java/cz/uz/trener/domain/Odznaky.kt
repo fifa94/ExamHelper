@@ -1,6 +1,5 @@
 package cz.uz.trener.domain
 
-import java.time.Instant
 import java.time.ZoneId
 
 /** Dokončený ostrý test, výsledek je spočítaný z aktuálního klíče. */
@@ -46,7 +45,14 @@ data class Kariera(val odznaky: List<Odznak>) {
  * nepovedený test ani vynechaný den žádný nevezme.
  * Většina je za ostré testy a za otázky, které opravdu umí, ne za počet klepnutí.
  */
-fun kariera(stav: StavUceni, testy: List<DokoncenyTest>, okruhy: List<Okruh>, zona: ZoneId): Kariera {
+fun kariera(
+    stav: StavUceni,
+    testy: List<DokoncenyTest>,
+    okruhy: List<Okruh>,
+    zona: ZoneId,
+    post: Int = 0,
+    vyrizenychRestu: Int = 0,
+): Kariera {
     val stavy = stavyOtazek(stav)
     val pouzitelne = stav.otazky.filter { it.id in stavy }
     val serazene = testy.sortedBy { it.zacatek }.map { it.vysledek }
@@ -55,7 +61,7 @@ fun kariera(stav: StavUceni, testy: List<DokoncenyTest>, okruhy: List<Okruh>, zo
     val videnych = stavy.values.count { it != StavOtazky.NEVIDENA }
     val dny = nejdelsiRada(
         stav.historie.filter { it.zvolena != null }
-            .map { Instant.ofEpochMilli(it.cas).atZone(zona).toLocalDate().toEpochDay() }
+            .map { den(it.cas, zona) }
             .toSet(),
     )
 
@@ -63,7 +69,7 @@ fun kariera(stav: StavUceni, testy: List<DokoncenyTest>, okruhy: List<Okruh>, zo
         fun pridej(id: String, nazev: String, popis: String, hotovo: Int, cil: Int) =
             add(Odznak(id, nazev, popis, hotovo.coerceAtMost(cil), cil))
 
-        pridej("test-1", "První razítko", "Dokonči první ostrý test, na výsledku nezáleží.", serazene.size, 1)
+        pridej("test-1", "První razítko", "Odevzdej ostrý test aspoň s $ODPOVEDI_NA_ODMENU odpověďmi, na výsledku nezáleží.", serazene.size, 1)
         pridej("test-5", "Pět spisů", "Dokonči 5 ostrých testů.", serazene.size, 5)
         pridej("test-15", "Plný šanon", "Dokonči 15 ostrých testů.", serazene.size, 15)
         pridej("test-30", "Celý archiv", "Dokonči 30 ostrých testů.", serazene.size, 30)
@@ -77,6 +83,11 @@ fun kariera(stav: StavUceni, testy: List<DokoncenyTest>, okruhy: List<Okruh>, zo
         pridej("dny-3", "Tři dny v kuse", "Uč se 3 dny po sobě.", dny, 3)
         pridej("dny-7", "Celý týden", "Uč se 7 dní po sobě.", dny, 7)
         pridej("dny-14", "Dva týdny v kuse", "Uč se 14 dní po sobě.", dny, 14)
+
+        pridej("posta-7", "Spolehlivá podatelna", "Vyřiď 7 ranních pošt.", post, 7)
+        pridej("posta-30", "Poštmistrová", "Vyřiď 30 ranních pošt.", post, 30)
+        pridej("rest-1", "První spis z krku", "Vyřiď první rest.", vyrizenychRestu, 1)
+        pridej("rest-10", "Čistý stůl", "Vyřiď 10 restů.", vyrizenychRestu, 10)
 
         if (pouzitelne.isNotEmpty()) {
             pridej("videla-vse", "Přečteno", "Odpověz aspoň jednou na každou otázku.", videnych, pouzitelne.size)
@@ -97,17 +108,6 @@ fun kariera(stav: StavUceni, testy: List<DokoncenyTest>, okruhy: List<Okruh>, zo
         }
     }
     return Kariera(odznaky)
-}
-
-/** Co přibylo za jedno sezení. [povyseni] je nová hodnost, null = zůstala stejná. */
-data class Odmena(val odznaky: List<Odznak> = emptyList(), val povyseni: Hodnost? = null)
-
-fun odmena(pred: Kariera, po: Kariera): Odmena {
-    val drive = pred.odznaky.filter { it.ziskany }.map { it.id }.toSet()
-    return Odmena(
-        odznaky = po.odznaky.filter { it.ziskany && it.id !in drive },
-        povyseni = po.hodnost.takeIf { it.odOdznaku > pred.hodnost.odOdznaku },
-    )
 }
 
 /** Kolik z [otazky] uměla najednou ve své nejlepší chvíli. */

@@ -25,8 +25,11 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import cz.uz.trener.R
+import cz.uz.trener.data.DruhUceni
+import cz.uz.trener.domain.HRANICE_SLOZENI
 import cz.uz.trener.domain.Jistota
 import cz.uz.trener.domain.Otazka
+import cz.uz.trener.domain.POCET_V_TESTU
 
 @Composable
 fun UceniObrazovka(
@@ -39,7 +42,11 @@ fun UceniObrazovka(
 ) {
     Column(Modifier.fillMaxSize().background(barvy.bg)) {
         HorniLista(
-            nazev = if (stav is StavObrazovkyUceni.Dotaz) "Učení, ${stav.cislo} z ${stav.celkem}" else "Učení",
+            nazev = when (stav) {
+                is StavObrazovkyUceni.Dotaz -> "${nazev(stav.druh)}, ${stav.cislo} z ${stav.celkem}"
+                is StavObrazovkyUceni.Souhrn -> nazev(stav.druh)
+                StavObrazovkyUceni.Nacita -> ""
+            },
             onZpet = onZpet,
         )
         when (stav) {
@@ -54,6 +61,12 @@ fun UceniObrazovka(
             }
         }
     }
+}
+
+private fun nazev(druh: DruhUceni) = when (druh) {
+    DruhUceni.BEZNE -> "Učení"
+    DruhUceni.POSTA -> "Ranní pošta"
+    DruhUceni.RESTY -> "Resty"
 }
 
 @Composable
@@ -81,7 +94,7 @@ private fun Dotaz(
                             moznost == stav.vybrana -> StavMoznosti.CHYBNA
                             else -> StavMoznosti.NEAKTIVNI
                         }
-                        OdezvaMoznosti(stavMoznosti, slavit = stav.spravne) {
+                        OdezvaMoznosti(stavMoznosti, slavit = stav.spravne, serie = stav.serie) {
                             Moznost(
                                 text = stav.otazka.odpovedi[moznost],
                                 stav = stavMoznosti,
@@ -167,27 +180,43 @@ fun SpodniLista(obsah: @Composable () -> Unit) {
 
 @Composable
 private fun Souhrn(stav: StavObrazovkyUceni.Souhrn, onProcvicChyby: () -> Unit, onZpet: () -> Unit) {
-    Column(
-        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp),
-    ) {
-        Karta {
-            Text("Hotovo", Modifier.semantics { heading() }, style = Pisma.h2, color = barvy.ink)
-            NaskakujiciSkore(stav.napoprve, stav.celkem, stav.prave)
-            Text(
-                if (stav.chyby.isEmpty()) "Napoprvé správně, bez jediné chyby." else "Napoprvé správně.",
-                style = Pisma.telo,
-                color = barvy.ink,
+    Column(Modifier.fillMaxSize()) {
+        Column(
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Karta {
+                Text(
+                    if (stav.druh == DruhUceni.POSTA) "Pošta vyřízená" else "Hotovo",
+                    Modifier.semantics { heading() },
+                    style = Pisma.h2,
+                    color = barvy.ink,
+                )
+                NaskakujiciSkore(stav.napoprve, stav.celkem, stav.prave)
+                Text(
+                    if (stav.chyby.isEmpty()) "Napoprvé správně, bez jediné chyby." else "Napoprvé správně.",
+                    style = Pisma.telo,
+                    color = barvy.ink,
+                )
+            }
+            NovaOdmena(stav.odmena, stav.prave)
+            // Slabší výsledek sova povzbudí, hranice je stejná jako u zkoušky.
+            val dobre = stav.napoprve * POCET_V_TESTU >= stav.celkem * HRANICE_SLOZENI
+            SovaRekla(
+                stav.kancelar,
+                if (dobre) Nalada.RADOST else Nalada.POVZBUZENI,
+                seminko = stav.kancelar.znamek + stav.napoprve.toLong(),
             )
+            if (stav.chyby.isNotEmpty()) {
+                Text("Co nešlo", Modifier.semantics { heading() }, style = Pisma.h2, color = barvy.ink)
+                stav.chyby.forEach { SpravnaOdpoved(it) }
+            }
         }
-        NovaOdmena(stav.odmena, stav.prave)
-        if (stav.chyby.isNotEmpty()) {
-            Tlacitko("Procvičit chyby (${stav.chyby.size})", onProcvicChyby, Modifier.fillMaxWidth())
-        }
-        Tlacitko("Zpět na úvod", onZpet, Modifier.fillMaxWidth(), Druh.VEDLEJSI)
-        if (stav.chyby.isNotEmpty()) {
-            Text("Co nešlo", Modifier.semantics { heading() }, style = Pisma.h2, color = barvy.ink)
-            stav.chyby.forEach { SpravnaOdpoved(it) }
+        SpodniLista {
+            if (stav.chyby.isNotEmpty()) {
+                Tlacitko("Procvičit chyby (${stav.chyby.size})", onProcvicChyby, Modifier.fillMaxWidth())
+            }
+            Tlacitko("Zpět na úvod", onZpet, Modifier.fillMaxWidth(), Druh.VEDLEJSI)
         }
     }
 }

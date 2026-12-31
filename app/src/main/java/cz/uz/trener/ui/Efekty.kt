@@ -44,6 +44,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
+import cz.uz.trener.domain.Zvuk
+import cz.uz.trener.domain.vyskaZaSerii
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.roundToInt
@@ -55,6 +57,9 @@ import kotlin.random.Random
  * takže se nic nenakreslí. Vypínač v aplikaci je [LokalniEfekty].
  */
 val LokalniEfekty = staticCompositionLocalOf { true }
+
+/** Přehraje zvuk v dané výšce. Vypínač zvuků řeší ten, kdo funkci dodá. */
+val LokalniZvuk = staticCompositionLocalOf<(Zvuk, Float) -> Unit> { { _, _ -> } }
 
 private val BarvyJisker =
     listOf(Color(0xFFF2A93B), Color(0xFFC2301C), Color(0xFF0B8F70), Color(0xFFFF8F78), Color(0xFF2E9AA3))
@@ -134,7 +139,14 @@ private fun DrawScope.nakresliJiskry(
 @Composable
 fun Ohnostroj(spustit: Boolean, pocetRaket: Int, modifier: Modifier = Modifier, obsah: @Composable () -> Unit) {
     var hotovo by rememberSaveable { mutableStateOf(false) }
+    var zahrano by rememberSaveable { mutableStateOf(false) }
     val bezi = spustit && !hotovo && LokalniEfekty.current
+    val prehraj = LokalniZvuk.current
+    LaunchedEffect(spustit) {
+        // Fanfára zazní i s vypnutým ohňostrojem.
+        if (spustit && !zahrano) prehraj(Zvuk.FANFARA, 1f)
+        if (spustit) zahrano = true
+    }
     Box(
         modifier.pointerInput(bezi) {
             if (bezi) {
@@ -148,6 +160,7 @@ fun Ohnostroj(spustit: Boolean, pocetRaket: Int, modifier: Modifier = Modifier, 
         obsah()
         if (bezi) {
             val haptika = LocalHapticFeedback.current
+            val zvuk = LokalniZvuk.current
             val rakety = remember { rakety(pocetRaket, Random.Default) }
             val delka = rakety.last().vybuch + HORENI
             val cas = remember { Animatable(0f) }
@@ -157,7 +170,11 @@ fun Ohnostroj(spustit: Boolean, pocetRaket: Int, modifier: Modifier = Modifier, 
             }
             LaunchedEffect(Unit) {
                 snapshotFlow { rakety.count { cas.value >= it.vybuch } }.collect {
-                    if (it > 0) haptika.performHapticFeedback(HapticFeedbackType.Confirm)
+                    if (it > 0) {
+                        haptika.performHapticFeedback(HapticFeedbackType.Confirm)
+                        // Každá raketa práskne trochu jinak.
+                        zvuk(Zvuk.VYBUCH, 0.8f + 0.1f * (it * 3 % 5))
+                    }
                 }
             }
             Canvas(Modifier.matchParentSize()) {
@@ -187,7 +204,8 @@ fun Ohnostroj(spustit: Boolean, pocetRaket: Int, modifier: Modifier = Modifier, 
 
 /** Zapružení a jiskry u správné možnosti, zatřesení u chybné. */
 @Composable
-fun OdezvaMoznosti(stav: StavMoznosti, slavit: Boolean, obsah: @Composable () -> Unit) {
+fun OdezvaMoznosti(stav: StavMoznosti, slavit: Boolean, serie: Int, obsah: @Composable () -> Unit) {
+    val zvuk = LokalniZvuk.current
     val efekty = LokalniEfekty.current
     val haptika = LocalHapticFeedback.current
     val zvetseni = remember { Animatable(1f) }
@@ -196,6 +214,8 @@ fun OdezvaMoznosti(stav: StavMoznosti, slavit: Boolean, obsah: @Composable () ->
     val jiskry = remember { jiskry(26, Random.Default) }
 
     LaunchedEffect(stav) {
+        if (stav == StavMoznosti.SPRAVNA && slavit) zvuk(Zvuk.CINKNUTI, vyskaZaSerii(serie))
+        if (stav == StavMoznosti.CHYBNA) zvuk(Zvuk.CHYBA, 1f)
         if (!efekty) return@LaunchedEffect
         if (stav == StavMoznosti.SPRAVNA && slavit) {
             haptika.performHapticFeedback(HapticFeedbackType.Confirm)
@@ -273,12 +293,14 @@ fun PochvalaZaSerii(serie: Int, modifier: Modifier = Modifier) {
 fun Dopad(spustit: Boolean, zpozdeniMs: Int = 0, obsah: @Composable () -> Unit) {
     val efekty = LokalniEfekty.current
     var dopadlo by rememberSaveable { mutableStateOf(!spustit) }
+    val zvuk = LokalniZvuk.current
     val prubeh = remember { Animatable(if (dopadlo || !efekty) 1f else 0f) }
     val haptika = LocalHapticFeedback.current
     LaunchedEffect(Unit) {
         if (prubeh.value < 1f) {
             prubeh.animateTo(1f, tween(260, delayMillis = zpozdeniMs, easing = FastOutSlowInEasing))
             haptika.performHapticFeedback(HapticFeedbackType.LongPress)
+            zvuk(Zvuk.RAZITKO, 1f)
         }
         dopadlo = true
     }

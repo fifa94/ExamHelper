@@ -1,6 +1,8 @@
 package cz.uz.trener.data
 
 import android.content.Context
+import androidx.room.AutoMigration
+import androidx.room.ColumnInfo
 import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Entity
@@ -43,6 +45,9 @@ fun Odpoved.doRadku() = OdpovedRadek(
     sezeniId = sezeniId,
 )
 
+/** Odkud učení vzniklo. U ostrého testu nemá význam. */
+enum class DruhUceni { BEZNE, POSTA, RESTY }
+
 @Entity(tableName = "sezeni")
 data class Sezeni(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -61,6 +66,7 @@ data class Sezeni(
     val spravne: Int? = null,
     val celkem: Int? = null,
     val slozeno: Boolean? = null,
+    @ColumnInfo(defaultValue = "BEZNE") val druh: DruhUceni = DruhUceni.BEZNE,
 )
 
 enum class StavNavrhu { NESCHVALENY, EXPORTOVANY }
@@ -120,8 +126,14 @@ interface SezeniDao {
     @Query("SELECT * FROM sezeni WHERE id = :id")
     suspend fun podleId(id: Long): Sezeni?
 
-    @Query("SELECT * FROM sezeni WHERE rezim = :rezim AND konec IS NULL ORDER BY id DESC LIMIT 1")
-    fun rozdelane(rezim: Rezim): Flow<Sezeni?>
+    @Query("SELECT * FROM sezeni WHERE rezim = 'TEST' AND konec IS NULL ORDER BY id DESC LIMIT 1")
+    fun rozdelanyTest(): Flow<Sezeni?>
+
+    @Query("SELECT * FROM sezeni WHERE rezim = 'UCENI' AND konec IS NULL ORDER BY id DESC")
+    fun rozdelanaUceni(): Flow<List<Sezeni>>
+
+    @Query("SELECT * FROM sezeni WHERE rezim = 'UCENI' AND druh = 'POSTA' ORDER BY id")
+    fun posty(): Flow<List<Sezeni>>
 
     @Query("SELECT * FROM sezeni WHERE rezim = 'TEST' AND konec IS NOT NULL ORDER BY zacatek DESC")
     fun hotoveTesty(): Flow<List<Sezeni>>
@@ -135,8 +147,8 @@ interface SezeniDao {
     @Query("UPDATE sezeni SET konec = :konec WHERE id = :id AND konec IS NULL")
     suspend fun ukonci(id: Long, konec: Long)
 
-    @Query("UPDATE sezeni SET konec = :konec WHERE rezim = 'UCENI' AND konec IS NULL")
-    suspend fun ukonciVsechnaUceni(konec: Long)
+    @Query("UPDATE sezeni SET konec = :konec WHERE rezim = 'UCENI' AND druh = :druh AND konec IS NULL")
+    suspend fun ukonciUceni(druh: DruhUceni, konec: Long)
 
     @Query(
         """UPDATE sezeni SET konec = :konec, spravne = :spravne, celkem = :celkem, slozeno = :slozeno
@@ -154,7 +166,12 @@ interface NavrhDao {
     fun vsechny(): Flow<List<NavrhRadek>>
 }
 
-@Database(entities = [OdpovedRadek::class, Sezeni::class, NavrhRadek::class], version = 1)
+@Database(
+    entities = [OdpovedRadek::class, Sezeni::class, NavrhRadek::class],
+    version = 2,
+    // 2: sezeni.druh
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
+)
 @TypeConverters(Prevodniky::class)
 abstract class Databaze : RoomDatabase() {
     abstract fun odpovedi(): OdpovedDao
@@ -164,7 +181,7 @@ abstract class Databaze : RoomDatabase() {
     companion object {
         // Žádná destruktivní migrace: při chybějící migraci ať aplikace radši spadne,
         // než aby smazala pokrok.
-        fun otevri(context: Context): Databaze =
-            Room.databaseBuilder(context, Databaze::class.java, "trener.db").build()
+        fun otevri(context: Context, soubor: String = "trener.db"): Databaze =
+            Room.databaseBuilder(context, Databaze::class.java, soubor).build()
     }
 }

@@ -2,8 +2,10 @@ package cz.uz.trener.ui
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Prostredi
+import cz.uz.trener.data.DruhUceni
 import cz.uz.trener.domain.Jistota
 import cz.uz.trener.domain.LIMIT_TESTU_MS
+import cz.uz.trener.domain.Predmet
 import cz.uz.trener.domain.Rezim
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -18,11 +20,12 @@ import kotlinx.coroutines.withTimeout
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
-import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+
+private const val DEN = 24 * 60 * 60 * 1_000L
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(AndroidJUnit4::class)
@@ -106,7 +109,7 @@ class SezeniTest {
         assertEquals(2, souhrn.celkem)
         assertEquals(listOf("zk-001"), souhrn.chyby.map { it.id })
         repo.pockejNaZapisy()
-        assertNull(repo.rozdelaneUceni.first())
+        assertTrue(repo.rozdelanaUceni.first().isEmpty())
         // Znovu otevřený souhrn už neslaví.
         assertFalse((uceni(id).stav.value as StavObrazovkyUceni.Souhrn).prave)
     }
@@ -161,9 +164,69 @@ class SezeniTest {
         val id = repo.zacniTest()
         p.ted += LIMIT_TESTU_MS * 3
         val uvod = UvodViewModel(repo)
-        uvod.stav.first { it is StavUvodu.Pripraveno && it.kariera.ziskanych > 0 }
+        val stav = uvod.pripraveno { it.bezici == null }
         val sezeni = checkNotNull(repo.sezeni(id))
         assertEquals(sezeni.limitDo, sezeni.konec)
+        // Prázdný test nedá ani odznak, ani známky.
+        assertEquals(0, stav.postup.kariera.ziskanych)
+        assertEquals(0, stav.postup.kancelar.znamek)
+    }
+
+    private suspend fun UvodViewModel.pripraveno(podminka: (StavUvodu.Pripraveno) -> Boolean) =
+        stav.first { it is StavUvodu.Pripraveno && podminka(it) } as StavUvodu.Pripraveno
+
+    private fun UceniViewModel.odpovez(spravne: Boolean) {
+        val spravna = checkNotNull(dotaz.otazka.spravna)
+        vyber(if (spravne) spravna else (spravna + 1) % 3)
+        potvrd(Jistota.VIM)
+        dalsi()
+    }
+
+    @Test
+    fun `posta je jednou denne, da znamku a zitra prijde nova`() = zkouska {
+        val uvod = UvodViewModel(repo)
+        uvod.pripraveno { it.posta == StavPosty.CEKA }
+        val id = checkNotNull(repo.zacniPostu(repo.stavUceni.first()))
+        val vm = uceni(id)
+        vm.odpovez(spravne = false)
+        uvod.pripraveno { it.posta == StavPosty.ROZDELANA }
+
+        // Běžné učení rozdělanou poštu nezahodí.
+        repo.zacniUceni(listOf("zk-001"))
+        repeat(5) { vm.odpovez(spravne = true) }
+        val souhrn = vm.stav.first { it is StavObrazovkyUceni.Souhrn && !it.odmena.prazdna } as StavObrazovkyUceni.Souhrn
+        assertEquals(DruhUceni.POSTA, souhrn.druh)
+        assertEquals(1, souhrn.odmena.znamek)
+        assertEquals(listOf(Predmet.HRNEK), souhrn.odmena.predmety)
+
+        val hotovo = uvod.pripraveno { it.posta == StavPosty.HOTOVA }
+        assertEquals(setOf(DruhUceni.BEZNE), hotovo.rozdelana.keys)
+        p.ted += DEN
+        assertEquals(StavPosty.CEKA, UvodViewModel(repo).pripraveno { true }.posta)
+    }
+
+    @Test
+    fun `rest se po trech dnech vyridi a ohlasi v souhrnu`() = zkouska {
+        val prvni = uceni(checkNotNull(repo.zacniUceni(listOf("zk-001"))))
+        prvni.odpovez(spravne = false)
+        prvni.odpovez(spravne = false)
+        prvni.odpovez(spravne = true)
+        val odmeny = (1..3).map {
+            p.ted += DEN
+            val uvod = UvodViewModel(repo)
+            uvod.pripraveno { it.postup.resty.naDnes.size == 1 }
+            var id = 0L
+            uvod.zacniResty { id = it }
+            repo.rozdelanaUceni.first { r -> r.any { it.druh == DruhUceni.RESTY } }
+            while (id == 0L) kotlinx.coroutines.delay(10)
+            val vm = uceni(id)
+            vm.odpovez(spravne = true)
+            (vm.stav.first { it is StavObrazovkyUceni.Souhrn && !it.odmena.prazdna } as StavObrazovkyUceni.Souhrn).odmena
+        }
+        assertEquals(listOf(1, 1, 0), odmeny.map { it.razitek })
+        assertEquals(listOf(0, 0, 1), odmeny.map { it.vyrizenychRestu })
+        assertEquals(1, odmeny.last().znamek)
+        assertTrue(odmeny.last().odznaky.any { it.id == "rest-1" })
     }
 
     @Test

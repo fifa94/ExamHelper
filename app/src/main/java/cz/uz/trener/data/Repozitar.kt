@@ -7,6 +7,7 @@ import cz.uz.trener.domain.Rezim
 import cz.uz.trener.domain.StavUceni
 import cz.uz.trener.domain.losujTest
 import cz.uz.trener.domain.vyberOtazky
+import cz.uz.trener.domain.vyberPostu
 import cz.uz.trener.domain.vyhodnotTest
 import kotlin.random.Random
 import kotlinx.coroutines.CoroutineScope
@@ -32,8 +33,9 @@ class Repozitar(
 ) {
     private val zamek = Mutex()
 
-    val rozdelaneUceni: Flow<Sezeni?> = db.sezeni().rozdelane(Rezim.UCENI)
-    val rozdelanyTest: Flow<Sezeni?> = db.sezeni().rozdelane(Rezim.TEST)
+    val rozdelanaUceni: Flow<List<Sezeni>> = db.sezeni().rozdelanaUceni()
+    val rozdelanyTest: Flow<Sezeni?> = db.sezeni().rozdelanyTest()
+    val posty: Flow<List<Sezeni>> = db.sezeni().posty()
     val hotoveTesty: Flow<List<Sezeni>> = db.sezeni().hotoveTesty()
     val historie: Flow<List<Odpoved>> = db.odpovedi().historie().map { r -> r.map { it.doDomeny() } }
 
@@ -58,12 +60,16 @@ class Repozitar(
     suspend fun zacniUceni(stav: StavUceni, pocet: Int): Long? =
         zacniUceni(vyberOtazky(stav, pocet, hodiny(), random).map { it.id })
 
-    suspend fun zacniUceni(otazky: List<String>): Long? {
+    suspend fun zacniPostu(stav: StavUceni): Long? =
+        zacniUceni(vyberPostu(stav, hodiny(), random).map { it.id }, DruhUceni.POSTA)
+
+    /** Rozdělané učení jiného druhu zůstane, stejného druhu se uzavře. */
+    suspend fun zacniUceni(otazky: List<String>, druh: DruhUceni = DruhUceni.BEZNE): Long? {
         if (otazky.isEmpty()) return null
         return db.withTransaction {
             val ted = hodiny()
-            db.sezeni().ukonciVsechnaUceni(ted)
-            db.sezeni().vloz(Sezeni(rezim = Rezim.UCENI, zacatek = ted, otazky = otazky))
+            db.sezeni().ukonciUceni(druh, ted)
+            db.sezeni().vloz(Sezeni(rezim = Rezim.UCENI, zacatek = ted, otazky = otazky, druh = druh))
         }
     }
 

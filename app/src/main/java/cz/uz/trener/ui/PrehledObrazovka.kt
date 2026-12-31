@@ -50,9 +50,20 @@ fun VysledekObrazovka(
         if (stav == null) return@Column
         LazyColumn(contentPadding = odsazeni(), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             item { Skore(stav.test, prave) }
-            if (stav.odmena.odznaky.isNotEmpty()) item { NovaOdmena(stav.odmena, prave) }
+            if (!stav.odmena.prazdna) {
+                item {
+                    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) { NovaOdmena(stav.odmena, prave) }
+                }
+            }
             if (stav.chyby.isNotEmpty()) {
                 item { Tlacitko("Procvičit chyby (${stav.chyby.size})", onProcvicChyby, Modifier.fillMaxWidth()) }
+            }
+            item {
+                SovaRekla(
+                    stav.kancelar,
+                    if (stav.test.vysledek.slozeno) Nalada.RADOST else Nalada.POVZBUZENI,
+                    seminko = stav.test.sezeniId,
+                )
             }
             item {
                 Karta {

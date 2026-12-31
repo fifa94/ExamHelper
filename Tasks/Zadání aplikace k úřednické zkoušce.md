@@ -14,7 +14,7 @@ První verze musí stačit na skutečné učení. Chytřejší výběr a podrobn
 | Sběr dat | Každá odpověď včetně jistoty, štítky u otázek | – |
 | Statistiky | Výsledky testů, úspěšnost okruhů | Šance na složení, mapa 300 otázek, zisk bodů |
 | Opravy klíče | Kopírovat pro chat, vložit návrh, export, import | – |
-| Odznaky | Hodnosti, 19 odznaků, graf výsledků testů | Další odznaky |
+| Odznaky | Hodnosti, 23 odznaků, graf výsledků testů | Další odznaky |
 | Sova | Jméno a tři nálady | Doplňky, odemykání, další nálady |
 | Animace | Odpověď, přechod karet, konec testu | Mapa otázek, denní kruh |
 | Upozornění | Jedno denně | Text podle slabin, režim před zkouškou |
@@ -119,7 +119,30 @@ Mají ségru motivovat, aby si pouštěla ostré testy a viděla, že se zlepšu
 - Nepovedený test ani vynechaný den žádný odznak nevezme.
 - Neukládají se, počítají se z historie odpovědí. Změnit je může jen oprava klíče.
 - Nové odznaky se ukážou na výsledku testu a v souhrnu učení. Během ostrého testu nikdy.
+- Test se do odznaků a známek počítá, až když má aspoň 15 odpovědí.
 - Definice jsou v `domain/Odznaky.kt`.
+
+### Resty
+
+- Rest je otázka, kterou ségra zkazila aspoň dvakrát. Prázdná odpověď v testu se nepočítá.
+- Za správnou odpověď dostane rest razítko, nejvýš jedno denně a nejdřív den po poslední chybě. Nová chyba razítka vynuluje.
+- Po třech razítkách jde rest do skartovačky.
+
+### Ranní pošta
+
+- Jednou denně 5 otázek: dvě, co zlobí, dvě nové a jedna, kterou už umí.
+- Nestihnutá pošta nic nestojí, další den přijde nová.
+
+### Kancelář
+
+- Známky jsou za ranní poštu (1), vyřízený rest (1) a ostrý test (2).
+- Za známky se odemyká vybavení: hrnek 1, lampa 3, kytka 6, diplom 10, polička 15, křeslo 22, okno 30, zlaté razítko 40.
+- Sova má tři nálady: klid, radost a povzbuzení. Pojmenovat ji jde v kanceláři.
+
+### Zvuky
+
+- Cinknutí stoupá se sérií správných odpovědí, dál chyba, razítko, skartovačka, ohňostroj a fanfára.
+- Aplikace si je dopočítá sama. Mají vlastní vypínač a při ztlumeném telefonu mlčí. Při odpovídání v ostrém testu nehraje nic.
 
 ## Opravy odpovědí přes ChatGPT
 

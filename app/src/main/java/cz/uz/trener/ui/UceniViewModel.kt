@@ -2,8 +2,10 @@ package cz.uz.trener.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import cz.uz.trener.data.DruhUceni
 import cz.uz.trener.data.Repozitar
 import cz.uz.trener.domain.Jistota
+import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Odmena
 import cz.uz.trener.domain.Otazka
@@ -33,6 +35,7 @@ sealed interface StavObrazovkyUceni {
         val vyhodnoceno: Boolean = false,
         /** Kolik odpovědí v řadě včetně této bylo správně. Plní se až po vyhodnocení. */
         val serie: Int = 0,
+        val druh: DruhUceni = DruhUceni.BEZNE,
     ) : StavObrazovkyUceni {
         val spravne: Boolean get() = vybrana == otazka.spravna
     }
@@ -44,6 +47,8 @@ sealed interface StavObrazovkyUceni {
         /** true = učení právě skončilo, slaví se jen tehdy. */
         val prave: Boolean,
         val odmena: Odmena = Odmena(),
+        val druh: DruhUceni = DruhUceni.BEZNE,
+        val kancelar: Kancelar = Kancelar(0),
     ) : StavObrazovkyUceni
 }
 
@@ -60,6 +65,7 @@ class UceniViewModel(
     private val odpovedi = mutableListOf<Odpoved>()
     private var zobrazeno = 0L
     private var zaklada = false
+    private var druh = DruhUceni.BEZNE
 
     init {
         viewModelScope.launch {
@@ -68,6 +74,7 @@ class UceniViewModel(
             klic = sada.klic
             repozitar.pockejNaZapisy()
             val sezeni = repozitar.sezeni(sezeniId)
+            sezeni?.let { druh = it.druh }
             odpovedi += repozitar.odpovediSezeni(sezeniId)
             // Otázka mohla mezitím ze sady zmizet, zbytek fronty proto projde filtrem.
             val ulozena = sezeni?.otazky.orEmpty()
@@ -136,6 +143,7 @@ class UceniViewModel(
             poradi = poradiMoznosti(sezeniId, misto),
             cislo = misto + 1,
             celkem = fronta.size,
+            druh = druh,
         )
     }
 
@@ -147,14 +155,19 @@ class UceniViewModel(
             celkem = prvni.size,
             chyby = chyby.mapNotNull { otazky[it.otazkaId] },
             prave = prave,
+            druh = druh,
         )
         _stav.value = souhrn
         // Souhrn se ukáže hned, odznaky se doplní, až se uloží poslední odpověď.
         viewModelScope.launch {
             repozitar.pockejNaZapisy()
             val prubeh = repozitar.prubeh.first()
-            val odmena = withContext(Dispatchers.Default) { prubeh.odmenaZaSezeni(sezeniId) }
-            _stav.value = souhrn.copy(odmena = odmena)
+            _stav.value = withContext(Dispatchers.Default) {
+                souhrn.copy(
+                    odmena = prubeh.odmenaZaSezeni(sezeniId),
+                    kancelar = prubeh.postup(repozitar.hodiny()).kancelar,
+                )
+            }
         }
     }
 }
