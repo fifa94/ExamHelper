@@ -129,7 +129,7 @@ fun Moznost(text: String, stav: StavMoznosti, modifier: Modifier = Modifier, onC
         StavMoznosti.NEAKTIVNI -> b.mute
         else -> b.ink
     }
-    val vyberova = if (b.bg == Color.White) b.top else b.ok
+    val vyberova = b.zvyrazneni
     val okraj = when (stav) {
         StavMoznosti.SPRAVNA -> b.ok
         StavMoznosti.CHYBNA -> b.red
@@ -202,7 +202,7 @@ fun HorniLista(nazev: String, onZpet: () -> Unit, vpravo: @Composable () -> Unit
             .padding(horizontal = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        IkonoveTlacitko(R.drawable.ic_zpet, "Zpět na úvod", barvy.naTop, onZpet)
+        IkonoveTlacitko(R.drawable.ic_zpet, "Zpět", barvy.naTop, onZpet)
         Text(
             nazev,
             Modifier.weight(1f).semantics { heading() },

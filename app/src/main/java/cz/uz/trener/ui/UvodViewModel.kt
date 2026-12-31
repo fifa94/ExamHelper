@@ -10,8 +10,10 @@ import cz.uz.trener.domain.POCET_V_TESTU
 import cz.uz.trener.domain.Postup
 import cz.uz.trener.domain.StavOtazky
 import cz.uz.trener.domain.VYCHOZI_DAVKA
+import cz.uz.trener.domain.Zamereni
 import cz.uz.trener.domain.den
 import cz.uz.trener.domain.stavyOtazek
+import cz.uz.trener.domain.vyberCvicny
 import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -30,6 +32,16 @@ import kotlinx.coroutines.launch
 
 enum class StavPosty { CEKA, ROZDELANA, HOTOVA }
 
+/** Kolik je v okruhu otázek v kterém stavu, jen ty s klíčem. */
+data class NabidkaOkruhu(val id: Int, val nazev: String, val pocty: Map<StavOtazky, Int>)
+
+fun Prubeh.nabidkaOkruhu(): List<NabidkaOkruhu> {
+    val stavy = stavyOtazek(stavUceni)
+    return sada.pouzitelne.groupBy { it.okruh }.toSortedMap().map { (id, otazky) ->
+        NabidkaOkruhu(id, sada.nazevOkruhu(id), otazky.groupingBy { stavy.getValue(it.id) }.eachCount())
+    }
+}
+
 data class BeziciTest(val sezeniId: Long, val zbyvaMs: Long)
 
 sealed interface StavUvodu {
@@ -39,7 +51,7 @@ sealed interface StavUvodu {
 
     data class Pripraveno(
         val otazekVSade: Int,
-        val pocty: Map<StavOtazky, Int>,
+        val okruhy: List<NabidkaOkruhu>,
         val postup: Postup,
         val posta: StavPosty = StavPosty.CEKA,
         /** Nedokončená učení podle druhu, hodnota je ID sezení. */
@@ -48,7 +60,7 @@ sealed interface StavUvodu {
         val seminko: Long = 0,
         val bezici: BeziciTest? = null,
     ) : StavUvodu {
-        val sKlicem: Int get() = pocty.values.sum()
+        val sKlicem: Int get() = okruhy.sumOf { it.pocty.values.sum() }
         val jdeUcit: Boolean get() = sKlicem > 0
         val jdeTest: Boolean get() = sKlicem >= POCET_V_TESTU
     }
@@ -77,7 +89,7 @@ class UvodViewModel(private val repozitar: Repozitar) : ViewModel() {
             }
             StavUvodu.Pripraveno(
                 otazekVSade = prubeh.sada.otazky.size,
-                pocty = stavyOtazek(prubeh.stavUceni).values.groupingBy { it }.eachCount(),
+                okruhy = prubeh.nabidkaOkruhu(),
                 postup = prubeh.postup(ted),
                 posta = when {
                     prubeh.postaHotova(ted) -> StavPosty.HOTOVA
@@ -112,6 +124,12 @@ class UvodViewModel(private val repozitar: Repozitar) : ViewModel() {
 
     fun zacniUceni(hotovo: (Long) -> Unit) = zaloz(hotovo) {
         repozitar.zacniUceni(repozitar.stavUceni.first(), VYCHOZI_DAVKA)
+    }
+
+    fun zacniCvicny(okruhy: Set<Int>, zamereni: Zamereni, pocet: Int, hotovo: (Long) -> Unit) = zaloz(hotovo) {
+        val stav = repozitar.stavUceni.first()
+        val otazky = vyberCvicny(stav, okruhy, zamereni, pocet, repozitar.hodiny(), repozitar.random)
+        repozitar.zacniUceni(otazky.map { it.id })
     }
 
     fun zacniPostu(hotovo: (Long) -> Unit) = zaloz(hotovo) {

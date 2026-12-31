@@ -50,6 +50,18 @@ class VyberOtazekTest {
     }
 
     @Test
+    fun `cvicny test hlida okruh, zamereni i pocet`() {
+        val stav = StavUceni(otazky + otazka("jiny", okruh = 2), historie)
+        fun cvicny(okruhy: Set<Int>, zamereni: Zamereni, pocet: Int = 10) =
+            vyberCvicny(stav, okruhy, zamereni, pocet, ted = 0, random = Random(1)).map { it.id }.toSet()
+        assertEquals(setOf("umim", "nevidena", "nejista", "chyba"), cvicny(setOf(1), Zamereni.SMISENE))
+        assertEquals(setOf("chyba", "nejista"), cvicny(setOf(1, 2), Zamereni.CHYBY))
+        assertEquals(setOf("nevidena", "jiny"), cvicny(setOf(1, 2), Zamereni.NOVE))
+        assertEquals(setOf("chyba"), cvicny(setOf(1), Zamereni.SMISENE, pocet = 1))
+        assertEquals(emptySet<String>(), cvicny(emptySet(), Zamereni.SMISENE))
+    }
+
+    @Test
     fun `chyba se vrati po 5 az 10 dalsich`() {
         val fronta = (1..20).map { "o$it" }
         val odstupy = (1..500).map { seminko ->

@@ -13,7 +13,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.click
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsNotEnabled
@@ -32,7 +37,11 @@ import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.hasScrollAction
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import cz.uz.trener.Prostredi
+import cz.uz.trener.data.BarvaSovy
 import cz.uz.trener.data.DruhUceni
+import cz.uz.trener.data.Predvolby
+import cz.uz.trener.data.Vzhled
+import cz.uz.trener.domain.den
 import cz.uz.trener.domain.Hlasky
 import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.LIMIT_TESTU_MS
@@ -41,8 +50,12 @@ import cz.uz.trener.domain.Predmet
 import cz.uz.trener.domain.Odpoved
 import cz.uz.trener.domain.Rezim
 import java.io.File
+import java.time.ZoneId
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -57,10 +70,10 @@ class PruchodTest {
 
     private val hlasky = Hlasky.nacti(File("src/main/assets/hlasky.json").readText())
 
-    private fun snimek(nazev: String) {
+    private fun snimek(nazev: String, koren: Int = 0) {
         compose.waitForIdle()
         val soubor = File("build/snimky/$nazev.png").apply { parentFile?.mkdirs() }
-        val obraz = compose.onAllNodes(isRoot())[0].captureToImage().asAndroidBitmap()
+        val obraz = compose.onAllNodes(isRoot())[koren].captureToImage().asAndroidBitmap()
         soubor.outputStream().use { obraz.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
@@ -68,6 +81,11 @@ class PruchodTest {
         compose.waitUntil(10_000) { compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty() }
 
     private fun klepni(text: String) = compose.onNodeWithText(text, substring = true).performClick()
+
+    private fun zpet() = compose.onNode(hasContentDescription("Zpět")).performClick()
+
+    private fun zalozka(nazev: String) =
+        compose.onNode(hasText(nazev) and SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.Tab)).performClick()
 
     private fun pridejTest(p: Prostredi, spravnych: Int) = runBlocking {
         val r = p.repozitar
@@ -84,17 +102,20 @@ class PruchodTest {
 
     private fun ucSeATestuj(tmavy: Boolean, predpona: String) {
         val p = Prostredi()
+        val predvolby = Predvolby(uvitana = true, osloveni = "Jano", denZkousky = dnes(p) + 49)
         listOf(14, 18, 17, 22, 24, 21, 26).forEach { pridejTest(p, it) }
-        compose.setContent { TemaTrener(tmavy) { Navigace(p.repozitar, hlasky = hlasky) } }
+        compose.setContent { TemaTrener(tmavy) { Navigace(p.repozitar, predvolby, hlasky = hlasky) } }
 
         cekejNa("Tvoje hodnost")
-        snimek("$predpona-uvod")
-        compose.onNodeWithText("Resty").performScrollTo()
-        snimek("$predpona-uvod-resty")
+        compose.onNodeWithText("Ahoj, Jano!").assertExists()
+        compose.onNodeWithText("Zkouška za 42 dní").assertExists()
+        snimek("$predpona-domu")
+        compose.onNodeWithText("Tvoje hodnost").performScrollTo()
+        snimek("$predpona-domu-dole")
         compose.onNode(hasContentDescription("Otevřít kancelář", substring = true)).performScrollTo().performClick()
         cekejNa("Pojmenovat sovu")
         snimek("$predpona-kancelar")
-        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
+        zpet()
         cekejNa("Tvoje hodnost")
 
         klepni("Učit se")
@@ -102,7 +123,7 @@ class PruchodTest {
         compose.onNodeWithText("Vím").assertIsNotEnabled()
         // Napoprvé chyba, aby byla vidět obě zvýraznění.
         val otazka = compose.onNode(hasText("Zkušební otázka", substring = true))
-            .fetchSemanticsNode().config[androidx.compose.ui.semantics.SemanticsProperties.Text].first().text
+            .fetchSemanticsNode().config[SemanticsProperties.Text].first().text
         val (a, b) = Regex("je (\\d+) krát (\\d+)").find(otazka)!!.destructured
         klepni("Vyjde ${a.toInt() * b.toInt() + 1}.")
         snimek("$predpona-uceni-vyber")
@@ -111,10 +132,21 @@ class PruchodTest {
         snimek("$predpona-uceni-chyba")
 
         compose.onNodeWithText("Učení, 1 z", substring = true).assertExists()
-        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
+        zpet()
         cekejNa("Pokračovat v učení")
 
-        klepni("Ostrý test")
+        zalozka("Testy")
+        cekejNa("Sestavit cvičný test")
+        snimek("$predpona-testy")
+        klepni("Sestavit cvičný test")
+        cekejNa("Začít, 20 otázek")
+        snimek("$predpona-cvicny")
+        zpet()
+        cekejNa("Připravit ostrý test")
+        klepni("Připravit ostrý test")
+        cekejNa("Než začneš")
+        snimek("$predpona-pred-testem")
+        klepni("Spustit test")
         cekejNa("Otázka 1 z 30")
         compose.onAllNodes(hasText("Vyjde", substring = true))[1].performClick()
         compose.onNodeWithText("Označit k pozdější kontrole").performScrollTo().performClick()
@@ -134,17 +166,27 @@ class PruchodTest {
         snimek("$predpona-vysledek")
         compose.onNode(hasScrollAction()).performScrollToNode(hasText("Bez odpovědi"))
         snimek("$predpona-vysledek-chyby")
-        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
+        zpet()
 
-        cekejNa("Odznaky (")
-        compose.onNodeWithText("Výsledky testů a okruhů").performScrollTo().performClick()
-        cekejNa("Body v posledních testech")
-        snimek("$predpona-prehled")
-        compose.onNode(hasContentDescription("Zpět na úvod")).performClick()
-        cekejNa("Odznaky (")
-        compose.onNodeWithText("Odznaky (", substring = true).performScrollTo().performClick()
+        // Zpět z výsledku vede na záložku, odkud test začal, ne do běžícího testu.
+        cekejNa("Připravit ostrý test")
+        zalozka("Pokrok")
+        cekejNa("Co už umíš")
+        snimek("$predpona-pokrok")
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Úspěšnost okruhů"))
+        snimek("$predpona-pokrok-dole")
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Sbírka"))
+        compose.onNodeWithText("Kancelář").assertExists()
+        compose.onNodeWithText("Odznaky").performClick()
         cekejNa("Získané")
         snimek("$predpona-odznaky")
+        zpet()
+        cekejNa("Pokrok")
+        zalozka("Nastavení")
+        cekejNa("O tobě")
+        snimek("$predpona-nastaveni")
+        compose.onNodeWithText("Verze").performScrollTo()
+        snimek("$predpona-nastaveni-dole")
         p.zavri()
     }
 
@@ -153,6 +195,119 @@ class PruchodTest {
 
     @Test
     fun `pruchod v tmavem rezimu`() = ucSeATestuj(tmavy = true, "tmavy")
+
+    @Test
+    fun `skutecna sada jde ucit i testovat a dlouhe texty se vejdou`() {
+        val p = Prostredi(json = { File("../Questions/questions.json").readText() })
+        val sada = runBlocking { p.repozitar.banka.sada() }
+        assertEquals(300, sada.pouzitelne.size)
+        assertTrue(sada.otazky.all { !it.zdroj.isNullOrBlank() && !it.duvod.isNullOrBlank() })
+        val nejdelsi = sada.otazky.maxBy { it.text.length + it.odpovedi.sumOf(String::length) }
+        var ukazka by mutableStateOf(false)
+        compose.setContent {
+            TemaTrener(false) {
+                if (ukazka) {
+                    val dotaz = StavObrazovkyUceni.Dotaz(nejdelsi, listOf(1, 0, 2), 5, 20, nejdelsi.spravna, vyhodnoceno = true)
+                    UceniObrazovka(dotaz, {}, {}, {}, {}, {})
+                } else {
+                    Navigace(p.repozitar, hlasky = hlasky)
+                }
+            }
+        }
+        cekejNa("Tvoje hodnost")
+        compose.onAllNodesWithText("Klíč není úplný").assertCountEquals(0)
+        snimek("skutecna-domu")
+        zalozka("Testy")
+        cekejNa("Sestavit cvičný test")
+        klepni("Sestavit cvičný test")
+        cekejNa("Začít, 20 otázek")
+        snimek("skutecna-cvicny")
+        zpet()
+        cekejNa("Připravit ostrý test")
+        klepni("Připravit ostrý test")
+        klepni("Spustit test")
+        cekejNa("Otázka 1 z 30")
+        snimek("skutecna-test")
+        ukazka = true
+        snimek("skutecna-nejdelsi")
+        p.zavri()
+    }
+
+    /** Den, který pro prostředí platí na začátku testu. */
+    private fun dnes(p: Prostredi) = den(p.ted, ZoneId.systemDefault())
+
+    @Test
+    fun `prvni spusteni a nastaveni`() {
+        val p = Prostredi()
+        var predvolby by mutableStateOf(Predvolby())
+        compose.setContent {
+            TemaTrener(predvolby.vzhled == Vzhled.TMAVY) {
+                Navigace(p.repozitar, predvolby, onUprav = { predvolby = it(predvolby) }, hlasky = hlasky)
+            }
+        }
+        cekejNa("Ahoj, tady sova")
+        compose.onNode(hasSetTextAction()).performScrollTo().performTextInput("Jano")
+        snimek("uvitani-1")
+        klepni("Pokračovat")
+        cekejNa("Pojmenuj si mě")
+        compose.onNode(hasSetTextAction()).performScrollTo().performTextInput("Berta")
+        compose.onNodeWithText("Rezavá").performScrollTo().performClick()
+        snimek("uvitani-2")
+        klepni("Pokračovat")
+        cekejNa("Kdy to vypukne?")
+        snimek("uvitani-3")
+        klepni("Zatím nevím")
+        cekejNa("Uložit")
+        snimek("uvitani-kalendar", koren = 1)
+        klepni("Zrušit")
+        klepni("Jdeme na to")
+        cekejNa("Ahoj, Jano!")
+        assertEquals(Predvolby(uvitana = true, osloveni = "Jano", jmenoSovy = "Berta", barvaSovy = BarvaSovy.REZAVA), predvolby)
+
+        zalozka("Nastavení")
+        cekejNa("O tobě")
+        // Dialog se jménem tu chybí: textové pole v dialogu se v Robolectricu nikdy neustálí, ani holé z knihovny.
+        compose.onNodeWithText("Tmavý").performScrollTo().performClick()
+        compose.onNodeWithText("Zvuky").performScrollTo().performClick()
+        compose.waitForIdle()
+        assertEquals(Vzhled.TMAVY, predvolby.vzhled)
+        assertFalse(predvolby.zvuky)
+        compose.onNodeWithText("Písma a licence").performScrollTo().performClick()
+        cekejNa("SIL OPEN FONT LICENSE")
+        zpet()
+        cekejNa("O tobě")
+        p.zavri()
+    }
+
+    @Test
+    fun `cvicny test bere jen vybrane okruhy`() {
+        val p = Prostredi()
+        compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky) } }
+        val sada = runBlocking { p.repozitar.banka.sada() }
+        cekejNa("Tvoje hodnost")
+        zalozka("Testy")
+        cekejNa("Sestavit cvičný test")
+        klepni("Sestavit cvičný test")
+        cekejNa("Začít, 20 otázek")
+        // Bez chyb v historii není co opravovat.
+        compose.onNodeWithText("Chyby").performScrollTo().performClick()
+        compose.onNodeWithText("Začít").assertIsNotEnabled()
+        compose.onNodeWithText("Nové").performClick()
+        compose.onNodeWithText("10").performScrollTo().performClick()
+        val okruhy = sada.pouzitelne.map { it.okruh }.distinct().sorted()
+        okruhy.drop(1).forEach { compose.onNodeWithText(sada.nazevOkruhu(it)).performScrollTo().performClick() }
+        klepni("Začít, ")
+        cekejNa("Učení, 1 z")
+        val sezeni = runBlocking {
+            p.repozitar.rozdelanaUceni.first().single()
+        }
+        val podleId = sada.pouzitelne.associateBy { it.id }
+        assertTrue(sezeni.otazky.isNotEmpty() && sezeni.otazky.all { podleId.getValue(it).okruh == okruhy.first() })
+        zpet()
+        // Zpět nevede do sestavování, ale rovnou na záložku.
+        cekejNa("Připravit ostrý test")
+        p.zavri()
+    }
 
     /** Oslavy se fotí uprostřed animace, hodiny proto posouvá test. */
     @Test
@@ -229,8 +384,11 @@ class PruchodTest {
         compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky) } }
         cekejNa("Klíč není úplný")
         compose.onNodeWithText("Učit se").assertIsNotEnabled()
-        compose.onNodeWithText("Ostrý test").assertIsNotEnabled()
         snimek("bez-klice")
+        zalozka("Testy")
+        cekejNa("Sestavit cvičný test")
+        compose.onNodeWithText("Sestavit cvičný test").performScrollTo().assertIsNotEnabled()
+        compose.onNodeWithText("Připravit ostrý test").performScrollTo().assertIsNotEnabled()
         p.zavri()
     }
 
@@ -239,7 +397,10 @@ class PruchodTest {
         val p = Prostredi()
         compose.setContent { TemaTrener(false) { Navigace(p.repozitar, hlasky = hlasky) } }
         cekejNa("Tvoje hodnost")
-        klepni("Ostrý test")
+        zalozka("Testy")
+        cekejNa("Připravit ostrý test")
+        klepni("Připravit ostrý test")
+        klepni("Spustit test")
         cekejNa("Otázka 1 z 30")
         p.ted += LIMIT_TESTU_MS
         compose.waitUntil(10_000) {

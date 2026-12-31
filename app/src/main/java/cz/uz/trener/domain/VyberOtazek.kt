@@ -39,6 +39,28 @@ fun vyberOtazky(stav: StavUceni, pocet: Int, ted: Long, random: Random): List<Ot
         .take(pocet)
 }
 
+/** Na co se cvičný test zaměří. */
+enum class Zamereni(val stavy: Set<StavOtazky>) {
+    SMISENE(StavOtazky.entries.toSet()),
+    CHYBY(setOf(StavOtazky.CHYBA, StavOtazky.NEJISTA)),
+    NOVE(setOf(StavOtazky.NEVIDENA)),
+}
+
+/** Cvičný test z vybraných okruhů. Když otázek není dost, vrátí jich méně. */
+fun vyberCvicny(
+    stav: StavUceni,
+    okruhy: Set<Int>,
+    zamereni: Zamereni,
+    pocet: Int,
+    ted: Long,
+    random: Random,
+): List<Otazka> {
+    val stavy = stavyOtazek(stav)
+    return vyberOtazky(stav, Int.MAX_VALUE, ted, random)
+        .filter { it.okruh in okruhy && stavy[it.id] in zamereni.stavy }
+        .take(pocet)
+}
+
 /**
  * Zařadí chybnou otázku z místa [pozice] znovu do fronty tak, aby před ní bylo
  * ještě 5 až 10 dalších. Když jich tolik nezbývá, přijde na konec.

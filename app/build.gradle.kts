@@ -56,6 +56,9 @@ android {
         }
     }
 
+    // Licence písem musí být součástí aplikace, ukazují se v Nastavení.
+    sourceSets["main"].assets.directories.add(rootProject.file("licence").path)
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

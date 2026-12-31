@@ -7,8 +7,10 @@ import cz.uz.trener.domain.Kancelar
 import cz.uz.trener.domain.Odmena
 import cz.uz.trener.domain.Otazka
 import cz.uz.trener.domain.Postup
+import cz.uz.trener.domain.StavOtazky
 import cz.uz.trener.domain.UspesnostOkruhu
 import cz.uz.trener.domain.jeSpravne
+import cz.uz.trener.domain.stavyOtazek
 import cz.uz.trener.domain.uspesnostOkruhu
 import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
@@ -21,7 +23,12 @@ import kotlinx.coroutines.launch
 
 data class RadekOkruhu(val nazev: String, val uspesnost: UspesnostOkruhu)
 
-data class StavPrehledu(val testy: List<HotovyTest>, val okruhy: List<RadekOkruhu>)
+data class StavPrehledu(
+    val testy: List<HotovyTest>,
+    val okruhy: List<RadekOkruhu>,
+    val pocty: Map<StavOtazky, Int>,
+    val postup: Postup,
+)
 
 class PrehledViewModel(repozitar: Repozitar) : ViewModel() {
     val stav: StateFlow<StavPrehledu?> = repozitar.prubeh.map { prubeh ->
@@ -29,6 +36,8 @@ class PrehledViewModel(repozitar: Repozitar) : ViewModel() {
             testy = prubeh.testy,
             okruhy = uspesnostOkruhu(prubeh.stavUceni, ZoneId.systemDefault())
                 .map { RadekOkruhu(prubeh.sada.nazevOkruhu(it.okruh), it) },
+            pocty = stavyOtazek(prubeh.stavUceni).values.groupingBy { it }.eachCount(),
+            postup = prubeh.postup(repozitar.hodiny()),
         )
     }.flowOn(Dispatchers.Default).stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 }

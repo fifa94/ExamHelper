@@ -2981,7 +2981,7 @@
           "otazka": "Kdo jsou další partneři MZV?",
           "strana": 56,
           "doklad": "Další významní partneři MZV v rámci VD",
-          "aktualne": "Síť Českých center a zřizovatele agentur si ověřte, údaje v textu jsou starší.",
+          "aktualne": "Od 1. ledna 2027 bylo Ministerstvo průmyslu a obchodu zákonem č. 215/2026 Sb. přejmenováno na Ministerstvo hospodářství (spadají pod něj i CzechTrade a CzechInvest). Aktuální síť Českých center si ověřte.",
           "overit": true,
           "body": [
             "Česká centra: příspěvková organizace MZV",
@@ -3448,6 +3448,8 @@
           "otazka": "Kdo další se podílí na podpoře exportu?",
           "strana": 65,
           "doklad": "Do státní podpory exportu spadají i např. Česká exportní banka",
+          "aktualne": "Od 1. ledna 2027 bylo Ministerstvo průmyslu a obchodu zákonem č. 215/2026 Sb. přejmenováno na Ministerstvo hospodářství.",
+          "overit": true,
           "body": [
             "Ministerstvo průmyslu a obchodu",
             "CzechTrade a CzechInvest",
@@ -3630,7 +3632,7 @@
           "otazka": "Jak se dělí role MZV a MPO?",
           "strana": 65,
           "doklad": "Pouze kompetence MZV a MPO jsou však definovány",
-          "aktualne": "Programové prohlášení z ledna 2026 počítá s podporou firem koordinovanou oběma ministerstvy.",
+          "aktualne": "Od 1. ledna 2027 se MPO zákonem č. 215/2026 Sb. přejmenovalo na Ministerstvo hospodářství (§ 13 kompetenčního zákona). Programové prohlášení z ledna 2026 počítá s podporou firem koordinovanou oběma ministerstvy.",
           "overit": true,
           "body": [
             "obě mají působnost přímo v kompetenčním zákoně",
@@ -4592,8 +4594,8 @@
           "otazka": "Jak se lze bránit proti zamítnutí krátkodobého víza?",
           "strana": 88,
           "doklad": "podat žádost o nové posouzení důvodů",
-          "aktualne": "Novela mohla změnit lhůty i příslušný orgán. Aktuální znění zákona o pobytu cizinců si ověřte.",
-          "overit": true,
+          "aktualne": "Podle § 180e zákona č. 326/1999 Sb. lhůta 15 dnů na podání žádosti u ZÚ nadále platí; o výsledku nového posouzení informuje MZV písemně do 60 dnů od doručení žádosti.",
+          "overit": false,
           "body": [
             "žádost o nové posouzení do 15 dnů u úřadu, který rozhodl",
             "úřad může do 5 dnů rozhodnutí sám změnit",
@@ -5118,8 +5120,8 @@
           "otazka": "Kdo zřizuje a ruší zastupitelské úřady?",
           "strana": 95,
           "doklad": "Zastupitelské úřady zřizuje a ruší svým rozhodnutím ministr",
-          "aktualne": "Funkce státního tajemníka vychází ze staré úpravy státní služby. Po změně k 1. listopadu 2026 si ověřte, kdo ji převzal.",
-          "overit": true,
+          "aktualne": "Funkce státního tajemníka zůstala zachována i v novém zákoně č. 195/2026 Sb. (§ 36) a v novele zákona o zahraniční službě č. 197/2026 Sb. — ministr ZÚ dál zřizuje a ruší po projednání se státním tajemníkem.",
+          "overit": false,
           "body": [
             "ministr zahraničních věcí",
             "po projednání se státním tajemníkem",
@@ -5143,8 +5145,8 @@
           "otazka": "Jak se získávají diplomatické hodnosti?",
           "strana": 96,
           "doklad": "Základní podmínkou pro získání jakékoliv hodnosti",
-          "aktualne": "Podle textu hodnosti uděluje státní tajemník. Po změně zákona k 1. listopadu 2026 si příslušnost ověřte.",
-          "overit": true,
+          "aktualne": "Funkce státního tajemníka zůstala zachována i po 1. listopadu 2026 (zákon č. 195/2026 Sb. a novela č. 197/2026 Sb.) — diplomatické a konzulární hodnosti nadále přiznává a propůjčuje státní tajemník MZV.",
+          "overit": false,
           "body": [
             "podmínkou je diplomatická příprava",
             "rozhoduje délka služby a počet vyslání do zahraničí",

@@ -1,6 +1,7 @@
 package cz.uz.trener.ui
 
 import java.time.Instant
+import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
@@ -21,5 +22,10 @@ fun casNaText(ms: Long): String {
 }
 
 private val datum = DateTimeFormatter.ofPattern("d. M. yyyy H:mm", Locale.forLanguageTag("cs"))
+
+private val jenDen = DateTimeFormatter.ofPattern("EEEE d. MMMM yyyy", Locale.forLanguageTag("cs"))
+
+/** [den] je počet dní od roku 1970. */
+fun denNaText(den: Long): String = jenDen.format(LocalDate.ofEpochDay(den))
 
 fun datumNaText(cas: Long): String = datum.format(Instant.ofEpochMilli(cas).atZone(ZoneId.systemDefault()))

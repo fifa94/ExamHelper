@@ -16,10 +16,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -54,8 +51,6 @@ import kotlin.math.sin
 val LokalniHlasky = staticCompositionLocalOf { Hlasky() }
 
 fun znamek(pocet: Int) = sklonuj(pocet, "známka", "známky", "známek")
-
-private const val NEJDELSI_JMENO = 20
 
 @Composable
 fun KancelarObrazovka(
@@ -126,25 +121,12 @@ fun KancelarObrazovka(
         }
     }
     if (pojmenovani) {
-        var text by rememberSaveable { mutableStateOf(jmeno) }
-        AlertDialog(
-            onDismissRequest = { pojmenovani = false },
-            title = { Text("Jak se sova jmenuje?") },
-            text = {
-                OutlinedTextField(
-                    text,
-                    { text = it.take(NEJDELSI_JMENO) },
-                    label = { Text("Jméno sovy", style = Pisma.male) },
-                    singleLine = true,
-                )
-            },
-            confirmButton = {
-                TextButton({
-                    onJmeno(text.trim())
-                    pojmenovani = false
-                }) { Text("Uložit") }
-            },
-            dismissButton = { TextButton({ pojmenovani = false }) { Text("Zrušit") } },
+        DialogJmena(
+            "Jak se sova jmenuje?",
+            "Jméno sovy",
+            jmeno,
+            onUloz = onJmeno,
+            onZavri = { pojmenovani = false },
         )
     }
 }

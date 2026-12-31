@@ -187,7 +187,7 @@ private fun Souhrn(stav: StavObrazovkyUceni.Souhrn, onProcvicChyby: () -> Unit, 
         ) {
             Karta {
                 Text(
-                    if (stav.druh == DruhUceni.POSTA) "Pošta vyřízená" else "Hotovo",
+                    if (stav.druh == DruhUceni.POSTA) "Pošta vyřízená" else "Máš to za sebou",
                     Modifier.semantics { heading() },
                     style = Pisma.h2,
                     color = barvy.ink,
@@ -216,7 +216,7 @@ private fun Souhrn(stav: StavObrazovkyUceni.Souhrn, onProcvicChyby: () -> Unit, 
             if (stav.chyby.isNotEmpty()) {
                 Tlacitko("Procvičit chyby (${stav.chyby.size})", onProcvicChyby, Modifier.fillMaxWidth())
             }
-            Tlacitko("Zpět na úvod", onZpet, Modifier.fillMaxWidth(), Druh.VEDLEJSI)
+            Tlacitko("Hotovo", onZpet, Modifier.fillMaxWidth(), Druh.VEDLEJSI)
         }
     }
 }

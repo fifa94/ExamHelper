@@ -27,11 +27,18 @@ Zvláštní (ústní) část pro obor 08 Zahraniční vztahy a služba přijde j
 
 ### První spuštění
 
-Zadá svoje jméno, pojmenuje sovu, vybere její barvu a případně datum zkoušky. Všechno jde později změnit v nastavení.
+Zadá, jak jí má aplikace říkat, pojmenuje sovu, vybere její barvu a případně datum zkoušky. Všechno jde přeskočit a později změnit v nastavení.
 
-### Úvod
+Dole jsou čtyři záložky: **Domů**, **Testy**, **Pokrok** a **Nastavení**. Zpět z hlubší obrazovky vede na záložku, odkud se otevřela.
 
-Sova, dnešní dávka a dvě hlavní tlačítka: **Učit se** a **Ostrý test**. Rozdělané sezení jde dokončit.
+### Domů
+
+Pozdrav, odpočet dnů do zkoušky, sova a hlavní tlačítko **Učit se**. Pod ním běžící test, ranní pošta, resty a kariéra. Rozdělané sezení jde dokončit.
+
+### Testy
+
+- **Cvičný test**: vybere okruhy, zaměření (mix, chyby, nové) a 10, 20 nebo 30 otázek. Chová se jako učení, správnou odpověď tedy vidí hned a čas neběží.
+- **Ostrý test**: nejdřív ukáže pravidla, čas začne běžet až tlačítkem **Spustit test**.
 
 ### Učení
 
@@ -50,13 +57,13 @@ Sova, dnešní dávka a dvě hlavní tlačítka: **Učit se** a **Ostrý test**.
 - Čas běží i po přepnutí do jiné aplikace a test přežije její ukončení systémem.
 - Výsledek ukáže body, ztráty podle okruhů a všechny chyby.
 
-### Přehled
+### Pokrok
 
 Statistiky, historie testů a seznam otázek s hledáním a filtrem podle okruhu, štítku a stavu.
 
 ### Nastavení
 
-Jméno, sova, datum zkoušky, čas upozornění, vibrace a efekty, export a import, záloha pokroku.
+Oslovení, datum zkoušky, jméno a barva sovy, světlý a tmavý režim, efekty a vibrace, zvuky, údaje o sadě a licence písem. Čas upozornění, export a import a záloha pokroku přibudou s úkoly 2.9, 2.3, 2.4 a 2.11.
 
 ## Výběr otázek
 
@@ -575,7 +582,7 @@ fun sanceNaSlozeni(uspesnost: List<Double>, pokusu: Int = 10_000, random: Random
 
 - [ ] Kdy je zkouška? Podle toho se určí, co se stihne před ní.
 - [ ] Existuje novější učební text ke zvláštní části? Ten dodaný je z prosince 2024, před novým zákonem o státních zaměstnancích.
-- [ ] Odkud vezmeme klíč k 300 otázkám? Oficiální seznam správné odpovědi neobsahuje.
+- [x] Odkud vezmeme klíč k 300 otázkám? Oficiální seznam správné odpovědi neobsahuje. Klíč, zdroje a důvody jsou doplněné v `questions.json` od verze 2.
 - [ ] Jaký telefon a verzi Androidu ségra má?
 - [ ] Zůstane průvodcem sova, nebo má ségra radši jiné zvíře?
 - [ ] Losuje úřad otázky z každého okruhu? Vyhláška poměr neuvádí, aplikace proto losuje ze všech 300 rovnoměrně.

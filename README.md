@@ -17,7 +17,8 @@ Testy ukládají snímky obrazovek do `app/build/snimky`.
 
 ## Otázky
 
-Aplikace bere otázky z `Questions/questions.json`. Otázka s `"spravna": null` se do učení ani do testu nezařadí.
+Aplikace bere otázky z `Questions/questions.json`. Všech 300 má klíč, zdroj a důvod. Po každé změně souboru zvyš `verze`.
+Otázka s `"spravna": null` se do učení ani do testu nezařadí.
 Pro ostrý test jich musí mít klíč aspoň 30.
 
 ## Hlášky sovy

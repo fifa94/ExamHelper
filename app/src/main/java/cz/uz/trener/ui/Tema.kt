@@ -39,6 +39,9 @@ data class Barvy(
     val naTopMute: Color = Color(0xFFD8EBE9)
     val merunka: Color = Color(0xFFFFD9B5)
     val naMerunce: Color = Color(0xFF122A2D)
+
+    /** Ikony a výběr na pozadí. V tmavém režimu by petrolejová zanikla. */
+    val zvyrazneni: Color = if (bg == Color.White) top else ok
 }
 
 private val Svetle = Barvy(
@@ -129,12 +132,14 @@ fun TemaTrener(tmavy: Boolean = isSystemInDarkTheme(), obsah: @Composable () -> 
         // Material se používá jen na dialog a potvrzovací prvky, ať ladí se zbytkem.
         MaterialTheme(
             colorScheme = zaklad.copy(
-                primary = if (tmavy) b.ok else b.top,
+                primary = b.zvyrazneni,
+                onPrimary = if (tmavy) b.bg else Color.White,
                 background = b.bg,
                 onBackground = b.ink,
                 surface = b.bg,
                 onSurface = b.ink,
                 surfaceContainerHigh = b.panel,
+                surfaceContainerHighest = b.line,
                 onSurfaceVariant = b.mute,
                 outline = b.line,
                 error = b.red,

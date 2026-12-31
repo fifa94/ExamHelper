@@ -3,17 +3,22 @@ package cz.uz.trener.ui
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -26,6 +31,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import cz.uz.trener.R
 import cz.uz.trener.domain.HRANICE_SLOZENI
+import cz.uz.trener.domain.StavOtazky
 import cz.uz.trener.domain.UspesnostOkruhu
 import cz.uz.trener.domain.VysledekTestu
 
@@ -126,11 +132,27 @@ private fun Okruh(radek: RadekOkruhu) {
 }
 
 @Composable
-fun PrehledObrazovka(stav: StavPrehledu?, onTest: (Long) -> Unit, onZpet: () -> Unit) {
+fun PokrokObrazovka(
+    stav: StavPrehledu?,
+    onTest: (Long) -> Unit,
+    onOdznaky: () -> Unit,
+    onKancelar: () -> Unit,
+) {
     Column(Modifier.fillMaxSize().background(barvy.bg)) {
-        HorniLista("Výsledky", onZpet)
+        NadpisZalozky("Pokrok")
         if (stav == null) return@Column
-        LazyColumn(contentPadding = odsazeni(), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+        // Pod seznamem je spodní lišta, systémové odsazení už řeší ona.
+        LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            item { CoUmis(stav.pocty) }
+            item { KartaKariery(stav.postup.kariera) }
+            item {
+                Skupina("Sbírka") {
+                    val kariera = stav.postup.kariera
+                    Radek("Odznaky", "${kariera.ziskanych} z ${kariera.odznaky.size}", R.drawable.ic_spravne, onOdznaky)
+                    Predel()
+                    Radek("Kancelář", znamek(stav.postup.kancelar.znamek), R.drawable.ic_obalka, onKancelar)
+                }
+            }
             // Vývoj je vidět až ze dvou testů.
             if (stav.testy.size >= 2) item { GrafTestu(stav.testy) }
             item {
@@ -154,6 +176,40 @@ fun PrehledObrazovka(stav: StavPrehledu?, onTest: (Long) -> Unit, onZpet: () -> 
             }
             items(stav.testy, key = { it.sezeniId }) { RadekTestu(it) { onTest(it.sezeniId) } }
         }
+    }
+}
+
+/** Tmavší část pruhu umí, světlejší tuší, zbytek ještě čeká. Čísla jsou vždy i v textu. */
+@Composable
+private fun CoUmis(pocty: Map<StavOtazky, Int>) {
+    val celkem = pocty.values.sum()
+    fun n(stav: StavOtazky) = pocty[stav] ?: 0
+    Karta {
+        Text("Co už umíš", Modifier.semantics { heading() }, style = Pisma.h3, color = barvy.ink)
+        Text("${n(StavOtazky.UMIM)} z $celkem", style = Pisma.h1, color = barvy.ink)
+        Row(
+            Modifier.fillMaxWidth().height(14.dp).clip(CircleShape).background(barvy.line),
+            horizontalArrangement = Arrangement.spacedBy(2.dp),
+        ) {
+            listOf(StavOtazky.UMIM to 1f, StavOtazky.NEJISTA to 0.45f).forEach { (stav, sytost) ->
+                if (n(stav) > 0) {
+                    Box(Modifier.weight(n(stav).toFloat()).fillMaxHeight().background(barvy.ok.copy(alpha = sytost)))
+                }
+            }
+            val zbytek = n(StavOtazky.CHYBA) + n(StavOtazky.NEVIDENA)
+            if (zbytek > 0) Spacer(Modifier.weight(zbytek.toFloat()))
+        }
+        PocetRadek("Nejisté", n(StavOtazky.NEJISTA))
+        PocetRadek("Chybné", n(StavOtazky.CHYBA))
+        PocetRadek("Ještě neviděné", n(StavOtazky.NEVIDENA))
+    }
+}
+
+@Composable
+private fun PocetRadek(nazev: String, pocet: Int) {
+    Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}) {
+        Text(nazev, Modifier.weight(1f), style = Pisma.telo, color = barvy.ink)
+        Text("$pocet", style = Pisma.cas, color = barvy.ink)
     }
 }
 

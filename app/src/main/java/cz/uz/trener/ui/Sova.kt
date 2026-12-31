@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -20,6 +21,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
@@ -28,6 +30,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import cz.uz.trener.data.BarvaSovy
 import cz.uz.trener.domain.Predmet
 import kotlin.math.abs
 import kotlin.math.sin
@@ -57,9 +60,7 @@ private object Tvar {
 }
 
 private object B {
-    val pero = Color(0xFFC98A5B)
-    val tmavePero = Color(0xFFA96D42)
-    val bricho = Color(0xFFFFF1E2)
+    val krem = Color(0xFFFFF1E2)
     val inkoust = Color(0xFF122A2D)
     val pecet = Color(0xFFC2301C)
     val drevo = Color(0xFFFFD9B5)
@@ -67,6 +68,30 @@ private object B {
     val zlata = Color(0xFFF2A93B)
     val zelena = Color(0xFF0B8F70)
     val nebe = Color(0xFFBFE3EA)
+}
+
+private class Peri(val svetle: Color, val tmave: Color, val bricho: Color)
+
+private val PERI = mapOf(
+    BarvaSovy.HNEDA to Peri(Color(0xFFC98A5B), Color(0xFFA96D42), Color(0xFFFFF1E2)),
+    BarvaSovy.SEDA to Peri(Color(0xFF93A3AA), Color(0xFF6D7F88), Color(0xFFEFF4F5)),
+    BarvaSovy.SNEZNA to Peri(Color(0xFFF3EFE6), Color(0xFFCFC6B6), Color(0xFFFFFFFF)),
+    BarvaSovy.REZAVA to Peri(Color(0xFFDF7F45), Color(0xFFB55A2A), Color(0xFFFFE9D6)),
+)
+
+val LokalniBarvaSovy = staticCompositionLocalOf { BarvaSovy.HNEDA }
+
+/** Jen hlava, pro výběr barvy. */
+@Composable
+fun HlavaSovy(barva: BarvaSovy) {
+    val peri = PERI.getValue(barva)
+    Canvas(Modifier.fillMaxWidth().aspectRatio(190f / 140f)) {
+        scale(size.width / 190f, Offset.Zero) {
+            clipRect(right = 190f, bottom = 140f) {
+                translate(-55f, -6f) { sova(Nalada.KLID, 0f, peri) }
+            }
+        }
+    }
 }
 
 /** Sova u stolu se vším, co si do kanceláře zatím vysloužila. */
@@ -78,6 +103,7 @@ fun SovaVKancelari(
     modifier: Modifier = Modifier,
 ) {
     val pohyb = LokalniEfekty.current
+    val peri = PERI.getValue(LokalniBarvaSovy.current)
     val mrknuti = remember { Animatable(0f) }
     val poskok = remember { Animatable(0f) }
     LaunchedEffect(pohyb) {
@@ -104,10 +130,10 @@ fun SovaVKancelari(
             if (Predmet.KRESLO in predmety) translate(POSUN_SOVY, 0f) { kreslo() }
             translate(POSUN_SOVY, -14f * abs(sin(poskok.value * Math.PI)).toFloat()) {
                 rotate(if (nalada == Nalada.POVZBUZENI) -5f else 0f, Offset(150f, 214f)) {
-                    sova(nalada, mrknuti.value)
+                    sova(nalada, mrknuti.value, peri)
                 }
             }
-            stul(predmety)
+            stul(predmety, peri)
         }
     }
 }
@@ -131,7 +157,7 @@ private fun DrawScope.pozadi(predmety: Set<Predmet>) {
         drawCircle(B.pecet, 6f, Offset(367f, 36f))
     }
     if (Predmet.POLICKA in predmety) {
-        val sanony = listOf(B.pecet, B.zlata, B.zelena, B.bricho, B.pecet, B.zelena)
+        val sanony = listOf(B.pecet, B.zlata, B.zelena, B.krem, B.pecet, B.zelena)
         sanony.forEachIndexed { i, barva ->
             obdelnik(barva, 314f + i * 16f, 70f, 14f, 44f, 2f)
             obdelnik(Color.White.copy(alpha = 0.85f), 317f + i * 16f, 80f, 8f, 12f)
@@ -145,13 +171,13 @@ private fun DrawScope.kreslo() {
     obdelnik(B.pecet, 56f, 66f, 188f, 160f, 28f)
 }
 
-private fun DrawScope.sova(nalada: Nalada, mrknuti: Float) {
-    if (nalada != Nalada.KLID) drawPath(Tvar.leveKridlo, B.tmavePero)
-    drawPath(Tvar.telo, B.pero)
-    drawPath(Tvar.stin, B.tmavePero)
-    drawPath(Tvar.usi, B.tmavePero)
-    drawPath(Tvar.bricho, B.bricho)
-    drawPath(Tvar.pirka, B.pero, style = Stroke(3f, cap = StrokeCap.Round))
+private fun DrawScope.sova(nalada: Nalada, mrknuti: Float, peri: Peri) {
+    if (nalada != Nalada.KLID) drawPath(Tvar.leveKridlo, peri.tmave)
+    drawPath(Tvar.telo, peri.svetle)
+    drawPath(Tvar.stin, peri.tmave)
+    drawPath(Tvar.usi, peri.tmave)
+    drawPath(Tvar.bricho, peri.bricho)
+    drawPath(Tvar.pirka, peri.svetle, style = Stroke(3f, cap = StrokeCap.Round))
     listOf(118f, 182f).forEach { x ->
         drawCircle(Color.White, 32f, Offset(x, 90f))
         drawCircle(B.pecet, 33f, Offset(x, 90f), style = Stroke(4f))
@@ -171,7 +197,7 @@ private fun DrawScope.sova(nalada: Nalada, mrknuti: Float) {
     drawPath(Tvar.zobak, B.zlata)
 }
 
-private fun DrawScope.stul(predmety: Set<Predmet>) {
+private fun DrawScope.stul(predmety: Set<Predmet>, peri: Peri) {
     if (Predmet.LAMPA in predmety) {
         drawPath(cesta("M34 158 8 214h84L62 158z"), Color(0x55FFE9A8))
         drawPath(cesta("M20 212V150l22-18"), B.zlata, style = Stroke(6f, cap = StrokeCap.Round))
@@ -204,7 +230,7 @@ private fun DrawScope.stul(predmety: Set<Predmet>) {
         val zlate = Predmet.ZLATE_RAZITKO in predmety
         val razitko = if (zlate) B.zlata else B.pecet
         val drzadlo = if (zlate) Color(0xFFB87512) else Color(0xFF7A2114)
-        drawPath(Tvar.praveKridlo, B.tmavePero)
+        drawPath(Tvar.praveKridlo, peri.tmave)
         obdelnik(drzadlo, 236f, 150f, 14f, 34f, 5f)
         obdelnik(razitko, 222f, 182f, 42f, 16f, 3f)
         obdelnik(drzadlo, 226f, 198f, 34f, 8f)
