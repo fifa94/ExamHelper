@@ -1,0 +1,704 @@
+{
+  "verze": 1,
+  "platnost": "2026-12-31",
+  "okruhy": [
+    {
+      "id": 1,
+      "nazev": "Zkušební okruh 1"
+    },
+    {
+      "id": 2,
+      "nazev": "Zkušební okruh 2"
+    },
+    {
+      "id": 3,
+      "nazev": "Zkušební okruh 3"
+    },
+    {
+      "id": 4,
+      "nazev": "Zkušební okruh 4"
+    }
+  ],
+  "otazky": [
+    {
+      "id": "zk-001",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 1: kolik je 4 krát 3?",
+      "odpovedi": [
+        "Vyjde 13.",
+        "Vyjde 12.",
+        "Vyjde 16."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 1",
+      "duvod": "4 krát 3 je 12.",
+      "overeno": true
+    },
+    {
+      "id": "zk-002",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 2: kolik je 5 krát 4?",
+      "odpovedi": [
+        "Vyjde 25.",
+        "Vyjde 21.",
+        "Vyjde 20."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 2",
+      "duvod": "5 krát 4 je 20.",
+      "overeno": true
+    },
+    {
+      "id": "zk-003",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 3: kolik je 6 krát 5?",
+      "odpovedi": [
+        "Vyjde 30.",
+        "Vyjde 31.",
+        "Vyjde 36."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 3",
+      "duvod": "6 krát 5 je 30.",
+      "overeno": true
+    },
+    {
+      "id": "zk-004",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 4: kolik je 7 krát 6?",
+      "odpovedi": [
+        "Vyjde 43.",
+        "Vyjde 42.",
+        "Vyjde 49."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 4",
+      "duvod": "7 krát 6 je 42.",
+      "overeno": true
+    },
+    {
+      "id": "zk-005",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 5: kolik je 8 krát 7?",
+      "odpovedi": [
+        "Vyjde 64.",
+        "Vyjde 57.",
+        "Vyjde 56."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 5",
+      "duvod": "8 krát 7 je 56.",
+      "overeno": false
+    },
+    {
+      "id": "zk-006",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 6: kolik je 9 krát 8?",
+      "odpovedi": [
+        "Vyjde 72.",
+        "Vyjde 73.",
+        "Vyjde 81."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 6",
+      "duvod": "9 krát 8 je 72.",
+      "overeno": true
+    },
+    {
+      "id": "zk-007",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 7: kolik je 10 krát 2?",
+      "odpovedi": [
+        "Vyjde 21.",
+        "Vyjde 20.",
+        "Vyjde 23."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 7",
+      "duvod": "10 krát 2 je 20.",
+      "overeno": true
+    },
+    {
+      "id": "zk-008",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 8: kolik je 11 krát 3?",
+      "odpovedi": [
+        "Vyjde 37.",
+        "Vyjde 34.",
+        "Vyjde 33."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 8",
+      "duvod": "11 krát 3 je 33.",
+      "overeno": true
+    },
+    {
+      "id": "zk-009",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 9: kolik je 12 krát 4?",
+      "odpovedi": [
+        "Vyjde 48.",
+        "Vyjde 49.",
+        "Vyjde 53."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 9",
+      "duvod": "12 krát 4 je 48.",
+      "overeno": true
+    },
+    {
+      "id": "zk-010",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 10: kolik je 13 krát 5?",
+      "odpovedi": [
+        "Vyjde 66.",
+        "Vyjde 65.",
+        "Vyjde 71."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 10",
+      "duvod": "13 krát 5 je 65.",
+      "overeno": false
+    },
+    {
+      "id": "zk-011",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 11: kolik je 14 krát 6?",
+      "odpovedi": [
+        "Vyjde 91.",
+        "Vyjde 85.",
+        "Vyjde 84."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 11",
+      "duvod": "14 krát 6 je 84.",
+      "overeno": true
+    },
+    {
+      "id": "zk-012",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 12: kolik je 15 krát 7?",
+      "odpovedi": [
+        "Vyjde 105.",
+        "Vyjde 106.",
+        "Vyjde 113."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 12",
+      "duvod": "15 krát 7 je 105.",
+      "overeno": true
+    },
+    {
+      "id": "zk-013",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 13: kolik je 16 krát 8?",
+      "odpovedi": [
+        "Vyjde 129.",
+        "Vyjde 128.",
+        "Vyjde 137."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 13",
+      "duvod": "16 krát 8 je 128.",
+      "overeno": true
+    },
+    {
+      "id": "zk-014",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 14: kolik je 17 krát 2?",
+      "odpovedi": [
+        "Vyjde 37.",
+        "Vyjde 35.",
+        "Vyjde 34."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 14",
+      "duvod": "17 krát 2 je 34.",
+      "overeno": true
+    },
+    {
+      "id": "zk-015",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 15: kolik je 18 krát 3?",
+      "odpovedi": [
+        "Vyjde 54.",
+        "Vyjde 55.",
+        "Vyjde 58."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 15",
+      "duvod": "18 krát 3 je 54.",
+      "overeno": false
+    },
+    {
+      "id": "zk-016",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 16: kolik je 19 krát 4?",
+      "odpovedi": [
+        "Vyjde 77.",
+        "Vyjde 76.",
+        "Vyjde 81."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 16",
+      "duvod": "19 krát 4 je 76.",
+      "overeno": true
+    },
+    {
+      "id": "zk-017",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 17: kolik je 20 krát 5?",
+      "odpovedi": [
+        "Vyjde 106.",
+        "Vyjde 101.",
+        "Vyjde 100."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 17",
+      "duvod": "20 krát 5 je 100.",
+      "overeno": true
+    },
+    {
+      "id": "zk-018",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 18: kolik je 21 krát 6?",
+      "odpovedi": [
+        "Vyjde 126.",
+        "Vyjde 127.",
+        "Vyjde 133."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 18",
+      "duvod": "21 krát 6 je 126.",
+      "overeno": true
+    },
+    {
+      "id": "zk-019",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 19: kolik je 22 krát 7?",
+      "odpovedi": [
+        "Vyjde 155.",
+        "Vyjde 154.",
+        "Vyjde 162."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 19",
+      "duvod": "22 krát 7 je 154.",
+      "overeno": true
+    },
+    {
+      "id": "zk-020",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 20: kolik je 23 krát 8?",
+      "odpovedi": [
+        "Vyjde 193.",
+        "Vyjde 185.",
+        "Vyjde 184."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 20",
+      "duvod": "23 krát 8 je 184.",
+      "overeno": false
+    },
+    {
+      "id": "zk-021",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 21: kolik je 24 krát 2?",
+      "odpovedi": [
+        "Vyjde 48.",
+        "Vyjde 49.",
+        "Vyjde 51."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 21",
+      "duvod": "24 krát 2 je 48.",
+      "overeno": true
+    },
+    {
+      "id": "zk-022",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 22: kolik je 25 krát 3?",
+      "odpovedi": [
+        "Vyjde 76.",
+        "Vyjde 75.",
+        "Vyjde 79."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 22",
+      "duvod": "25 krát 3 je 75.",
+      "overeno": true
+    },
+    {
+      "id": "zk-023",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 23: kolik je 26 krát 4?",
+      "odpovedi": [
+        "Vyjde 109.",
+        "Vyjde 105.",
+        "Vyjde 104."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 23",
+      "duvod": "26 krát 4 je 104.",
+      "overeno": true
+    },
+    {
+      "id": "zk-024",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 24: kolik je 27 krát 5?",
+      "odpovedi": [
+        "Vyjde 135.",
+        "Vyjde 136.",
+        "Vyjde 141."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 24",
+      "duvod": "27 krát 5 je 135.",
+      "overeno": true
+    },
+    {
+      "id": "zk-025",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 25: kolik je 28 krát 6?",
+      "odpovedi": [
+        "Vyjde 169.",
+        "Vyjde 168.",
+        "Vyjde 175."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 25",
+      "duvod": "28 krát 6 je 168.",
+      "overeno": false
+    },
+    {
+      "id": "zk-026",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 26: kolik je 29 krát 7?",
+      "odpovedi": [
+        "Vyjde 211.",
+        "Vyjde 204.",
+        "Vyjde 203."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 26",
+      "duvod": "29 krát 7 je 203.",
+      "overeno": true
+    },
+    {
+      "id": "zk-027",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 27: kolik je 30 krát 8?",
+      "odpovedi": [
+        "Vyjde 240.",
+        "Vyjde 241.",
+        "Vyjde 249."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 27",
+      "duvod": "30 krát 8 je 240.",
+      "overeno": true
+    },
+    {
+      "id": "zk-028",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 28: kolik je 31 krát 2?",
+      "odpovedi": [
+        "Vyjde 63.",
+        "Vyjde 62.",
+        "Vyjde 65."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 28",
+      "duvod": "31 krát 2 je 62.",
+      "overeno": true
+    },
+    {
+      "id": "zk-029",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 29: kolik je 32 krát 3?",
+      "odpovedi": [
+        "Vyjde 100.",
+        "Vyjde 97.",
+        "Vyjde 96."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 29",
+      "duvod": "32 krát 3 je 96.",
+      "overeno": true
+    },
+    {
+      "id": "zk-030",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 30: kolik je 33 krát 4?",
+      "odpovedi": [
+        "Vyjde 132.",
+        "Vyjde 133.",
+        "Vyjde 137."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 30",
+      "duvod": "33 krát 4 je 132.",
+      "overeno": false
+    },
+    {
+      "id": "zk-031",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 31: kolik je 34 krát 5?",
+      "odpovedi": [
+        "Vyjde 171.",
+        "Vyjde 170.",
+        "Vyjde 176."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 31",
+      "duvod": "34 krát 5 je 170.",
+      "overeno": true
+    },
+    {
+      "id": "zk-032",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 32: kolik je 35 krát 6?",
+      "odpovedi": [
+        "Vyjde 217.",
+        "Vyjde 211.",
+        "Vyjde 210."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 32",
+      "duvod": "35 krát 6 je 210.",
+      "overeno": true
+    },
+    {
+      "id": "zk-033",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 33: kolik je 36 krát 7?",
+      "odpovedi": [
+        "Vyjde 252.",
+        "Vyjde 253.",
+        "Vyjde 260."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 33",
+      "duvod": "36 krát 7 je 252.",
+      "overeno": true
+    },
+    {
+      "id": "zk-034",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 34: kolik je 37 krát 8?",
+      "odpovedi": [
+        "Vyjde 297.",
+        "Vyjde 296.",
+        "Vyjde 305."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 34",
+      "duvod": "37 krát 8 je 296.",
+      "overeno": true
+    },
+    {
+      "id": "zk-035",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 35: kolik je 38 krát 2?",
+      "odpovedi": [
+        "Vyjde 79.",
+        "Vyjde 77.",
+        "Vyjde 76."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 35",
+      "duvod": "38 krát 2 je 76.",
+      "overeno": false
+    },
+    {
+      "id": "zk-036",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 36: kolik je 39 krát 3?",
+      "odpovedi": [
+        "Vyjde 117.",
+        "Vyjde 118.",
+        "Vyjde 121."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 36",
+      "duvod": "39 krát 3 je 117.",
+      "overeno": true
+    },
+    {
+      "id": "zk-037",
+      "okruh": 1,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 37: kolik je 40 krát 4?",
+      "odpovedi": [
+        "Vyjde 161.",
+        "Vyjde 160.",
+        "Vyjde 165."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 37",
+      "duvod": "40 krát 4 je 160.",
+      "overeno": true
+    },
+    {
+      "id": "zk-038",
+      "okruh": 2,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 38: kolik je 41 krát 5?",
+      "odpovedi": [
+        "Vyjde 211.",
+        "Vyjde 206.",
+        "Vyjde 205."
+      ],
+      "spravna": 2,
+      "zdroj": "smyšlený předpis, § 38",
+      "duvod": "41 krát 5 je 205.",
+      "overeno": true
+    },
+    {
+      "id": "zk-039",
+      "okruh": 3,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [
+        "pocet"
+      ],
+      "text": "Zkušební otázka 39: kolik je 42 krát 6?",
+      "odpovedi": [
+        "Vyjde 252.",
+        "Vyjde 253.",
+        "Vyjde 259."
+      ],
+      "spravna": 0,
+      "zdroj": "smyšlený předpis, § 39",
+      "duvod": "42 krát 6 je 252.",
+      "overeno": true
+    },
+    {
+      "id": "zk-040",
+      "okruh": 4,
+      "predpis": "Smyšlený předpis č. 1/2000 Sb.",
+      "stitky": [],
+      "text": "Zkušební otázka 40: kolik je 43 krát 7?",
+      "odpovedi": [
+        "Vyjde 302.",
+        "Vyjde 301.",
+        "Vyjde 309."
+      ],
+      "spravna": 1,
+      "zdroj": "smyšlený předpis, § 40",
+      "duvod": "43 krát 7 je 301.",
+      "overeno": false
+    }
+  ]
+}

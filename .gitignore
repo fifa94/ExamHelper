@@ -25,3 +25,18 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+
+# Android a Gradle
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# Podpisový klíč nikdy do gitu
+keystore.properties
+*.jks
+*.keystore

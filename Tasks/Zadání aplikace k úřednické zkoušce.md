@@ -14,6 +14,7 @@ První verze musí stačit na skutečné učení. Chytřejší výběr a podrobn
 | Sběr dat | Každá odpověď včetně jistoty, štítky u otázek | – |
 | Statistiky | Výsledky testů, úspěšnost okruhů | Šance na složení, mapa 300 otázek, zisk bodů |
 | Opravy klíče | Kopírovat pro chat, vložit návrh, export, import | – |
+| Odznaky | Hodnosti, 19 odznaků, graf výsledků testů | Další odznaky |
 | Sova | Jméno a tři nálady | Doplňky, odemykání, další nálady |
 | Animace | Odpověď, přechod karet, konec testu | Mapa otázek, denní kruh |
 | Upozornění | Jedno denně | Text podle slabin, režim před zkouškou |
@@ -109,6 +110,17 @@ Hlavní číslo je šance na složení. Cílem je úspěšnost 90 % na otázku, 
 
 Úspěšnost se počítá jen z prvního pokusu dne a z ostrých testů. Opakování po pár minutách by ji uměle zvedalo.
 
+## Odznaky a kariéra
+
+Mají ségru motivovat, aby si pouštěla ostré testy a viděla, že se zlepšuje.
+
+- Za odznaky postupuje v kariéře: čekatelka, referentka, odborná referentka, vrchní referentka, vedoucí oddělení, ředitelka odboru, státní tajemnice.
+- Odznaky jsou za dokončené a složené testy, série složených testů, dny v řadě a zvládnuté okruhy. První dostane i za nesložený test.
+- Nepovedený test ani vynechaný den žádný odznak nevezme.
+- Neukládají se, počítají se z historie odpovědí. Změnit je může jen oprava klíče.
+- Nové odznaky se ukážou na výsledku testu a v souhrnu učení. Během ostrého testu nikdy.
+- Definice jsou v `domain/Odznaky.kt`.
+
 ## Opravy odpovědí přes ChatGPT
 
 ChatGPT opravu navrhne, Filip ji ověří a schválí. Nepotřebuje to server ani připojení aplikace k internetu.
@@ -197,11 +209,13 @@ Průvodcem je sova úřednice s razítkem. Oslovuje ségru jménem a za složen�
 
 | Moment | Co se stane | Délka |
 | --- | --- | --- |
-| Správná odpověď | Tlačítko zezelená, zapruží, krátká vibrace | 0,2 s |
+| Správná odpověď | Tlačítko zezelená, zapruží, vyletí z něj jiskry, krátká vibrace | 0,75 s |
+| Série správných v učení | Slovo přes obrazovku: 3 Paráda, 5 Skvěle, 8 Famózní, od 12 po čtyřech Nezastavitelná | 1,2 s |
+| Konec učení | Ohňostroj, bez chyby dvakrát delší | 3 až 4 s |
 | Chybná odpověď | Jemné zatřesení, pak se rozsvítí správná možnost | 0,3 s |
 | Další otázka | Karta odjede do strany, nová přijede | 0,2 s |
 | Konec testu | Kruh se plní a číslo naskakuje přes značku 23 | 1,5 s |
-| Složeno | Razítko „SCHVÁLENO“, konfety, silnější vibrace | 2 s |
+| Složeno | Razítko „SCHVÁLENO“, ohňostroj, silnější vibrace, povýšení | 4 s |
 | Nesloženo | Klidný přechod na „chybělo ti 2“ a tlačítko Procvičit chyby | 0,5 s |
 | Otázka přejde do „umím“ | Políčko v mapě se přebarví | 0,4 s |
 | Splněná denní dávka | Kruh dne se uzavře | 0,8 s |

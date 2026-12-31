@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hlava sovy ze zadání, zmenšená do bezpečné zóny ikony. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.34" android:scaleY="0.34" android:translateX="3" android:translateY="17">
+        <path android:fillColor="#C98A5B" android:pathData="M150,34c58,0 82,44 82,98 0,50 -28,82 -82,82s-82,-32 -82,-82c0,-54 24,-98 82,-98z" />
+        <path android:fillColor="#A96D42" android:pathData="M78,62 L70,14l44,28zM222,62l8,-48 -44,28z" />
+        <path android:fillColor="#FFF1E2" android:pathData="M150,112c36,0 52,28 52,56 0,30 -20,46 -52,46s-52,-16 -52,-46c0,-28 16,-56 52,-56z" />
+        <path android:fillColor="#FFFFFF" android:strokeColor="#C2301C" android:strokeWidth="5" android:pathData="M85,90a33,33 0,1 1,66 0a33,33 0,1 1,-66 0zM149,90a33,33 0,1 1,66 0a33,33 0,1 1,-66 0z" />
+        <path android:fillColor="#122A2D" android:pathData="M107,92a15,15 0,1 1,30 0a15,15 0,1 1,-30 0zM163,92a15,15 0,1 1,30 0a15,15 0,1 1,-30 0z" />
+        <path android:fillColor="#F2A93B" android:pathData="M140,106l10,22 10,-22z" />
+    </group>
+</vector>

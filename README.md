@@ -1,1 +1,38 @@
 # ExamHelper
+
+Offline aplikace pro Android na přípravu k úřednické zkoušce. Kompletní zadání je ve složce `Tasks`.
+
+## Sestavení
+
+Projekt otevři v Android Studiu, nebo použij příkazovou řádku:
+
+| Co | Příkaz |
+| --- | --- |
+| Testy | `./gradlew testDebugUnitTest` |
+| Nahrát do telefonu | `./gradlew installRelease` |
+| Zkušební verze se 40 smyšlenými otázkami | `./gradlew installRelease -PzkusebniSada` |
+
+Zkušební verze je v telefonu samostatná aplikace s vlastním pokrokem.
+Testy ukládají snímky obrazovek do `app/build/snimky`.
+
+## Otázky
+
+Aplikace bere otázky z `Questions/questions.json`. Otázka s `"spravna": null` se do učení ani do testu nezařadí.
+Pro ostrý test jich musí mít klíč aspoň 30.
+
+## Podpisový klíč
+
+**Vyřeš před první instalací do telefonu ségry.** Aktualizace musí mít stejný podpis jako nainstalovaná verze,
+jinak jde nahrát až po odinstalaci a tím zmizí pokrok. Bez vlastního klíče se použije ladicí klíč tohoto počítače.
+
+1. Vytvoř klíč: `keytool -genkeypair -keystore trener.jks -alias trener -keyalg RSA -keysize 4096 -validity 10000`
+2. V kořeni projektu vytvoř `keystore.properties`:
+
+   ```
+   storeFile=trener.jks
+   storePassword=…
+   keyAlias=trener
+   keyPassword=…
+   ```
+
+3. Oba soubory si zálohuj mimo počítač. Do gitu se neukládají.

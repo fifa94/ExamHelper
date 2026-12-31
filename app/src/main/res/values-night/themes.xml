@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pozadi">#0C1F22</color>
+    <style name="Tema.Trener" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pozadi</item>
+    </style>
+</resources>
